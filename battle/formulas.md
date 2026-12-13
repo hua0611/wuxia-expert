@@ -1,6 +1,6 @@
 # 一次命中如何結算
 
-對照版本為 Android ARM64 1.47 組建 47。可直接讀 [C#](CombatMath.cs)、[測試案例](tests/Program.cs)、[欄位偏移表](fields.tsv) 和 [FuncParamConfig](../data/1.47/combat/tables/FuncParamConfig.jsonl)。下文 L 編號從方法內第 0 條指令起算。倍率以十進位表示，實際試算應保留整數與定點數的運算順序。
+可直接讀 [C#](CombatMath.cs)、[測試案例](tests/Program.cs)、[欄位偏移表](fields.tsv) 和 [FuncParamConfig](../data/1.47/combat/tables/FuncParamConfig.jsonl)。下文 L 編號從方法內第 0 條指令起算。倍率以十進位表示，實際試算應保留整數與定點數的運算順序。
 
 ## 暴擊與護甲試算
 
@@ -29,7 +29,7 @@
 
 [BuffDot.Init](arm64/14595_BuffDot.asm#L115) 根據 TickTime 建立循環計時器，TickWhenAdd 控制加入時的觸發。ReverseTickTime 將施放者和持有者的修正依序累積為 r，候選間隔為 TickTime × (1 + r)，非正值沿用原間隔。[ReplaceAdd](arm64/14720_BufferItem.asm#L1972) 另有加時、共存、堆層處理。
 
-[ProcessDamageInfo](arm64/14595_BuffDot.asm#L1062) 通過 CanTrigger 後先算單跳值 × 跳數。有 m_isHaveDefend 時才經過 [CalcBuffDamage](arm64/14802_SkillDamageHelper.asm#L2132)。類型 4 把原值反號，9 把非負值反號，其餘負傷害歸零並檢查可否受傷。這個組建的 [CanBeDamaged](arm64/14722_BuffManger.asm#L1678) 本體直接返回真，其他免傷路徑仍須分開處理。再乘 GetDotAddivite 取得的小計，9 寫入盾值，其他寫入傷害欄。C# 的 DotSubtotal 接收已計算的單跳值、CanTrigger 結果和倍率，尚未重建所有 UpdateDotVal 分支與後續事件。
+[ProcessDamageInfo](arm64/14595_BuffDot.asm#L1062) 通過 CanTrigger 後先算單跳值 × 跳數。有 m_isHaveDefend 時才經過 [CalcBuffDamage](arm64/14802_SkillDamageHelper.asm#L2132)。類型 4 把原值反號，9 把非負值反號，其餘負傷害歸零並檢查可否受傷。[CanBeDamaged](arm64/14722_BuffManger.asm#L1678) 本體直接返回真，其他免傷路徑仍須分開處理。再乘 GetDotAddivite 取得的小計，9 寫入盾值，其他寫入傷害欄。C# 的 DotSubtotal 接收已計算的單跳值、CanTrigger 結果和倍率，尚未涵蓋所有 UpdateDotVal 分支與後續事件。
 
 ## 幀率與精度
 

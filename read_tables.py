@@ -1,4 +1,4 @@
-"""Decode big-endian v1.47 client records using a minimal field schema."""
+"""Read big-endian records using a minimal field schema."""
 
 import json, struct, sys
 from pathlib import Path

@@ -1,4 +1,4 @@
-"""Read the provided Android build offline. No APK installation or code loading."""
+"""Prepare local tables and main-stage wave records."""
 
 from pathlib import Path
 from zipfile import ZipFile
@@ -51,7 +51,7 @@ def run(path, directory):
     with path.open("rb") as src:
         if hashlib.file_digest(src, "sha256").hexdigest() != EXPECTED:
             raise ValueError(
-                "Only the verified 1.47 XAPK is supported. Check the SHA-256."
+                "Unsupported input. Check the SHA-256."
             )
     with ZipFile(path) as z, z.open(
         "init_pack.apk"

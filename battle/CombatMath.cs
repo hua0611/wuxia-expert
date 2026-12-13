@@ -1,5 +1,4 @@
-// Readable reconstruction of selected BattleCore operations, build 47.
-// Standalone C# for Unity 2022.3 or .NET. Not original game source.
+// Standalone calculator for selected combat formulas. See formulas.md for limits.
 using System;
 using System.Numerics;
 

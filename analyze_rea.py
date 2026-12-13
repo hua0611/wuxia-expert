@@ -1,4 +1,4 @@
-"""Repeat the static REA checks used to build the v1.47 guide."""
+"""Verify the field layout for the supported input."""
 
 import argparse
 import hashlib
@@ -45,8 +45,7 @@ def inspect(rea, operation, target, report):
 def derive_types(inventory, metadata, arm64):
     """Compare the 34 table layouts with data types from this exact ARM64 build.
 
-    These offsets are specific to 1.47, guarded by the XAPK hash. The type
-    descriptors are data only. No native game instructions are executed.
+    These offsets are valid only for the input verified by the hash check.
     """
     sections = {s["name"]: s for s in inventory["sections"]}
     field_start = sections["fields"]["offset"]

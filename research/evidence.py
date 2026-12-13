@@ -1,4 +1,4 @@
-"""Field layout and fixed point evidence specific to the build 47 ARM64 ELF."""
+"""Check field offsets and write the fixed-point timing reference."""
 
 import json, struct
 from hashlib import sha256
@@ -41,7 +41,7 @@ def main():
                 fields.append(f"{a['types'][i]['name']}\t{name}\t0x{offset:x}")
     Path("battle/fields.tsv").write_text("\n".join(fields) + "\n")
     cs = Cs(CS_ARCH_ARM64, CS_MODE_ARM)
-    lines = ["; Build 47. Selected instructions only. L numbers start at method entry."]
+    lines = ["; Selected instructions only. L numbers start at method entry."]
     for name, p, start, end in [
         ("BattleCoreSys::InitBattle", 0x2600DC4, 10, 17),
         ("BattleCoreSys::InitBattle", 0x2600DC4, 74, 111),

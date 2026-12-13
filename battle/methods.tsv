@@ -1,4 +1,4 @@
-REA方法索引	型別與方法及參數名	指令數	arm64目錄內檔名	起始行
+方法索引	型別與方法及參數名	指令數	arm64目錄內檔名	起始行
 97547	AvatarDefine::CheckInit()	130	14314_AvatarDefine.asm	1
 97548	AvatarDefine::GetDummyPointName(dm_point)	37	14314_AvatarDefine.asm	133
 97549	AvatarDefine::GetDummyPointByName(dm_point)	37	14314_AvatarDefine.asm	172

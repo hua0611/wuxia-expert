@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>推關手冊 1.47</title>
+  <title>推關手冊</title>
   <style>
     * {
       box-sizing: border-box;
@@ -192,7 +192,7 @@
   </style>
   <header id="top">
     <section>
-      <small>台港澳 1.47</small>
+      <small>繁體中文　／　離線版</small>
       <h1>推關手冊</h1>
       59 位俠客　·　100 種功法　·　180 章主線
     </section>
@@ -201,9 +201,8 @@
   <main>
     <div id="content"></div>
     <footer class="note">
-      <a class="top" href="#top">回頂端 ↑</a>離線資料｜遊戲版本 1.47，組建 47<br />本機
-      XAPK 的繁中設定與戰鬥參數。REA 讀取欄位，UnityPy
-      解包。遊戲熱更新與實際結算可能不同。攻略建議未經帳號實戰驗證。
+      <a class="top" href="#top">回頂端 ↑</a>試算結果僅供參考，實際數值會隨模式與角色狀態改變。<br />
+      配隊建議尚未經實戰驗證。
     </footer>
   </main>
   <script>
@@ -269,7 +268,7 @@
           "<p>看主屬性。缺輸出先比武器的攻擊，容易陣亡就對照衣服的防禦與靴子的生命。頭冠提供暴擊點數，不能換算成同數值的暴擊率。留意下一個大師門檻。</p>" +
             button(6, "試算材料"),
         ) +
-        "</div><article><h3>如何讀這份手冊</h3>點開各項查說明。名稱、數值和內建隊伍來自設定表。配隊建議是推論。若實戰不符，優先確認版本、模式、星等及局內功力。功法可能同名異效，請比對編號與整段說明。</article>"
+        "</div><article><h3>如何讀這份手冊</h3>點開各項查看說明。若實戰不符，優先確認版本、模式、星等及局內功力。功法可能同名異效，請比對編號與整段說明。</article>"
       );
     }
     function list(rows, fn, placeholder, q = "", filters = [], idx = 2) {
@@ -552,7 +551,7 @@
                 esc(r[0]),
                 "<p>" +
                   esc(r[1]) +
-                  "</p><small>★ 為內建主力標記。下方為遊戲內推薦說明。</small><p>" +
+                  "</p><small>★ 代表主力。下方列出推薦理由。</small><p>" +
                   esc(r[2]) +
                   "</p>",
                 o,

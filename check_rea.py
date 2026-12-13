@@ -1,4 +1,4 @@
-"""Verify schema field order against REA's static metadata inventory."""
+"""Verify schema field order against the supplied inventory."""
 
 from pathlib import Path
 from collections import defaultdict
@@ -22,7 +22,7 @@ def check(path):
     for k, schema in TYPES.items():
         if list(schema) not in candidates[k.removeprefix("fp_")]:
             raise ValueError(f"Field order mismatch for {k}")
-    print(f"Verified {len(TYPES)} field lists against REA metadata")
+    print(f"Verified {len(TYPES)} field lists against the inventory")
 
 
 if __name__ == "__main__":

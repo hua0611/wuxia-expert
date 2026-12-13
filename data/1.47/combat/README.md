@@ -1,6 +1,6 @@
-# 1.47 戰鬥資料查詢
+# 戰鬥資料查詢
 
-手機上可先讀下面兩個例子，再用 CSV 的 ID 查原始欄位。GitHub 無法預覽大檔時可按 Raw 下載。JSONL 每行是一筆 JSON，行號從 1 開始。所有資料取自本機組建 47，不含圖片、音訊或線上熱更新。
+手機上可先讀下面兩個例子，再用 CSV 的 ID 查原始欄位。GitHub 無法預覽大檔時可按 Raw 下載。JSONL 每行是一筆 JSON，行號從 1 開始。
 
 | 想查的資料 | 從這裡開始 | 用哪個欄位串接 |
 |---|---|---|
@@ -23,7 +23,7 @@ AI 任務編號和技能編號分屬不同表。每棵樹按 ID 存一次節點�
 
 ## 彈道與時間
 
-4,607 筆 SkillDisp 資產按 Unity 物件名稱索引，原 m_skillDispId 另保留在 idField。SkillElemData 的非空集合在 elements 下，序號從 1 起。下表路徑以 m_allElemBullet 中一個 SkillElemBullet 為起點。
+4,607 筆 SkillDisp 資產按物件名稱索引，原 m_skillDispId 另保留在 idField。SkillElemData 的非空集合在 elements 下，序號從 1 起。下表路徑以 m_allElemBullet 中一個 SkillElemBullet 為起點。
 
 | 欄位 | 意義 |
 |---|---|
@@ -41,28 +41,16 @@ m_allElemAnimation 內 m_animatorTime.m_durTime 是動畫時長。前搖應對�
 - [BuffConfig](tables/BuffConfig.jsonl) 有 14,493 筆替換、互斥、免疫和清除規則。[BuffAttrConfig](tables/BuffAttrConfig.jsonl) 的 DotTickConfig 是 BuffDotTickConfig，FuncData 是 BuffFuncData。共 1,034 筆 TickTime 非零。693 個屬性表中的 BuffID 無同號基礎規則，查詢表相關欄位留空。
 - [BattleLvUpConfig](tables/BattleLvUpConfig.jsonl) 有 80 筆等級經驗資料。[BattleRougeConfig](tables/BattleRougeConfig.jsonl)、[GamePlaySkillCfg](tables/GamePlaySkillCfg.jsonl)、[GamePlaySkillGroupCfg](tables/GamePlaySkillGroupCfg.jsonl) 和 [SkillRandomConfig](tables/SkillRandomConfig.jsonl) 分別列出技能庫、功能、群組與抽選資料。10,306 筆抽選設定保留前置群組和權重，實際機率取決於當次符合條件的候選集。防線從 [FenceBasicConfig](tables/FenceBasicConfig.jsonl) 及同目錄的升級、升星、天賦表查起。
 - [BornAreaConfig](tables/BornAreaConfig.jsonl) 包含 190 個區域的 BornPos 和 Radius。[LevelMapConfig](tables/LevelMapConfig.jsonl) 包含 285 張地圖的 HeroGridPos 和門座標。LevelPos 以 X、Y 子物件儲存。spawn 依 LevelGroupID 同號對照 MapID，所有波次均有匹配。出生區域不等於單隻怪物最後隨機落點。[戰場預製物件](battleground/) 有 69 份、406 個局部變換，無法據此確定碰撞邊界和障礙物。
-- tables 中 19 份戰鬥表與 5 份 gat_ 顯示表按欄位結構解碼。7 份 layout_ 表只驗證記錄寬度，raw 是暫定格式切出的數值。[MonsterPathConfig](tables/layout_MonsterPathConfig.jsonl) 的 6 對座標是候選解讀。完整移動路徑尚未驗證。設定表定點值轉十進位並四捨五入至小數點後 7 位。
+- tables 中 19 份戰鬥表與 5 份 gat_ 顯示表依欄位排列。7 份 layout_ 表只驗證記錄寬度，raw 是暫定格式切出的數值。[MonsterPathConfig](tables/layout_MonsterPathConfig.jsonl) 的 6 對座標是候選解讀。完整移動路徑尚未驗證。設定表定點值轉十進位並四捨五入至小數點後 7 位。
 
 ## UI 與特效
 
 [ui](ui/) 包含 1,507 個預製物件、59,892 個 RectTransform、12,595 筆字體設定。id 和 parent 為字串以保留 64 位精度。座標為局部值，需搭配父節點、錨點、Pivot 和 Canvas 縮放。4,899 個節點的 timing 按欄位名稱篩出時間、速度等數值，包含非動畫用途。
 
-UI 預製物件內未發現內嵌 AnimationClip。另收錄共用 assets_animation.ab 的一段動畫，以及 [582 段獨立特效時間軸](animations/001.jsonl)，其中 403 段來自 UI 特效包。streamedSeconds 為串流關鍵時間，dense 的取樣時間為起點加幀索引除以取樣率。curves 記錄其他曲線的鍵時間。沒有建立每段特效與每個 UI 按鈕的一對一關係。
+動畫資料包含一段共用動畫和 [582 段獨立特效時間軸](animations/001.jsonl)，其中 403 段為 UI 特效。streamedSeconds 為串流關鍵時間，dense 的取樣時間為起點加幀索引除以取樣率。curves 記錄其他曲線的鍵時間。沒有建立每段特效與每個 UI 按鈕的一對一關係。
 
 53 個 SkillElemShakeCamera 事件連到 [18 條曲線](shake-curves.json)。shake.csv 列出 X、Y、Size 的鍵值範圍，曲線插值可能超出該範圍。Size 是鏡頭大小欄位。
 
-## 重跑
+## 資料檢查
 
-在儲存庫根目錄先依[主說明](../../../README.md)執行 extract.py、build.py 和 analyze_rea.py，再執行下列指令。已下載本儲存庫的人可直接跑最後一行檢查公開資料。
-
-```sh
-python -m pip install capstone==5.0.9
-unzip -p /path/to/game.xapk init_pack.apk > .cache/init.apk
-python -m research.config .cache/init.apk
-python -m research.assets .cache/init.apk
-python -m research.links
-python -m research.evidence
-python -m research.verify
-```
-
-新增的[結構定義](../../../research/schema.json)配合原有 schema.json，共核對 69 組欄位的名稱與順序。欄位型別、陣列長度與業務意義仍需配合原生指令判讀。
+在儲存庫根目錄執行 `python -m research.verify`，可核對表格筆數、技能索引、AI 節點、出怪位置和動畫資料。欄位請參閱[結構定義](../../../research/schema.json)。

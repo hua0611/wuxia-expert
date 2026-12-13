@@ -1,4 +1,4 @@
-"""Run on the published files, without UnityPy or the private input archives."""
+"""Check the published tables and indexes with the standard library."""
 
 import csv, json, collections
 from pathlib import Path

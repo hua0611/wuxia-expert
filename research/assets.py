@@ -1,4 +1,4 @@
-"""Unity 2022.3 numeric UI and SkillDisp exports. No image or sound payloads."""
+"""Write numeric layout, timing and skill data."""
 
 from pathlib import Path
 import sys, json, struct, math, collections, gc

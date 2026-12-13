@@ -43,7 +43,7 @@ def write(name, rows):
 
 
 def values(d):
-    # Compressed signed Int32 defaults in IL2CPP v31.
+    # Compressed signed Int32 defaults.
     h = d[0]
     if h < 128:
         n = h

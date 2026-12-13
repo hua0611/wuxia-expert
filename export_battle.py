@@ -1,4 +1,4 @@
-"""Produce a read-only BattleCore listing and published tables for build 47."""
+"""Write the combat reference, method index and numeric tables."""
 
 from collections import defaultdict
 from pathlib import Path
@@ -39,9 +39,9 @@ def tables():
     if len(counts) != 17:
         raise ValueError(counts)
     lines = [
-        "# 1.47 版遊戲數值",
+        "# 數值表",
         "",
-        "來源為組建 47 的本機設定，未套用線上熱更新。CSV 採用 UTF-8 BOM，請依 ID 串接。大型表格可用 GitHub 的 Raw 下載。詳見[欄位說明](讀我.txt)。",
+        "CSV 採用 UTF-8 BOM，請依 ID 串接。大型表格可用 GitHub 的 Raw 下載。詳見[欄位說明](讀我.txt)。",
         "",
         "| 檔案 | 記錄數 |",
         "|---|---:|",
@@ -64,7 +64,7 @@ def export():
         sha256(b).hexdigest() != LIB_HASH
         or sha256(m).hexdigest() != a["artifact"]["sha256"]
     ):
-        raise ValueError("Expected build 47 ARM64 inputs")
+        raise ValueError("Input files do not match the supported ARM64 layout")
     # Section layout applies only to the exact ELF identified above.
     rel = {
         p: v
@@ -194,7 +194,7 @@ def export():
     with (OUT.parent / "methods.tsv").open("w", encoding="utf8", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(
-            ["REA方法索引", "型別與方法及參數名", "指令數", "arm64目錄內檔名", "起始行"]
+            ["方法索引", "型別與方法及參數名", "指令數", "arm64目錄內檔名", "起始行"]
         )
         w.writerows(index)
     print(

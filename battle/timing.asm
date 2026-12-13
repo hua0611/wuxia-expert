@@ -1,4 +1,4 @@
-; Build 47. Selected instructions only. L numbers start at method entry.
+; Selected instructions only. L numbers start at method entry.
 
 ; BattleCoreSys::InitBattle entry 0x2600dc4
 L0010  mov      x24, x6
