@@ -1,0 +1,11 @@
+__pycache__/
+*.apk
+*.xapk
+*.so
+*.dat
+*.ab
+*.csv
+*.zip
+.venv/
+output/
+.cache/

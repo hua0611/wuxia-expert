@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>武俠大明星｜推關手冊 1.47</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f7f4ec;
+      color: #202f2b;
+      font:
+        16px/1.7 system-ui,
+        sans-serif;
+    }
+    header {
+      background: #103e38;
+      color: #fff9e8;
+      padding: 24px 16px 18px;
+      border-bottom: 4px solid #cc9954;
+    }
+    section,
+    main {
+      max-width: 920px;
+      margin: auto;
+    }
+    h1,
+    h2,
+    h3 {
+      font-family: serif;
+      line-height: 1.4;
+      margin: 0 0 0.55em;
+    }
+    h1 {
+      font-size: 32px;
+      letter-spacing: 2px;
+    }
+    header small {
+      color: #efcf96;
+      letter-spacing: 2px;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background: #f7f4ec;
+      z-index: 2;
+      box-shadow: 0 1px 3px #102e3314;
+    }
+    nav section {
+      display: flex;
+      overflow: auto;
+      gap: 4px;
+      padding: 8px;
+    }
+    button,
+    input,
+    select {
+      background: white;
+      color: #144e46;
+      border: 1px solid #c7d3c7;
+      font: inherit;
+      border-radius: 9px;
+      padding: 8px 12px;
+      max-width: 100%;
+    }
+    button {
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 600;
+      flex: none;
+    }
+    button.on,
+    button:hover {
+      color: white;
+      background: #146157;
+    }
+    main {
+      padding: 18px 14px 60px;
+    }
+    article,
+    details,
+    .box {
+      padding: 16px;
+      background: #fffefa;
+      border: 1px solid #deded1;
+      border-radius: 13px;
+      margin: 10px 0;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 650;
+      color: #13483e;
+    }
+    summary small {
+      color: #5b6f69;
+      font-weight: 400;
+      margin-left: 5px;
+    }
+    details[open] > summary {
+      padding-bottom: 10px;
+      border-bottom: 1px solid #deded1;
+    }
+    article p,
+    details p {
+      margin: 0.6em 0;
+      white-space: pre-line;
+    }
+    small,
+    .note {
+      color: #53655f;
+      font-size: 14px;
+    }
+    .tag {
+      font-size: 13px;
+      color: #90411e;
+      background: #f8e9d6;
+      border-radius: 6px;
+      padding: 3px 6px;
+      display: inline-block;
+      margin-right: 5px;
+    }
+    strong,
+    b {
+      color: #984421;
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .row input[type="search"] {
+      flex: 1;
+      min-width: 145px;
+    }
+    input[type="number"] {
+      width: 95px;
+    }
+    .item {
+      padding: 10px 0;
+      border-bottom: 1px solid #e5e8df;
+      overflow-wrap: anywhere;
+      white-space: pre-line;
+    }
+    .item:last-child {
+      border: 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+      gap: 12px;
+    }
+    .grid article {
+      margin: 0;
+    }
+    h3 {
+      color: #125449;
+    }
+    #more {
+      width: 100%;
+    }
+    footer {
+      margin: 32px 0 0;
+      border-top: 1px solid #dcdaca;
+      padding-top: 14px;
+    }
+    output {
+      display: block;
+      font-size: 18px;
+      color: #9b441e;
+      font-weight: 650;
+      margin-top: 12px;
+    }
+    .top {
+      float: right;
+    }
+    a {
+      color: #146157;
+    }
+    @media (max-width: 640px) {
+      nav section {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        padding: 6px;
+      }
+      nav button {
+        padding: 6px 0;
+      }
+    }
+  </style>
+  <header id="top">
+    <section>
+      <small>武俠大明星　／　台港澳 1.47</small>
+      <h1>推關手冊</h1>
+      59 位俠客　·　100 種功法　·　180 章主線
+    </section>
+  </header>
+  <nav><section id="tabs"></section></nav>
+  <main>
+    <div id="content"></div>
+    <footer class="note">
+      <a class="top" href="#top">回頂端 ↑</a>離線資料｜遊戲版本 1.47，組建 47<br />本機
+      XAPK 的繁中設定與戰鬥參數。REA 讀取欄位，UnityPy
+      解包。遊戲熱更新與實際結算可能不同。攻略建議未經帳號實戰驗證。
+    </footer>
+  </main>
+  <script>
+    const D = /*DATA*/ null;
+    const $ = (id) => document.getElementById(id),
+      num = (n) => n.toLocaleString("zh-TW"),
+      esc = (x) =>
+        String(x)
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;")
+          .replaceAll(">", "&gt;");
+    const tag = (t) => '<span class="tag">' + esc(t) + "</span>",
+      item = (t) => '<div class="item">' + t + "</div>",
+      box = (t, s) => "<article><h3>" + t + "</h3>" + s + "</article>",
+      fold = (t, s, open = false) =>
+        "<details " +
+        (open ? "open" : "") +
+        "><summary>" +
+        t +
+        "</summary>" +
+        s +
+        "</details>";
+    const tabs = [
+      "入門",
+      "俠客",
+      "陣容",
+      "功法",
+      "戰鬥",
+      "裝備",
+      "升級",
+      "關卡",
+    ];
+    const button = (idx, text, q = "") =>
+      '<button onclick="go(' +
+      idx +
+      ',this.dataset.q)" data-q="' +
+      q +
+      '">' +
+      text +
+      "</button>";
+    function home() {
+      return (
+        '<h2>先看你卡在哪裡</h2><div class="grid">' +
+        box(
+          "小怪越堆越多",
+          "<p>先用內建新手隊練清場。慕楚的劍氣能彈射一次，韓小茹每次投兩枚傀儡香，可彈射兩次。觀察第一個首領出現時，場上是否還留著整片小怪。</p>" +
+            button(2, "看五人名單", "新手"),
+        ) +
+        box(
+          "打得過小怪，首領卻打不完",
+          "<p>以第 5 章第 3 關為例，三名首領的基礎生命依次為 32.7 萬、67.58 萬、109 萬。最後一名約是第一名的 3.33 倍。留一輪爆發給葉史慈，分別記錄清怪與打王時間。</p>" +
+            button(7, "查 5-3", "5-3"),
+        ) +
+        box(
+          "抽到秦牧，該先練什麼？",
+          "<p>先看撕裂能否維持。6 星解鎖一劍開皇，攻擊撕裂目標才有機會疊攻擊。11 星還要在戰鬥中練到六重，控劍術的撕裂率才由 20% 升至 60%。江白圭的劍落銀河也會觸發秦牧的加成。</p>" +
+            button(1, "查秦牧", "秦牧") +
+            " " +
+            button(3, "查剃魂符", "剃魂符"),
+        ) +
+        box(
+          "資源只夠強化一件",
+          "<p>看主屬性。缺輸出先比武器的攻擊，容易陣亡就對照衣服的防禦與靴子的生命。頭冠提供暴擊點數，不能換算成同數值的暴擊率。留意下一個大師門檻。</p>" +
+            button(6, "試算材料"),
+        ) +
+        "</div><article><h3>如何讀這份手冊</h3>點開各項查說明。名稱、數值和內建隊伍來自設定表。配隊建議是推論。若實戰不符，優先確認版本、模式、星等及局內功力。功法可能同名異效，請比對編號與整段說明。</article>"
+      );
+    }
+    function list(rows, fn, placeholder, q = "", filters = [], idx = 2) {
+      $("content").innerHTML =
+        '<div class="row"><input id="q" type="search" aria-label="搜尋" placeholder="' +
+        placeholder +
+        '">' +
+        (filters.length
+          ? '<select aria-label="篩選" id="filter"><option value="">全部</option>' +
+            filters.map((f) => "<option>" + esc(f) + "</option>").join("") +
+            "</select>"
+          : "") +
+        '</div><small id="count"></small><div id="matches"></div><button id="more">顯示更多</button>';
+      $("q").value = q;
+      let results, limit;
+      function draw() {
+        $("count").textContent = results.length + " 筆符合，點選標題展開";
+        $("matches").innerHTML =
+          results
+            .slice(0, limit)
+            .map((r, j) => fn(r, results.length === 1))
+            .join("") ||
+          "<article>查無資料。請縮短關鍵字或重設篩選。</article>";
+        $("more").hidden = limit >= results.length;
+      }
+      function search() {
+        let term = $("q").value.trim().toLowerCase(),
+          f = $("filter")?.value;
+        results = rows.filter(
+          (r) =>
+            (!f || r[idx] === f) &&
+            (rows === D.stages && /^\d+(-\d+)?$/.test(term)
+              ? (term.includes("-") ? r[0] + "-" + r[1] : String(r[0])) === term
+              : !term || r.join(" ").toLowerCase().includes(term)),
+        );
+        limit = 24;
+        draw();
+      }
+      $("q").oninput = search;
+      if ($("filter")) $("filter").onchange = search;
+      $("more").onclick = () => {
+        limit += 40;
+        draw();
+      };
+      search();
+    }
+    const spell = (r) =>
+      item(tag(r[1]) + "<b>" + esc(r[0]) + "</b>\n" + esc(r[2]));
+    function hero(h, o) {
+      return fold(
+        tag(h[2]) +
+          esc(h[1]) +
+          " <small>" +
+          esc(h[3]) +
+          " · 初始 " +
+          h[4] +
+          " 星</small>",
+        "<p>個人基礎｜" +
+          esc(h[5]) +
+          "<br>品階基礎｜" +
+          esc(h[6]) +
+          "<br>品階成長｜" +
+          esc(h[7]) +
+          "</p><small>三欄分開顯示，未計入其他養成與局內加成。編號 " +
+          h[0] +
+          "</small>" +
+          h[8].map(spell).join("") +
+          (h[9].length
+            ? fold(
+                "升星與巔峰效果 · " + h[9].length + " 筆",
+                h[9].map(spell).join(""),
+              )
+            : ""),
+        o,
+      );
+    }
+    function stage(s, o) {
+      let bosses = s[8].filter((f) => f[2] === 2);
+      function enemy(f) {
+        return item(
+          "<b>" +
+            esc(f[1]) +
+            "</b> " +
+            (f[8] && f[8] !== f[1] ? "圖鑑 " + esc(f[8]) : "") +
+            "<br>生命 " +
+            num(f[3]) +
+            "　攻擊 " +
+            num(f[4]) +
+            "　護甲 " +
+            num(f[5]) +
+            "<br><small>第 " +
+            f[7] +
+            " 筆波次 · 觸發時間欄 " +
+            f[6] +
+            " 秒 · ID " +
+            f[0] +
+            "</small>",
+        );
+      }
+      return fold(
+        tag(s[0] + "-" + s[1]) +
+          esc(s[2]) +
+          " <small>" +
+          bosses.map((f) => esc(f[1])).join("、") +
+          "</small>",
+        "<p>章節減免欄｜" +
+          s[4] +
+          "<br>關卡傷害加成欄 " +
+          num(s[6] * 100) +
+          "%　減傷欄 " +
+          num(s[7] * 100) +
+          "%</p><small>關卡 " +
+          s[3] +
+          "，共 " +
+          s[5] +
+          " 筆出怪記錄。顯示基值，同一普通敵人只列首次。觸發時間為設定值，未套用波次、關卡與實戰效果。章節減免是否生效尚未驗證。</small><h3>首領候選 · 類型 2</h3>" +
+          bosses.map(enemy).join("") +
+          fold(
+            "其他敵人",
+            s[8]
+              .filter((f) => f[2] !== 2)
+              .map(enemy)
+              .join(""),
+          ),
+        o,
+      );
+    }
+    function battle() {
+      $("content").innerHTML =
+        "<h2>傷害怎麼算？</h2><p>找到傷害加成、最終傷害、會心和暴擊等不同欄位。REA 未能可靠對應原生函式，因此無法確認運算順序、防禦換算、傷害下限或完整乘區。下面只試算效果文字可支持的部分。</p>" +
+        box(
+          "劈山掌 · 會心期望值",
+          tag("功法 12004") +
+            '<p>全體傷害 +20%，攻擊有 15% 機率造成 150% 會心傷害。先把全體加成放旁邊，只看會心。若每次攻擊都能判定、未觸發為 1 倍，則平均倍率為 1 ＋ 機率 ×（會心倍率 − 1）。</p><div class="row"><label>機率 % <input type="number" id="chance" value="15" min="0" max="100"></label><label>會心傷害 % <input type="number" id="ratio" value="150" min="0"></label></div><output id="result"></output><small>不能直接把它和全體加成相加。暴擊率另受暴擊點數及抵抗影響。開山拳可增強會心，先確認隊伍能否觸發會心。</small>',
+        ) +
+        box(
+          "剃魂符 → 銷魄指 · 疊層收益",
+          tag("52004、52005") +
+            '<p>剃魂符的說明寫明造成傷害時有 25% 機率附加一層撕裂，每秒 60% 傷害，最多 5 層。銷魄指每層提高 8% 傷害。先建立撕裂來源，再選吃層數的增益。</p><label>撕裂層數 <input id="stacks" type="range" min="0" max="5" value="3"></label><output id="bonus"></output><small>只列銷魄指的層數效果，未含全體加成。每秒傷害的基數與疊層刷新規則待驗證。</small>',
+        ) +
+        box(
+          "江白圭 · 首個目標怎麼選",
+          "<p>繞劍式的飛劍可無限穿透，每次命中後傷害衰減 30%。11 星且局內達六重後，衰減改成 20%，首個目標另有 50% 傷害。若能控制攻擊方向，盡量讓高血量目標先吃到飛劍。</p><p>6 星一劍開天的洞破可疊 5 層，每層令目標額外承傷 8%，攻速降低 3%，上限分別為 40% 和 15%，持續 4 秒。對付首領可觀察能否維持層數。</p>" +
+            button(1, "核對技能", "江白圭"),
+        ) +
+        box(
+          "實戰驗證 · 一次只改一項",
+          "<p>固定關卡、同一敵人、俠客星等與局內功力，錄下無增益的普通命中。只更換一項增傷，再取至少 30 次同類命中，排除會心、暴擊和血量條件變化。比較兩組的中位數。</p><p>測試兩個增傷時，記錄無增益、只有 A、只有 B、A 與 B 同時生效四組。若單獨提升 20% 和 30%，相加預測為 1.50 倍，相乘預測為 1.56 倍。若兩者都不合，檢查取整、減傷與其他被動。</p>",
+        );
+      function update() {
+        let p = $("chance").valueAsNumber,
+          m = $("ratio").valueAsNumber;
+        $("result").textContent =
+          p >= 0 && p <= 100 && m >= 0
+            ? "平均 " +
+              (1 + (p / 100) * (m / 100 - 1)).toFixed(3) +
+              " 倍，較基準變化 " +
+              (p * (m / 100 - 1)).toFixed(2) +
+              "%"
+            : "請輸入 0–100 的機率與非負倍率";
+        $("bonus").textContent =
+          $("stacks").value + " 層 → 傷害提升 " + $("stacks").value * 8 + "%";
+      }
+      for (let k of ["chance", "ratio", "stacks"]) $(k).oninput = update;
+      update();
+    }
+    function upgrades() {
+      $("content").innerHTML =
+        '<h2>養成資源試算</h2><article><div class="row"><select id="mode" aria-label="升級類型"><option>裝備部位強化</option><option>等級消耗</option></select><label>從 <input id="from" type="number" value="0"></label><label>到 <input id="to" type="number" value="10"></label></div><output id="cost"></output><p class="note">由起始等級加總至目標等級前一列。未計活動折扣，請先核對遊戲內下一級報價。強化係數每級增加 5 個百分點，不代表總傷害等比例增加。</p><div id="steps"></div></article>' +
+        fold(
+          "淬鍊 · 逐級消耗與成功率",
+          "<small>每列為該級設定，成功率和加成分開。若失敗可能重複消耗。</small>" +
+            D.forge
+              .map((r) =>
+                item(
+                  tag("Lv." + r[0]) +
+                    "加成 " +
+                    r[2] +
+                    "%　成功率 " +
+                    r[4] +
+                    "%<br>" +
+                    esc(r[3] || "未列材料"),
+                ),
+              )
+              .join(""),
+        ) +
+        fold(
+          "大師 · 檢查下一個門檻",
+          D.master
+            .map((r) =>
+              item(tag(r[0] + " " + r[1]) + esc(r[2]) + "<br>" + esc(r[3])),
+            )
+            .join(""),
+        );
+      function render() {
+        let equip = $("mode").selectedIndex === 0,
+          a = $("from").valueAsNumber,
+          b = $("to").valueAsNumber;
+        let valid =
+          Number.isInteger(a) &&
+          Number.isInteger(b) &&
+          a < b &&
+          a >= (equip ? 0 : 1) &&
+          b <= (equip ? 500 : 600);
+        $("steps").innerHTML = "";
+        if (!valid) {
+          $("cost").textContent =
+            "請輸入遞增的整數等級，範圍 " + (equip ? "0–500" : "1–600");
+          return;
+        }
+        let rows = (equip ? D.up : D.levels).filter(
+            (r) => r[0] >= a && r[0] < b,
+          ),
+          sum = (k) => num(rows.reduce((s, x) => s + x[k], 0));
+        $("cost").textContent = equip
+          ? "寒鐵石 " +
+            sum(4) +
+            "、銅錢 " +
+            sum(5) +
+            "。加成 " +
+            D.up[a][2] +
+            "% → " +
+            D.up[b][2] +
+            "%"
+          : "經驗丹 " + sum(1) + "、銅錢 " + sum(2) + "、突破材料 " + sum(4);
+        $("steps").innerHTML = fold(
+          "逐級核對",
+          rows
+            .map((r) =>
+              item(
+                tag("Lv." + r[0]) +
+                  (equip
+                    ? esc(r[3]) + "<br>裝備限制欄 " + r[1]
+                    : "經驗丹 " +
+                      num(r[1]) +
+                      "、銅錢 " +
+                      num(r[2]) +
+                      (r[4] ? "、道具 " + r[3] + " × " + r[4] : "")),
+              ),
+            )
+            .join(""),
+        );
+      }
+      $("mode").onchange = () => {
+        $("from").value = $("mode").selectedIndex;
+        render();
+      };
+      $("from").oninput = $("to").oninput = render;
+      render();
+    }
+    function go(i, q = "") {
+      $("tabs").innerHTML = tabs
+        .map(
+          (t, j) =>
+            '<button class="' +
+            (j === i ? "on" : "") +
+            '" onclick="go(' +
+            j +
+            ')">' +
+            t +
+            "</button>",
+        )
+        .join("");
+      $("tabs")
+        .querySelector(".on")
+        .scrollIntoView({ inline: "nearest", block: "nearest" });
+      const prof = ["力", "氣", "醫", "劍", "技"];
+      switch (i) {
+        case 0:
+          $("content").innerHTML = home();
+          break;
+        case 1:
+          list(D.heroes, hero, "俠客名、技能或效果，例如撕裂", q, prof);
+          break;
+        case 2:
+          list(
+            D.teams,
+            (r, o) =>
+              fold(
+                esc(r[0]),
+                "<p>" +
+                  esc(r[1]) +
+                  "</p><small>★ 為內建主力標記。下方為遊戲內推薦說明。</small><p>" +
+                  esc(r[2]) +
+                  "</p>",
+                o,
+              ),
+            "找隊伍、俠客或流派",
+            q,
+          );
+          break;
+        case 3:
+          list(
+            D.arts,
+            (r, o) =>
+              fold(
+                tag(r[2]) +
+                  esc(r[1]) +
+                  " <small>" +
+                  esc(r[4]) +
+                  " · " +
+                  r[0] +
+                  "</small>",
+                "<small>設定層級 " +
+                  r[3] +
+                  "，同名功法請比對說明。</small><p>" +
+                  esc(r[5]) +
+                  "</p>",
+                o,
+              ),
+            "名稱、編號或效果，例如會心",
+            q,
+            [...prof, "通用"],
+          );
+          break;
+        case 4:
+          battle();
+          break;
+        case 5:
+          list(
+            D.eq,
+            (r, o) =>
+              fold(
+                tag(r[2]) + esc(r[1]) + " <small>" + esc(r[7]) + "</small>",
+                "<p>" +
+                  ["", "武器", "衣服", "靴子", "頭冠"][r[3]] +
+                  " · 裝備階級 " +
+                  r[4] +
+                  " · 品質碼 " +
+                  r[5] +
+                  " · " +
+                  r[6] +
+                  " 星<br>附加詞條數 " +
+                  r[8] +
+                  " · 編號 " +
+                  r[0] +
+                  "</p>" +
+                  button(6, "試算強化"),
+                o,
+              ),
+            "裝備名或主屬性，例如暴擊點數",
+            q,
+            prof,
+          );
+          break;
+        case 6:
+          upgrades();
+          break;
+        case 7:
+          list(D.stages, stage, "章、章-關、地名或敵人，例如 5-3", q);
+          break;
+      }
+      scrollTo(0, 0);
+    }
+    go(0);
+  </script>
+</html>
