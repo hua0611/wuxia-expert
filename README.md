@@ -2,6 +2,18 @@
 
 從指定的台港澳 Android XAPK 建立繁中離線手冊和 17 張 CSV。網站可從手機瀏覽器搜尋俠客與技能、比對功法、試算強化成本、查主線首領。所有分析在本機執行，無須安裝遊戲或登入帳號。
 
+## REA 原始碼與本專案的分析程式
+
+- [REA 7.0.0 完整原始碼](vendor/rea/) · [核心程式](vendor/rea/src/) · [繁體中文說明](vendor/rea/docs/readme/README_zh-TW.md)
+- [本專案的 REA 分析程式](analyze_rea.py) · [欄位核對](check_rea.py) · [Unity 資源讀取](extract.py) · [資料解碼](read_tables.py) · [手冊產生器](build.py)
+
+`vendor/rea` 收錄 [morluto/rea 的 rea-agents-7.0.0 標籤](https://github.com/morluto/rea/tree/fc6867c5145d81031fe7637a56b75e4b720f20c9) 所指向的完整檔案樹。REA 由 morluto 開發，保留其 [MIT 授權](vendor/rea/LICENSE) 和 [第三方聲明](vendor/rea/THIRD_PARTY_NOTICES.md)。目錄樹識別碼為 `7cd67f4a20ec30b7f742be7cb9396899e68d88dd`。第三方程式沿用上游指定的五個 Git 子模組版本。若需要這些相依專案的內容，請在儲存庫根目錄執行下列指令。
+
+```sh
+git submodule update --init --recursive
+git rev-parse HEAD:vendor/rea
+```
+
 ## 建立手冊
 
 使用 Python 3.12，在專案根目錄執行以下指令。請自行準備可合法分析的 1.47 原始檔。解包時約需額外 3 GB 暫存空間。
@@ -15,6 +27,19 @@ python build.py
 ```
 
 開啟 `output/guide.html` 即可離線使用。用瀏覽器開啟並允許 JavaScript。手機若只顯示預覽，請先下載，再用瀏覽器開啟。解壓 `output/tables.zip` 可用試算表篩選原始數值。儲存庫僅包含工具、欄位定義與手冊範本。請勿將 XAPK、導出檔或本機快取提交至 Git。
+
+## 重跑 REA 分析
+
+先依上節安裝 Python 相依套件。使用 Node.js 24.22.3 和 npm 安裝與原始碼相符的 REA 7.0.0 發行版至本機快取。以下指令不會修改代理程式的 MCP 設定。
+
+```sh
+npm install --prefix .cache/cli --ignore-scripts --no-audit --no-fund rea-agents@7.0.0
+python analyze_rea.py /path/to/game.xapk --rea .cache/cli/node_modules/.bin/rea
+```
+
+程式會核對指定 XAPK 的 SHA-256，讀取 APK 簽章資訊與 IL2CPP 中繼資料，再以該版本 ARM64 資料中的型別描述核對 34 組結構。簽章資訊只列出宣告內容，不保證來源真實。報告存於本機 `.cache/rea/`，不會加入 Git。
+
+若也要解析 Android Manifest，請準備 Java 21 和 [jadx-headless-mcp 0.8.0 的 all.jar](https://github.com/1013503897/jadx-headless-mcp/releases/tag/v0.8.0)，在上述 Python 指令後加上 `--jadx /path/to/jadx-headless-mcp-0.8.0-all.jar`。程式會在使用前核對 JAR 的 SHA-256。
 
 ## 資料核對
 
