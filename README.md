@@ -1,4 +1,4 @@
-# 武俠大明星 1.47 推關手冊
+# 推關手冊 1.47
 
 從指定的台港澳 Android XAPK 建立繁中離線手冊和 17 張 CSV。網站可從手機瀏覽器搜尋俠客與技能、比對功法、試算強化成本、查主線首領。所有分析在本機執行，無須安裝遊戲或登入帳號。
 
@@ -51,13 +51,13 @@ python analyze_rea.py /path/to/game.xapk --rea .cache/cli/node_modules/.bin/rea
 
 ## 資料核對
 
-- 版本限定為 com.wxdmxtw.android 1.47，組建 47。SHA-256 為 `4cbd071c2d55880a950a036276f1fc64ad14879f116da1e7564e1c0286cca5d2`。其他版本可能改變陣列長度或欄位順序。
+- 版本限定為台港澳 Android 1.47，組建 47。SHA-256 為 `4cbd071c2d55880a950a036276f1fc64ad14879f116da1e7564e1c0286cca5d2`。其他版本可能改變陣列長度或欄位順序。
 - 用 REA 7.0.0 的 IL2CPP 中繼資料盤點欄位名稱、順序，再用 UnityPy 讀取 init_pack.apk 內的 TextAsset。可執行下列非必要的獨立核對，需 Node.js 24.22.3 或相容版本、unzip 及 npm。已驗證 34 組欄位名稱及順序。
 - 型別、固定陣列長度與 FP 的 32 位小數解讀由本版資料推定。逐表驗證大小與讀取終點。另核對主線每章關數、波次中的關卡與怪物 ID，以及前後兩套表的模型 ID。這些檢查無法證明所有欄位的遊戲語義。
 
 ```sh
 mkdir -p .cache
-unzip -p /path/to/game.xapk com.wxdmxtw.android.apk > .cache/base.apk
+unzip -p /path/to/game.xapk 'com.*.apk' > .cache/base.apk
 unzip -p .cache/base.apk assets/bin/Data/Managed/Metadata/global-metadata.dat > .cache/meta.dat
 npx --yes rea-agents@7.0.0 inspect-il2cpp-metadata "$PWD/.cache/meta.dat" --detail complete --json > .cache/rea.json
 python check_rea.py .cache/rea.json

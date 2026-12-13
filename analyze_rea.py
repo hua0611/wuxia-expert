@@ -102,7 +102,9 @@ def main():
         raise ValueError(f"Expected REA 7.0.0, got {version}")
     CACHE.mkdir(parents=True, exist_ok=True)
     with ZipFile(args.xapk) as package:
-        base = extract_member(package, "com.wxdmxtw.android.apk", "base.apk")
+        manifest = json.loads(package.read("manifest.json"))
+        [base_name] = [s["file"] for s in manifest["split_apks"] if s["id"] == "base"]
+        base = extract_member(package, base_name, "base.apk")
         split = extract_member(package, "config.arm64_v8a.apk", "arm64.apk")
     with ZipFile(base) as apk, ZipFile(split) as arm:
         metadata = extract_member(
@@ -117,7 +119,7 @@ def main():
         verify_file(args.jadx, JADX_SHA256)
         os.environ["REA_JADX_MCP_JAR"] = str(args.jadx.resolve())
         app = inspect(args.rea, "inspect-android-package", base, "android.json")
-        print(app["package_name"], app["version_name"])
+        print("Android version:", app["version_name"])
     print("Local reports:", CACHE)
 
 
