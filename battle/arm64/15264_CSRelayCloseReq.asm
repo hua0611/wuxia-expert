@@ -1,0 +1,83 @@
+; 102661  CSRelayCloseReq::.ctor()
+L0000  stp      x21, x20, [sp, #-0x20]!
+L0001  stp      x19, x30, [sp, #0x10]
+L0002  adrp     x21, ext_00000
+L0003  adrp     x20, ext_00184
+L0004  ldrb     w8, [x21, #0xbc1]
+L0005  ldr      x20, [x20, #0x548]
+L0006  mov      x19, x0
+L0007  tbnz     w8, #0, L0013
+L0008  adrp     x0, ext_00184
+L0009  ldr      x0, [x0, #0x548]
+L0010  bl       ext_00002
+L0011  mov      w8, #1
+L0012  strb     w8, [x21, #0xbc1]
+L0013  mov      x0, x19
+L0014  mov      x1, xzr
+L0015  bl       ext_00015
+L0016  ldr      x0, [x20]
+L0017  bl       ext_00004
+L0018  mov      x1, xzr
+L0019  mov      x20, x0
+L0020  bl       ext_00015
+L0021  str      x20, [x19, #0x10]
+L0022  ldp      x19, x30, [sp, #0x10]
+L0023  ldp      x21, x20, [sp], #0x20
+L0024  ret
+
+; 102662  CSRelayCloseReq::create()
+L0000  ret
+
+; 102663  CSRelayCloseReq::pack(destBuf, cutVer, stack)
+L0000  str      x20, [sp, #-0x20]!
+L0001  stp      x19, x30, [sp, #0x10]
+L0002  mov      x20, x0
+L0003  ldr      x0, [x0, #0x10]
+L0004  cbz      x0, L0024
+L0005  mov      w2, #1
+L0006  mov      x19, x1
+L0007  bl       CSRelayRoomInfo::pack
+L0008  cbnz     w0, L0015
+L0009  cbz      x19, L0024
+L0010  ldrb     w1, [x20, #0x18]
+L0011  mov      x0, x19
+L0012  mov      x2, xzr
+L0013  bl       ext_00557
+L0014  cbz      w0, L0018
+L0015  ldp      x19, x30, [sp, #0x10]
+L0016  ldr      x20, [sp], #0x20
+L0017  ret
+L0018  ldr      w1, [x20, #0x1c]
+L0019  mov      x0, x19
+L0020  ldp      x19, x30, [sp, #0x10]
+L0021  mov      x2, xzr
+L0022  ldr      x20, [sp], #0x20
+L0023  b        ext_00560
+L0024  bl       ext_00011
+
+; 102664  CSRelayCloseReq::unpack(srcBuf, cutVer, stack)
+L0000  str      x20, [sp, #-0x20]!
+L0001  stp      x19, x30, [sp, #0x10]
+L0002  mov      x20, x0
+L0003  ldr      x0, [x0, #0x10]
+L0004  cbz      x0, L0024
+L0005  mov      w2, #1
+L0006  mov      x19, x1
+L0007  bl       CSRelayRoomInfo::unpack
+L0008  cbnz     w0, L0015
+L0009  cbz      x19, L0024
+L0010  add      x1, x20, #0x18
+L0011  mov      x0, x19
+L0012  mov      x2, xzr
+L0013  bl       ext_00559
+L0014  cbz      w0, L0018
+L0015  ldp      x19, x30, [sp, #0x10]
+L0016  ldr      x20, [sp], #0x20
+L0017  ret
+L0018  mov      x0, x19
+L0019  ldp      x19, x30, [sp, #0x10]
+L0020  add      x1, x20, #0x1c
+L0021  mov      x2, xzr
+L0022  ldr      x20, [sp], #0x20
+L0023  b        ext_00561
+L0024  bl       ext_00011

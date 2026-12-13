@@ -9,3 +9,7 @@ __pycache__/
 .venv/
 output/
 .cache/
+
+!data/1.47/*.csv
+battle/tests/bin/
+battle/tests/obj/
