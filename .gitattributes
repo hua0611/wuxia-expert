@@ -1,1 +1,3 @@
 data/1.47/*.csv -text -whitespace
+data/1.47/combat/**/*.jsonl -diff -text
+data/1.47/combat/*.csv -text -whitespace

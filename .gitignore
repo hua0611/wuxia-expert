@@ -13,3 +13,4 @@ output/
 !data/1.47/*.csv
 battle/tests/bin/
 battle/tests/obj/
+!data/1.47/combat/*.csv

@@ -1,0 +1,974 @@
+{
+  "assets/resources/curve/skill/308101/308101_size.asset": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 6.6700001,
+        "inSlope": 1.1516082,
+        "outSlope": 1.1516082,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.080570243,
+        "value": 6.7627854,
+        "inSlope": 0.16336113,
+        "outSlope": 0.16336113,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.24520528,
+        "value": 6.6269803,
+        "inSlope": -0.18120961,
+        "outSlope": -0.18120961,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.37590209,
+        "value": 6.6874232,
+        "inSlope": -0.01978533,
+        "outSlope": -0.01978533,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.42997253,
+        "value": 6.6602778,
+        "inSlope": -0.18160143,
+        "outSlope": -0.18160143,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.5,
+        "value": 6.6700001,
+        "inSlope": 0.13883455,
+        "outSlope": 0.13883455,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/308101/308101_x.asset": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": -2.4743783,
+        "outSlope": -2.4743783,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.07697989,
+        "value": -0.19047737,
+        "inSlope": -0.092356086,
+        "outSlope": -0.092356086,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.20888062,
+        "value": 0.11153125,
+        "inSlope": 0.53875101,
+        "outSlope": 0.53875101,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.33611566,
+        "value": -0.042698503,
+        "inSlope": -0.34090185,
+        "outSlope": -0.34090185,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.4550465,
+        "value": 0.020377718,
+        "inSlope": 0.038526908,
+        "outSlope": 0.038526908,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.5,
+        "value": 0.0,
+        "inSlope": -0.45330665,
+        "outSlope": -0.45330665,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/308101/308101_y.asset": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 1.1928641,
+        "outSlope": 1.1928641,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.10415874,
+        "value": 0.12424721,
+        "inSlope": -0.2305994,
+        "outSlope": -0.2305994,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.210141,
+        "value": -0.05105412,
+        "inSlope": -0.60655963,
+        "outSlope": -0.60655963,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.37041691,
+        "value": 0.019618526,
+        "inSlope": -0.15811652,
+        "outSlope": -0.15811652,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.42206553,
+        "value": -0.019488603,
+        "inSlope": -0.25355637,
+        "outSlope": -0.25355637,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.5,
+        "value": 0.0,
+        "inSlope": 0.25006396,
+        "outSlope": 0.25006396,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/930315/skill_curve_size.asset": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 6.6700001,
+        "inSlope": 1.3619798,
+        "outSlope": 1.3619798,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.11762717,
+        "value": 6.8302059,
+        "inSlope": -1.7804132,
+        "outSlope": -1.7804132,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.16787373,
+        "value": 6.5828519,
+        "inSlope": -1.5827843,
+        "outSlope": -1.5827843,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.27003115,
+        "value": 6.7623668,
+        "inSlope": 0.044536352,
+        "outSlope": 0.044536352,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.34000838,
+        "value": 6.6456332,
+        "inSlope": -0.46291512,
+        "outSlope": -0.46291512,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.42604253,
+        "value": 6.7094994,
+        "inSlope": -0.24119508,
+        "outSlope": -0.24119508,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.46474081,
+        "value": 6.6621046,
+        "inSlope": -0.50039917,
+        "outSlope": -0.50039917,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.5,
+        "value": 6.6700001,
+        "inSlope": 0.22392659,
+        "outSlope": 0.22392659,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/930315/skill_curve_x.asset": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 1.65204,
+        "outSlope": 1.65204,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.19821167,
+        "value": 0.32745361,
+        "inSlope": -2.6399972,
+        "outSlope": -2.6399972,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.25870451,
+        "value": -0.091884851,
+        "inSlope": -3.2725272,
+        "outSlope": -3.2725272,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.50273824,
+        "value": 0.0025513899,
+        "inSlope": 0.3869803,
+        "outSlope": 0.3869803,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/930315/skill_curve_y.asset": {
+    "m_Curve": [
+      {
+        "time": 0.0066833496,
+        "value": -0.0021362305,
+        "inSlope": 2.9093001,
+        "outSlope": 2.9093001,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.12920547,
+        "value": 0.35431737,
+        "inSlope": -0.68844903,
+        "outSlope": -0.68844903,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.25191957,
+        "value": -0.17165959,
+        "inSlope": -1.7907646,
+        "outSlope": -1.7907646,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.49971169,
+        "value": 0.0029518472,
+        "inSlope": 0.704669,
+        "outSlope": 0.704669,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/930420/skill_curve_size.asset": {
+    "m_Curve": [
+      {
+        "time": 4.0999999,
+        "value": 6.6700001,
+        "inSlope": 1.5087448,
+        "outSlope": 1.5087448,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 4.1844912,
+        "value": 6.7974758,
+        "inSlope": -0.40598792,
+        "outSlope": -0.40598792,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 4.2880669,
+        "value": 6.5571055,
+        "inSlope": -0.42590076,
+        "outSlope": -0.42590076,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 4.3976688,
+        "value": 6.718102,
+        "inSlope": 0.33246824,
+        "outSlope": 0.33246824,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 4.5075555,
+        "value": 6.629755,
+        "inSlope": -0.1843197,
+        "outSlope": -0.1843197,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 4.5999999,
+        "value": 6.6700001,
+        "inSlope": 0.43534327,
+        "outSlope": 0.43534327,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/930420/skill_curve_size_1.asset": {
+    "m_Curve": [
+      {
+        "time": 2.7,
+        "value": 6.6700001,
+        "inSlope": 0.31937948,
+        "outSlope": 0.31937948,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 2.8025401,
+        "value": 6.7027493,
+        "inSlope": -0.06832619,
+        "outSlope": -0.06832619,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 2.9206536,
+        "value": 6.6488857,
+        "inSlope": -0.094964251,
+        "outSlope": -0.094964251,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 3.0,
+        "value": 6.6700001,
+        "inSlope": 0.26610336,
+        "outSlope": 0.26610336,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/930420/skill_curve_x.asset": {
+    "m_Curve": [
+      {
+        "time": 4.0999999,
+        "value": 0.0,
+        "inSlope": 2.039566,
+        "outSlope": 2.039566,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 4.2500916,
+        "value": 0.30612183,
+        "inSlope": -0.11106992,
+        "outSlope": -0.11106992,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 4.4517589,
+        "value": -0.14999032,
+        "inSlope": -0.62495285,
+        "outSlope": -0.62495285,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 4.5999999,
+        "value": 0.0,
+        "inSlope": 1.0118002,
+        "outSlope": 1.0118002,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/930420/skill_curve_x_1.asset": {
+    "m_Curve": [
+      {
+        "time": 2.7,
+        "value": 0.0,
+        "inSlope": 0.99364108,
+        "outSlope": 0.99364108,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 2.7988222,
+        "value": 0.098193713,
+        "inSlope": -0.1932514,
+        "outSlope": -0.1932514,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 2.9045494,
+        "value": -0.047725026,
+        "inSlope": -0.44007349,
+        "outSlope": -0.44007349,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 3.0,
+        "value": 0.0,
+        "inSlope": 0.49999693,
+        "outSlope": 0.49999693,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/930420/skill_curve_y.asset": {
+    "m_Curve": [
+      {
+        "time": 4.0999999,
+        "value": 0.0,
+        "inSlope": 3.2042439,
+        "outSlope": 3.2042439,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 4.2121525,
+        "value": 0.35936421,
+        "inSlope": 0.18441582,
+        "outSlope": 0.18441582,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 4.3954744,
+        "value": -0.16042912,
+        "inSlope": -1.0255077,
+        "outSlope": -1.0255077,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 4.5999999,
+        "value": 0.0,
+        "inSlope": 0.78439677,
+        "outSlope": 0.78439677,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/930420/skill_curve_y_1.asset": {
+    "m_Curve": [
+      {
+        "time": 2.7000549,
+        "value": 0.0,
+        "inSlope": 1.002154,
+        "outSlope": 1.002154,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 2.7999856,
+        "value": 0.10014601,
+        "inSlope": -0.028431892,
+        "outSlope": -0.028431892,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 2.9438667,
+        "value": -0.05222661,
+        "inSlope": -0.064306974,
+        "outSlope": -0.064306974,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 3.0,
+        "value": 0.0,
+        "inSlope": 0.93040383,
+        "outSlope": 0.93040383,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/932015/skill_curve_size.asset": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 6.6700001,
+        "inSlope": 3.5373955,
+        "outSlope": 3.5373955,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.10319236,
+        "value": 7.0350323,
+        "inSlope": -3.4550433,
+        "outSlope": -3.4550433,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.15722309,
+        "value": 6.4705472,
+        "inSlope": -3.5497756,
+        "outSlope": -3.5497756,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.28132266,
+        "value": 6.886024,
+        "inSlope": -1.2888383,
+        "outSlope": -1.2888383,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.33750594,
+        "value": 6.5531039,
+        "inSlope": -1.6271131,
+        "outSlope": -1.6271131,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.41725346,
+        "value": 6.76614,
+        "inSlope": -0.12872195,
+        "outSlope": -0.12872195,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.4666329,
+        "value": 6.6215162,
+        "inSlope": -0.7378909,
+        "outSlope": -0.7378909,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.5,
+        "value": 6.6700001,
+        "inSlope": 1.4530436,
+        "outSlope": 1.4530436,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/932015/skill_curve_x.asset": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 1.65204,
+        "outSlope": 1.65204,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.19821167,
+        "value": 0.32745361,
+        "inSlope": -2.6399972,
+        "outSlope": -2.6399972,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.25870451,
+        "value": -0.091884851,
+        "inSlope": -3.2725272,
+        "outSlope": -3.2725272,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.50273824,
+        "value": 0.0025513899,
+        "inSlope": 0.3869803,
+        "outSlope": 0.3869803,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/932015/skill_curve_y.asset": {
+    "m_Curve": [
+      {
+        "time": 0.0066833496,
+        "value": -0.0021362305,
+        "inSlope": 2.9093001,
+        "outSlope": 2.9093001,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.12920547,
+        "value": 0.35431737,
+        "inSlope": -0.68844903,
+        "outSlope": -0.68844903,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.25191957,
+        "value": -0.17165959,
+        "inSlope": -1.7907646,
+        "outSlope": -1.7907646,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.49971169,
+        "value": 0.0029518472,
+        "inSlope": 0.704669,
+        "outSlope": 0.704669,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/skill_curve_size.asset": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 6.6700001,
+        "inSlope": 4.4202313,
+        "outSlope": 4.4202313,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.070569068,
+        "value": 6.9819317,
+        "inSlope": -12.093377,
+        "outSlope": -12.093377,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.086941108,
+        "value": 6.513577,
+        "inSlope": -11.559669,
+        "outSlope": -11.559669,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.17562133,
+        "value": 7.0002227,
+        "inSlope": -0.96482944,
+        "outSlope": -0.96482944,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.23856793,
+        "value": 6.5333285,
+        "inSlope": -1.627949,
+        "outSlope": -1.627949,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.32923421,
+        "value": 6.9106278,
+        "inSlope": -0.31173658,
+        "outSlope": -0.31173658,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.42396933,
+        "value": 6.4573317,
+        "inSlope": -0.99387014,
+        "outSlope": -0.99387014,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.5,
+        "value": 6.6700001,
+        "inSlope": 2.7971399,
+        "outSlope": 2.7971399,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/skill_curve_x.asset": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 1.3945681,
+        "outSlope": 1.3945681,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.20703125,
+        "value": 0.28871918,
+        "inSlope": -5.2090368,
+        "outSlope": -5.2090368,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.24402556,
+        "value": -0.14828134,
+        "inSlope": -3.6973448,
+        "outSlope": -3.6973448,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.34219444,
+        "value": 0.28542411,
+        "inSlope": 1.3279932,
+        "outSlope": 1.3279932,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.50273824,
+        "value": 0.0025513899,
+        "inSlope": -1.7619661,
+        "outSlope": -1.7619661,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "assets/resources/curve/skill/skill_curve_y.asset": {
+    "m_Curve": [
+      {
+        "time": 0.0066833496,
+        "value": -0.0021362305,
+        "inSlope": 4.1507182,
+        "outSlope": 4.1507182,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.095178366,
+        "value": 0.36518162,
+        "inSlope": -1.3629837,
+        "outSlope": -1.3629837,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.1777008,
+        "value": -0.20229924,
+        "inSlope": -1.2079511,
+        "outSlope": -1.2079511,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.28154501,
+        "value": 0.26092732,
+        "inSlope": 1.6391569,
+        "outSlope": 1.6391569,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.33333334
+      },
+      {
+        "time": 0.49971169,
+        "value": 0.0029518472,
+        "inSlope": -1.1824696,
+        "outSlope": -1.1824696,
+        "weightedMode": 0,
+        "inWeight": 0.33333334,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  }
+}

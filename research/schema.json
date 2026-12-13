@@ -1,0 +1,274 @@
+{
+  "fp_AITaskConfig": {
+    "ID": "I",
+    "Type": "I",
+    "SubAIList": "[]UInt32",
+    "Param": "[]FP",
+    "Conditions": "[]AIConditionConfig"
+  },
+  "fp_AIConditionConfig": {
+    "ConditionType": "i",
+    "Params": "[]FP"
+  },
+  "fp_BuffConfig": {
+    "BuffID": "i",
+    "TimeType": "B",
+    "ReplaceType": "B",
+    "BuffType": "B",
+    "StackMaxNum": "i",
+    "BuffMaxNum": "i",
+    "BuffMutualExclusivityGroupID": "i",
+    "BuffMutualExclusivityPriority": "i",
+    "State": "BuffTriggleState",
+    "ImmunityAttrID": "s",
+    "ClearType": "B",
+    "ClearTypeParam": "i"
+  },
+  "fp_BuffDotTickConfig": {
+    "TickTime": "FP",
+    "TickWhenAdd": "B"
+  },
+  "fp_BuffDotAttrDamageData": {
+    "AttrType": "i",
+    "Param1": "FP",
+    "Param2": "FP",
+    "Param3": "FP",
+    "Param4": "FP",
+    "Param5": "FP"
+  },
+  "fp_BuffFuncData": {
+    "FuncId": "i",
+    "FuncParam": "[]FP"
+  },
+  "fp_BuffAttrConfig": {
+    "BuffID": "i",
+    "StackNum": "i",
+    "DurTime": "FP",
+    "RemoveWhenDie": "B",
+    "DotDamageData": "BuffDotAttrDamageData",
+    "DotTickConfig": "BuffDotTickConfig",
+    "AttrData": "[]ResAttrImpactData",
+    "FuncData": "BuffFuncData",
+    "GlobalAttrID": "[]Int32"
+  },
+  "fp_BuffGlobalAttrConfig": {
+    "ID": "i",
+    "Attr": "ResAttrImpactData",
+    "Param": "[]FP"
+  },
+  "fp_BuffTriggleState": {
+    "StateID": "H",
+    "StateParam": "FP"
+  },
+  "fp_BuffStateForbidRule": {
+    "StateID": "i",
+    "MoveForbid": "B",
+    "MoveToBack": "B",
+    "AttackForbid": "B",
+    "DontConsumeBullets": "B",
+    "BanedDebuff": "B",
+    "LossOfBarrier": "B",
+    "Invisible": "B",
+    "Invincible": "B",
+    "NotToBeSelected": "B",
+    "ForbidAttackBack": "B"
+  },
+  "fp_BattleRougeConfig": {
+    "LibID": "I",
+    "ID": "I",
+    "SkillArray": "[]UInt32",
+    "IsCost": "B",
+    "Weight": "I"
+  },
+  "fp_GamePlaySkillCfg": {
+    "SkillId": "I",
+    "FuncType": "i",
+    "FuncParam": "[]FP",
+    "GongFaIDLst": "[]UInt32"
+  },
+  "fp_GamePlaySkillGroupCfg": {
+    "GroupId": "I",
+    "ID": "i",
+    "BuffID": "I",
+    "DeBuffID": "I"
+  },
+  "fp_GamePlayGongFaCfg": {
+    "GongFaID": "I",
+    "GongFaLevel": "i",
+    "GongFaBelongProfession": "i",
+    "GongFaTag": "B",
+    "SkillID": "[]Int32"
+  },
+  "fp_SkillRandomConfig": {
+    "RandomLibID": "I",
+    "RandomID": "I",
+    "SkillGroupID": "I",
+    "PreSkillGroupIDList": "[]UInt32",
+    "BindID": "I",
+    "RandomType": "B",
+    "Weights": "I"
+  },
+  "fp_SkillRandomLibSelectTypeCfg": {
+    "RandomLibID": "I",
+    "SkillSelectType": "B"
+  },
+  "fp_BornAreaConfig": {
+    "AreaID": "I",
+    "AreaType": "B",
+    "BornPos": "LevelPos",
+    "Radius": "LevelPos"
+  },
+  "fp_LevelPos": {
+    "X": "FP",
+    "Y": "FP"
+  },
+  "fp_GridPos": {
+    "X": "FP",
+    "Y": "FP"
+  },
+  "fp_LevelMapConfig": {
+    "MapID": "I",
+    "HeroGridPos": "[]GridPos",
+    "DoorPosX": "FP",
+    "DoorPosY": "FP"
+  },
+  "fp_FenceBasicConfig": {
+    "FenceID": "I",
+    "ModelID": "I",
+    "BuffList": "[]UInt32"
+  },
+  "fp_FenceStarConfig": {
+    "FenceID": "I",
+    "StarLevel": "H",
+    "FenceGlobalAttrList": "[]ResAttrImpactData"
+  },
+  "fp_FenceTalentUpgradeConfig": {
+    "TalentID": "I",
+    "TalentLevel": "i",
+    "BuffIDList": "[]UInt32",
+    "FenceGlobalAttrList": "[]ResAttrImpactData"
+  },
+  "fp_FenceUpgradeConfig": {
+    "UpgradeLevel": "H",
+    "HpAttackRate": "FP"
+  },
+  "fp_FuncParamConfig": {
+    "FuncID": "i",
+    "FuncVal": "FP"
+  },
+  "BattleLvUpConfig": {
+    "LvUpLibId": "i",
+    "LvNum": "i",
+    "NeedExp": "i",
+    "BoxLibId": "I"
+  },
+  "LevelMapConfig": {
+    "MapID": "I",
+    "BackgroundPath": "s",
+    "ModelPath": "s",
+    "ItemPath": "s",
+    "ItemOffsetX": "f",
+    "ItemOffsetZ": "f",
+    "MapEffectInfos": "[]MapEffectInfo",
+    "HeroGridPos": "[]GridPos",
+    "MaskGroupID": "I",
+    "MaskBg": "s",
+    "LoopID": "I",
+    "DoorPosX": "f",
+    "DoorPosY": "f"
+  },
+  "MapEffectInfo": {
+    "EffectPath": "s",
+    "Scale": "f",
+    "EffectPos": "Pos",
+    "Sortlayer": "i"
+  },
+  "Pos": {
+    "X": "f",
+    "Y": "f"
+  },
+  "GridPos": {
+    "X": "f",
+    "Y": "f"
+  },
+  "BattleRougeConfig": {
+    "LibID": "I",
+    "ID": "I",
+    "EventName": "s",
+    "EventDesc": "s",
+    "SkillArray": "[]UInt32",
+    "Rarity": "B",
+    "IsCost": "B",
+    "Weight": "I",
+    "EventType": "B",
+    "EventBg": "s",
+    "EventIcon": "s",
+    "EventIconKuang": "s",
+    "EventTagBg": "s",
+    "EventTagTextOutlineColor": "s",
+    "EventSmallBg": "s"
+  },
+  "BuffConfig": {
+    "BuffID": "i",
+    "BuffVisualID": "i",
+    "BuffTipsID": "i",
+    "TimeType": "B",
+    "ReplaceType": "B",
+    "BuffType": "B",
+    "StackMaxNum": "i",
+    "BuffMaxNum": "i",
+    "BuffMutualExclusivityGroupID": "i",
+    "BuffMutualExclusivityPriority": "i",
+    "State": "BuffTriggleState",
+    "ImmunityAttrID": "s",
+    "ClearType": "B",
+    "ClearTypeParam": "i",
+    "ShowBossIcon": "B",
+    "BuffIcon": "s",
+    "BuffDesc": "s"
+  },
+  "BuffTriggleState": {
+    "StateID": "H",
+    "StateParam": "f"
+  },
+  "FenceBasicConfig": {
+    "FenceID": "I",
+    "FenceName": "s",
+    "Quality": "i",
+    "QualityTag": "s",
+    "ActivateItemID": "I",
+    "ActivateItemNum": "I",
+    "ModelID": "I",
+    "PosX": "i",
+    "PosY": "i",
+    "Scale": "i",
+    "BuffList": "[]UInt32",
+    "ShowType": "I",
+    "BackGround": "s",
+    "StandingIcon": "s",
+    "ImgDeco": "s",
+    "EffectDown": "I",
+    "EffectUp": "I",
+    "DecoModelID": "I",
+    "SkinListIcon": "s",
+    "PvpBattleEffect": "s",
+    "BgEffect": "i",
+    "UpgradeEffect": "i",
+    "StarUpEffect": "i",
+    "AudioID": "i",
+    "FenceDesc": "s",
+    "ObtainWay": "s",
+    "IsAutoActivate": "B",
+    "DisableSlotEquip": "B"
+  },
+  "GamePlaySkillGroupCfg": {
+    "GroupId": "I",
+    "ID": "i",
+    "BuffID": "I",
+    "BuffIcon": "s",
+    "BuffDesc": "s",
+    "DeBuffID": "I",
+    "DeBuffIcon": "s",
+    "DeBuffDesc": "s"
+  }
+}

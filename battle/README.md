@@ -2,6 +2,8 @@
 
 這份資料來自 Android ARM64 組建 47 的本機 XAPK。Unity IL2CPP 已把遊戲邏輯編譯成原生程式，安裝包中沒有原始 C# 專案。[反組譯清單](arm64/)保留能核對到的指令，[CombatMath.cs](CombatMath.cs) 則以可獨立編譯的 C# 重建部分算式。這些檔案不包含 Unity 引擎本身的原始碼，也無法直接還原整款遊戲。
 
+先讀[暴擊、護甲、傷害與幀率](formulas.md)，或查[技能時間軸、Buff 與怪物 AI](../data/1.47/combat/)。
+
 ## 從哪裡開始讀
 
 | 想了解的問題 | 程式位置 | 可搭配的資料 |
@@ -42,4 +44,4 @@ python export_battle.py
 dotnet run --project battle/tests/Verify.csproj --configuration Release
 ```
 
-C# 使用帶符號 Q32.32 定點數。1 以 4294967296 表示。測試以 .NET 8 的 BigInteger 參照運算核對 10,000 組乘法，另測 11 個公式案例。這些測試只驗證重建程式自身與指定算式，未做遊戲執行結果比對。若在 Unity 專案中使用，只需複製 CombatMath.cs。
+C# 使用帶符號 Q32.32 定點數。1 以 4294967296 表示。測試以 .NET 8 的 BigInteger 參照運算核對 10,000 組乘法，另測暴擊、護甲、判定、跳傷、幀率和多階段計算案例。這些測試只驗證重建程式自身與指定算式，未做遊戲執行結果比對。若在 Unity 專案中使用，只需複製 CombatMath.cs。
