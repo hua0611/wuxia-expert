@@ -1,0 +1,9 @@
+# Empty trailing fields in member indexes are intentional.
+Reference/Metadata/*.tsv text eol=lf whitespace=-blank-at-eol
+*.csv text eol=lf
+*.cs text eol=lf
+*.meta text eol=lf
+*.unity text eol=lf
+*.asset text eol=lf
+*.gz binary
+*.pdf binary

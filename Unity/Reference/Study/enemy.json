@@ -1,0 +1,364 @@
+{
+  "enemy": {
+    "MonsterID": "136322",
+    "名稱": "精英怪37-免傷怪",
+    "ModelID": "91037",
+    "AIID": "910371",
+    "行為樹行號": "71",
+    "Skills": "910371 910372",
+    "SkillDispIDs": "910371 910372",
+    "AttachBuffs": "1104",
+    "AttachSkill": "0",
+    "DiedDestroyTime": "1.0"
+  },
+  "ai": {
+    "root": 910371,
+    "nodes": [
+      {
+        "id": 910371,
+        "type": "SequeneceType",
+        "children": [
+          1000,
+          1004,
+          910372
+        ],
+        "param": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "conditions": []
+      },
+      {
+        "id": 1000,
+        "type": "HorizontalMoveType",
+        "children": [],
+        "param": [
+          1.0,
+          1.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "conditions": []
+      },
+      {
+        "id": 1004,
+        "type": "ToMiniPosMoveType",
+        "children": [],
+        "param": [
+          2.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "conditions": []
+      },
+      {
+        "id": 910372,
+        "type": "SequeneceType",
+        "children": [
+          1021
+        ],
+        "param": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "conditions": []
+      },
+      {
+        "id": 1021,
+        "type": "BasePlayerDistance",
+        "children": [
+          900002,
+          1004,
+          1004
+        ],
+        "param": [
+          2.5,
+          30.0,
+          1.0,
+          1.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "conditions": []
+      },
+      {
+        "id": 900002,
+        "type": "SequeneceType",
+        "children": [
+          702,
+          604
+        ],
+        "param": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "conditions": []
+      },
+      {
+        "id": 702,
+        "type": "SkillAttackType",
+        "children": [],
+        "param": [
+          0.0,
+          1.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "conditions": []
+      },
+      {
+        "id": 604,
+        "type": "WaitType",
+        "children": [],
+        "param": [
+          2.5,
+          2.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "conditions": []
+      }
+    ],
+    "missing": []
+  },
+  "skills": {
+    "910371": {
+      "SkillID": "910371",
+      "名稱": "精英怪37-免伤怪 技能",
+      "SkillDispID": "910371",
+      "檔名": "016.jsonl",
+      "行號": "167",
+      "位置類型": "",
+      "SkillType": "0",
+      "SkillCD": "0.0",
+      "skillAttackCD": "2.0",
+      "SkillReloadTime": "0.0",
+      "BuffID": ""
+    },
+    "910372": {
+      "SkillID": "910372",
+      "名稱": "精英怪37-免伤怪 普攻",
+      "SkillDispID": "910372",
+      "檔名": "018.jsonl",
+      "行號": "184",
+      "位置類型": "",
+      "SkillType": "0",
+      "SkillCD": "0.0",
+      "skillAttackCD": "2.0",
+      "SkillReloadTime": "0.0",
+      "BuffID": ""
+    }
+  },
+  "display": {
+    "910371": {
+      "timeline": [
+        {
+          "SkillDispID": "910371",
+          "元素": "m_allElemAnimation",
+          "序號": "1",
+          "觸發類型": "TriggerTypeRange",
+          "起始事件": "1",
+          "起始時間": "0.0",
+          "結束事件": "1",
+          "結束時間": "1.0",
+          "動畫時長": "0.0",
+          "震動時間": ""
+        },
+        {
+          "SkillDispID": "910371",
+          "元素": "m_allElemShootPoint",
+          "序號": "1",
+          "觸發類型": "TriggerTypeRange",
+          "起始事件": "1",
+          "起始時間": "0.0",
+          "結束事件": "1",
+          "結束時間": "1.0",
+          "動畫時長": "",
+          "震動時間": ""
+        }
+      ],
+      "bullets": [],
+      "buff_events": []
+    },
+    "910372": {
+      "timeline": [
+        {
+          "SkillDispID": "910372",
+          "元素": "m_allElemAnimation",
+          "序號": "1",
+          "觸發類型": "TriggerTypeRange",
+          "起始事件": "1",
+          "起始時間": "0.0",
+          "結束事件": "1",
+          "結束時間": "1.0",
+          "動畫時長": "0.5",
+          "震動時間": ""
+        },
+        {
+          "SkillDispID": "910372",
+          "元素": "m_allElemEffect",
+          "序號": "1",
+          "觸發類型": "TriggerTypeRepeat",
+          "起始事件": "0",
+          "起始時間": "0.0",
+          "結束事件": "0",
+          "結束時間": "0.0",
+          "動畫時長": "",
+          "震動時間": ""
+        },
+        {
+          "SkillDispID": "910372",
+          "元素": "m_allElemEffect",
+          "序號": "2",
+          "觸發類型": "TriggerTypeRange",
+          "起始事件": "1",
+          "起始時間": "0.4000000059604645",
+          "結束事件": "1",
+          "結束時間": "1.0",
+          "動畫時長": "",
+          "震動時間": ""
+        },
+        {
+          "SkillDispID": "910372",
+          "元素": "m_allElemBullet",
+          "序號": "1",
+          "觸發類型": "TriggerTypeRange",
+          "起始事件": "1",
+          "起始時間": "0.4000000059604645",
+          "結束事件": "1",
+          "結束時間": "1.0",
+          "動畫時長": "",
+          "震動時間": ""
+        }
+      ],
+      "bullets": [
+        {
+          "SkillDispID": "910372",
+          "序號": "1",
+          "起始事件": "1",
+          "起始時間": "0.4000000059604645",
+          "結束事件": "1",
+          "結束時間": "1.0",
+          "類型": "FlyBullet",
+          "初速": "99.0",
+          "加速度": "0.0",
+          "延遲移動": "0.0",
+          "檢測": "SphereRay",
+          "半徑": "0.30000001192092896",
+          "射程": "30.0",
+          "自動數量": "1",
+          "角度間隔": "0.0",
+          "連射數": "0",
+          "連射間隔": "0.10000000009313226",
+          "命中方式": "HitNormal",
+          "反射距離": "-1.0",
+          "反射次數": "0",
+          "穿透數": "0",
+          "貝茲點資料數": "0"
+        }
+      ],
+      "buff_events": []
+    }
+  },
+  "buffs": [
+    {
+      "BuffID": "1104",
+      "StackNum": "1",
+      "層數上限": "0",
+      "替換規則": "BUFF_REPLACE_INSTEAD",
+      "持續時間": "0.0",
+      "TickTime": "0.0",
+      "TickWhenAdd": "0",
+      "DotAttrType": "0",
+      "狀態": "BUFF_STATE_NOT_TO_BE_HURT",
+      "解除方式": "BuffClearTypeBeAttack",
+      "解除參數": "3",
+      "功能": "FuncNone",
+      "BuffAttr行號": "3440"
+    }
+  ],
+  "gaps": [],
+  "buff1104": {
+    "BuffID": 1104,
+    "TimeType": 1,
+    "ReplaceType": 0,
+    "BuffType": 0,
+    "StackMaxNum": 0,
+    "BuffMaxNum": 0,
+    "BuffMutualExclusivityGroupID": 0,
+    "BuffMutualExclusivityPriority": 0,
+    "State": {
+      "StateID": 25,
+      "StateParam": 0.0
+    },
+    "ImmunityAttrID": "",
+    "ClearType": 9,
+    "ClearTypeParam": 3
+  },
+  "state25": {
+    "StateID": 25,
+    "MoveForbid": 0,
+    "MoveToBack": 0,
+    "AttackForbid": 0,
+    "DontConsumeBullets": 0,
+    "BanedDebuff": 0,
+    "LossOfBarrier": 0,
+    "Invisible": 0,
+    "Invincible": 1,
+    "NotToBeSelected": 0,
+    "ForbidAttackBack": 0
+  }
+}

@@ -1,0 +1,886 @@
+{
+  "sceneCount": 2,
+  "unityVersion": "2022.3.62f2c1",
+  "player": {
+    "defaultScreenOrientation": 4,
+    "defaultScreenWidth": 1024,
+    "defaultScreenHeight": 768,
+    "allowedAutorotateToPortrait": false,
+    "allowedAutorotateToPortraitUpsideDown": false,
+    "allowedAutorotateToLandscapeRight": true,
+    "allowedAutorotateToLandscapeLeft": true,
+    "m_ActiveColorSpace": 0,
+    "m_MTRendering": true,
+    "targetPixelDensity": 30,
+    "androidStartInFullscreen": true,
+    "androidRenderOutsideSafeArea": false,
+    "androidFullscreenMode": 1
+  },
+  "time": {
+    "Fixed Timestep": 0.019999999552965164,
+    "Maximum Allowed Timestep": 0.3333333432674408,
+    "m_TimeScale": 1.0,
+    "Maximum Particle Timestep": 0.029999999329447746
+  },
+  "layers": [
+    "Default",
+    "TransparentFX",
+    "Ignore Raycast",
+    "",
+    "Water",
+    "UI",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Effect",
+    "Invisible",
+    "",
+    "Actor_Atk",
+    "",
+    "Collider_Atk_Box",
+    "",
+    "UI_Actor",
+    "",
+    "",
+    "reserve1",
+    "reserve2",
+    "reserve3",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "sortingLayers": [
+    {
+      "name": "MapBackground",
+      "uniqueID": 3249510419
+    },
+    {
+      "name": "Shadow",
+      "uniqueID": 1426908109
+    },
+    {
+      "name": "Shadow1",
+      "uniqueID": 1808629915
+    },
+    {
+      "name": "Actor",
+      "uniqueID": 784313459
+    },
+    {
+      "name": "Actor2",
+      "uniqueID": 1342607521
+    },
+    {
+      "name": "Actor3",
+      "uniqueID": 1740873431
+    },
+    {
+      "name": "reserve1",
+      "uniqueID": 3451474293
+    },
+    {
+      "name": "reserve2",
+      "uniqueID": 618756497
+    },
+    {
+      "name": "reserve3",
+      "uniqueID": 506026925
+    },
+    {
+      "name": "Default",
+      "uniqueID": 0
+    },
+    {
+      "name": "Default1",
+      "uniqueID": 438584943
+    },
+    {
+      "name": "Default2",
+      "uniqueID": 2461719725
+    }
+  ],
+  "physics": {
+    "m_Gravity": {
+      "x": 0.0,
+      "y": -9.8100004196167,
+      "z": 0.0
+    },
+    "m_DefaultSolverIterations": 6,
+    "m_SimulationMode": 0,
+    "m_DefaultContactOffset": 0.009999999776482582
+  },
+  "physics2D": {
+    "m_Gravity": {
+      "x": 0.0,
+      "y": -9.8100004196167
+    },
+    "m_SimulationMode": 0
+  },
+  "qualityIndex": 0,
+  "quality": [
+    {
+      "pixelLightCount": 3,
+      "shadows": 2,
+      "shadowResolution": 2,
+      "shadowProjection": 1,
+      "shadowCascades": 1,
+      "shadowDistance": 15.0,
+      "skinWeights": 2,
+      "anisotropicTextures": 1,
+      "antiAliasing": 0,
+      "vSyncCount": 0,
+      "lodBias": 1.0,
+      "maximumLODLevel": 0,
+      "particleRaycastBudget": 64
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "BaseLayout0.unity",
+      "sourceObjects": {
+        "GameObject": 35,
+        "Transform": 3,
+        "Camera": 1,
+        "RenderSettings": 1,
+        "LightmapSettings": 1,
+        "NavMeshSettings": 1,
+        "CanvasRenderer": 22,
+        "Canvas": 2,
+        "RectTransform": 32,
+        "MonoBehaviour": 53
+      },
+      "keptObjects": 95,
+      "rootTransformIds": [
+        37
+      ],
+      "nodes": [
+        {
+          "gameObject": 1,
+          "label": "ImageBg",
+          "transform": 67,
+          "parentTransform": 79,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 2,
+          "label": "ImageTitleBg",
+          "transform": 68,
+          "parentTransform": 94,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 3,
+          "label": "Fill Area",
+          "transform": 69,
+          "parentTransform": 84,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 0
+        },
+        {
+          "gameObject": 4,
+          "label": "Title",
+          "transform": 70,
+          "parentTransform": 79,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 2
+        },
+        {
+          "gameObject": 5,
+          "label": "Content",
+          "transform": 71,
+          "parentTransform": 79,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 6,
+          "label": "GoButton",
+          "transform": 72,
+          "parentTransform": 79,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 7,
+          "label": "ButtonHelp",
+          "transform": 73,
+          "parentTransform": 72,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 8,
+          "label": "Title",
+          "transform": 74,
+          "parentTransform": 81,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 9,
+          "label": "Logo",
+          "transform": 75,
+          "parentTransform": 91,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 10,
+          "label": "Handle Slide Area",
+          "transform": 76,
+          "parentTransform": 84,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 0
+        },
+        {
+          "gameObject": 11,
+          "label": "Title",
+          "transform": 77,
+          "parentTransform": 90,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 12,
+          "label": "Title",
+          "transform": 78,
+          "parentTransform": 73,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 13,
+          "label": "ConfirmUIIos",
+          "transform": 79,
+          "parentTransform": 91,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 14,
+          "label": "Background",
+          "transform": 80,
+          "parentTransform": 84,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 15,
+          "label": "ButtonConfirm",
+          "transform": 81,
+          "parentTransform": 89,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 16,
+          "label": "ButtonCancel",
+          "transform": 82,
+          "parentTransform": 89,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 17,
+          "label": "Content",
+          "transform": 83,
+          "parentTransform": 96,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 18,
+          "label": "Progress",
+          "transform": 84,
+          "parentTransform": 94,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 19,
+          "label": "ImageBg",
+          "transform": 85,
+          "parentTransform": 96,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 20,
+          "label": "Title",
+          "transform": 86,
+          "parentTransform": 82,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 21,
+          "label": "Handle",
+          "transform": 87,
+          "parentTransform": 76,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 22,
+          "label": "Fill",
+          "transform": 88,
+          "parentTransform": 69,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 23,
+          "label": "GoButton",
+          "transform": 89,
+          "parentTransform": 96,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 24,
+          "label": "ButtonConfirm",
+          "transform": 90,
+          "parentTransform": 72,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 25,
+          "label": "Version",
+          "transform": 92,
+          "parentTransform": 91,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 26,
+          "label": "GameRelease",
+          "transform": 91,
+          "parentTransform": 98,
+          "keptComponents": [
+            "RectTransform",
+            "Canvas"
+          ],
+          "omittedComponents": 2
+        },
+        {
+          "gameObject": 27,
+          "label": "LoadingPannel",
+          "transform": 94,
+          "parentTransform": 91,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 0
+        },
+        {
+          "gameObject": 28,
+          "label": "Background1",
+          "transform": 93,
+          "parentTransform": 91,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 2
+        },
+        {
+          "gameObject": 29,
+          "label": "Title",
+          "transform": 95,
+          "parentTransform": 96,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 2
+        },
+        {
+          "gameObject": 30,
+          "label": "ConfirmUI",
+          "transform": 96,
+          "parentTransform": 91,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 31,
+          "label": "Title",
+          "transform": 97,
+          "parentTransform": 94,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 2
+        },
+        {
+          "gameObject": 32,
+          "label": "Camera",
+          "transform": 36,
+          "parentTransform": 37,
+          "keptComponents": [
+            "Transform",
+            "Camera"
+          ],
+          "omittedComponents": 0
+        },
+        {
+          "gameObject": 33,
+          "label": "UIRoot",
+          "transform": 37,
+          "parentTransform": 0,
+          "keptComponents": [
+            "Transform"
+          ],
+          "omittedComponents": 0
+        },
+        {
+          "gameObject": 34,
+          "label": "EventSystem",
+          "transform": 38,
+          "parentTransform": 37,
+          "keptComponents": [
+            "Transform"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 35,
+          "label": "Canvas",
+          "transform": 98,
+          "parentTransform": 37,
+          "keptComponents": [
+            "RectTransform",
+            "Canvas"
+          ],
+          "omittedComponents": 1
+        }
+      ]
+    },
+    {
+      "scene": "BaseLayout1.unity",
+      "sourceObjects": {
+        "GameObject": 30,
+        "Transform": 3,
+        "Camera": 1,
+        "RenderSettings": 1,
+        "LightmapSettings": 1,
+        "NavMeshSettings": 1,
+        "CanvasRenderer": 19,
+        "Canvas": 2,
+        "RectTransform": 27,
+        "LightingSettings": 1,
+        "MonoBehaviour": 37
+      },
+      "keptObjects": 82,
+      "rootTransformIds": [
+        32
+      ],
+      "nodes": [
+        {
+          "gameObject": 1,
+          "label": "ImageTitleBg",
+          "transform": 59,
+          "parentTransform": 82,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 2,
+          "label": "Button",
+          "transform": 60,
+          "parentTransform": 79,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 3,
+          "label": "Fill Area",
+          "transform": 61,
+          "parentTransform": 71,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 0
+        },
+        {
+          "gameObject": 4,
+          "label": "ImageBg",
+          "transform": 62,
+          "parentTransform": 72,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 5,
+          "label": "Title",
+          "transform": 63,
+          "parentTransform": 67,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 6,
+          "label": "Logo",
+          "transform": 64,
+          "parentTransform": 79,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 7,
+          "label": "Handle Slide Area",
+          "transform": 65,
+          "parentTransform": 71,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 0
+        },
+        {
+          "gameObject": 8,
+          "label": "Background",
+          "transform": 66,
+          "parentTransform": 71,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 9,
+          "label": "ButtonConfirm",
+          "transform": 67,
+          "parentTransform": 76,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 10,
+          "label": "ButtonCancel",
+          "transform": 68,
+          "parentTransform": 76,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 11,
+          "label": "Title",
+          "transform": 69,
+          "parentTransform": 83,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 12,
+          "label": "Content",
+          "transform": 70,
+          "parentTransform": 83,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 13,
+          "label": "Progress",
+          "transform": 71,
+          "parentTransform": 82,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 14,
+          "label": "ImageBg",
+          "transform": 72,
+          "parentTransform": 83,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 15,
+          "label": "Title",
+          "transform": 73,
+          "parentTransform": 68,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 16,
+          "label": "Handle",
+          "transform": 74,
+          "parentTransform": 65,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 17,
+          "label": "Fill",
+          "transform": 75,
+          "parentTransform": 61,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 18,
+          "label": "GoButton",
+          "transform": 76,
+          "parentTransform": 83,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 19,
+          "label": "ImageBg",
+          "transform": 77,
+          "parentTransform": 72,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 20,
+          "label": "Text",
+          "transform": 78,
+          "parentTransform": 60,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 21,
+          "label": "Version",
+          "transform": 80,
+          "parentTransform": 79,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 22,
+          "label": "GameRelease",
+          "transform": 79,
+          "parentTransform": 85,
+          "keptComponents": [
+            "RectTransform",
+            "Canvas"
+          ],
+          "omittedComponents": 2
+        },
+        {
+          "gameObject": 23,
+          "label": "LoadingPannel",
+          "transform": 82,
+          "parentTransform": 79,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 0
+        },
+        {
+          "gameObject": 24,
+          "label": "Background1",
+          "transform": 81,
+          "parentTransform": 79,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 2
+        },
+        {
+          "gameObject": 25,
+          "label": "ConfirmUI",
+          "transform": 83,
+          "parentTransform": 79,
+          "keptComponents": [
+            "RectTransform"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 26,
+          "label": "Title",
+          "transform": 84,
+          "parentTransform": 82,
+          "keptComponents": [
+            "RectTransform",
+            "CanvasRenderer"
+          ],
+          "omittedComponents": 1
+        },
+        {
+          "gameObject": 27,
+          "label": "Camera",
+          "transform": 31,
+          "parentTransform": 32,
+          "keptComponents": [
+            "Transform",
+            "Camera"
+          ],
+          "omittedComponents": 0
+        },
+        {
+          "gameObject": 28,
+          "label": "UIRoot",
+          "transform": 32,
+          "parentTransform": 0,
+          "keptComponents": [
+            "Transform"
+          ],
+          "omittedComponents": 0
+        },
+        {
+          "gameObject": 29,
+          "label": "EventSystem",
+          "transform": 33,
+          "parentTransform": 32,
+          "keptComponents": [
+            "Transform"
+          ],
+          "omittedComponents": 3
+        },
+        {
+          "gameObject": 30,
+          "label": "Canvas",
+          "transform": 85,
+          "parentTransform": 32,
+          "keptComponents": [
+            "RectTransform",
+            "Canvas"
+          ],
+          "omittedComponents": 1
+        }
+      ]
+    }
+  ]
+}

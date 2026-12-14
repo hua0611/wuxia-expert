@@ -1,0 +1,122 @@
+{
+  "assemblies": {
+    "Assembly-CSharp-firstpass.dll": {
+      "events": 1,
+      "fields": 44,
+      "methods": 81,
+      "parameters": 195,
+      "properties": 4,
+      "types": 11,
+      "withInstructions": 0,
+      "withOffset": 36
+    },
+    "Assembly-CSharp.dll": {
+      "events": 68,
+      "fields": 4967,
+      "methods": 7818,
+      "parameters": 7016,
+      "properties": 1058,
+      "types": 1110,
+      "withInstructions": 0,
+      "withOffset": 4051
+    },
+    "BattleCore.dll": {
+      "events": 6,
+      "fields": 6571,
+      "methods": 5427,
+      "parameters": 5121,
+      "properties": 435,
+      "types": 1086,
+      "withInstructions": 5210,
+      "withOffset": 4810
+    },
+    "DodFixMinLib.dll": {
+      "fields": 106,
+      "methods": 159,
+      "parameters": 214,
+      "properties": 11,
+      "types": 9,
+      "withInstructions": 0,
+      "withOffset": 86
+    },
+    "DodGameLib.dll": {
+      "fields": 399,
+      "methods": 554,
+      "parameters": 529,
+      "properties": 66,
+      "types": 96,
+      "withInstructions": 0,
+      "withOffset": 361
+    },
+    "DodProtoBase.dll": {
+      "fields": 85,
+      "methods": 120,
+      "parameters": 166,
+      "properties": 2,
+      "types": 30,
+      "withInstructions": 0,
+      "withOffset": 53
+    },
+    "GameBase.dll": {
+      "events": 12,
+      "fields": 1178,
+      "methods": 2628,
+      "parameters": 2988,
+      "properties": 180,
+      "types": 231,
+      "withInstructions": 0,
+      "withOffset": 850
+    },
+    "GameLogic.dll": {
+      "events": 3,
+      "fields": 61561,
+      "methods": 56073,
+      "parameters": 32407,
+      "properties": 2726,
+      "types": 6618,
+      "withInstructions": 0,
+      "withOffset": 53483
+    },
+    "GameNative.dll": {
+      "events": 4,
+      "fields": 400,
+      "methods": 456,
+      "parameters": 327,
+      "properties": 83,
+      "types": 73,
+      "withInstructions": 0,
+      "withOffset": 380
+    },
+    "GameProto.dll": {
+      "fields": 19819,
+      "methods": 14781,
+      "parameters": 23423,
+      "types": 3906,
+      "withInstructions": 0,
+      "withOffset": 17149
+    },
+    "Main.dll": {
+      "fields": 826,
+      "methods": 1077,
+      "parameters": 970,
+      "properties": 231,
+      "types": 121,
+      "withInstructions": 0,
+      "withOffset": 379
+    }
+  },
+  "battleEnumValues": 1753,
+  "filteredIdentifiers": 69,
+  "metadataVersion": 31,
+  "totals": {
+    "events": 94,
+    "fields": 95956,
+    "methods": 89174,
+    "parameters": 73356,
+    "properties": 4796,
+    "types": 13291,
+    "withInstructions": 5210,
+    "withOffset": 81638
+  },
+  "version": "1.47"
+}

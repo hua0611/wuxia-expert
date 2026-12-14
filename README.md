@@ -2,6 +2,12 @@
 
 在手機或電腦上查詢俠客、技能與主線關卡，比對功法，試算強化成本。
 
+## Unity 戰鬥研究室
+
+[開啟專案與操作說明](Unity/) · [逐幀計算程式](Unity/Assets/BattleLab/Core/) · [程式索引](Unity/Reference/Metadata/) · [階層與資源](Unity/Reference/Bundles/) · [動畫](Unity/Reports/Layouts.md)
+
+保留整份儲存庫，用 Unity Hub 加入 `Unity/`，選 2022.3.62f2。編譯完成後從 **Battle Lab → Start Here** 開啟研究場景，按 Play 比較不同攻速與蓄力設定下的出手幀。這個專案包含可試算的戰鬥分支、關卡與 AI 查詢工具，以及可編輯的場景骨架。完整客戶端和伺服器邏輯尚未還原。
+
 ## 查詢資料
 
 - [17 張數值表](data/1.47/)共 165,743 筆記錄，涵蓋俠客、技能、功法、裝備、主線敵人與出怪波次。
