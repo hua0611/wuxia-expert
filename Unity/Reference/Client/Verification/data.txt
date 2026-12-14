@@ -1,0 +1,15 @@
+Verified 13291 types, 89174 methods, 95956 fields, 4890 properties/events, 1753 enum labels, 5210 listings.
+{"added": 70, "battleground": 69, "clipBundles": 387, "clips": 971, "constant": 3419, "empty": 9, "events": 28, "font": 12595, "inactive": 8460, "keys": 553, "named": 51, "plain": 476, "rects": 59892, "samples": 64587, "stream": 6146, "timing": 4899, "transformChannels": 247, "ui": 1507}
+Checked 12143 entries, 616990 objects and 74 types
+Validated 2,335 trees, 67,568 nodes, 0 unresolved parents
+main 574 groups 105177 rows
+extra 16134 groups 345237 rows
+inferred 14 groups 480 rows
+Checked 116 methods, 205 branch records (73 with local assembly), 6 client battle states, 4 wave parameters.
+OK: 296/798 unique tasks used in 91 campaign trees, 9767 static skill links for 5598 monster IDs; raw slots checked: False
+{'rules': 14493, 'layers': 23018, 'events': 3730, 'bindings': 14288} usable 14482 linked 12018 empty 2243
+Verified 72 progression tables, 71524 rows, 26792 reward IDs, 61 pools, 54 preview distributions
+Verified 463 DTOs, 1640 fields, 108 name pairs, 738 client references.
+Passed SQLite 3.53.1: 13 projections, 81 mapped columns, revision history, profile isolation, 8 rollbacks and integrity checks.
+Checked 46 asset GUIDs, build settings and scene references
+Counted once per source: 127,595 GameObjects in 3,844 entries

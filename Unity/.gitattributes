@@ -7,3 +7,7 @@ Reference/Metadata/*.tsv text eol=lf whitespace=-blank-at-eol
 *.asset text eol=lf
 *.gz binary
 *.pdf binary
+Reference/Client/**/*.tsv text eol=lf whitespace=-blank-at-eol
+Reference/Client/**/*.txt text eol=lf
+Reference/Client/**/*.json text eol=lf
+*.bytes binary

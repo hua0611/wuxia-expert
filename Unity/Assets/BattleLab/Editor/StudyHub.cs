@@ -48,6 +48,7 @@ namespace BattleStudy.EditorTools
             GUILayout.Label("BATTLE  LAB     /     1.47",EditorStyles.boldLabel);
             EditorGUILayout.HelpBox("開啟研究場景後按 Play。先試慕楚 6 星，拖動蓄力縮減到 40% 和 41%，按「到下一擊」比較技能編號。",MessageType.Info);
             Link("01    開啟逐幀研究場景",Lab);
+            Link("流程、AI、Buff、養成與通訊欄位",ClientInspector.Open);
             Link("02    關卡、怪物、出怪與 AI",StageWindow.Open);
             Link("03    類別、欄位與 ARM64 指令",()=>ArchiveWindow.OpenAt(0,"99607"));
             Link("04    版面、字級與動畫",LayoutBrowser.Open);
@@ -85,6 +86,7 @@ namespace BattleStudy.EditorTools
             StageWindow.Verify();
             LayoutBrowser.VerifyInEditor();
             ArchiveWindow.VerifyTree();
+            ClientInspector.Verify();
             Debug.Log("Battle Lab verification passed.");
         }
     }

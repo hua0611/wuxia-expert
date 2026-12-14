@@ -1,0 +1,9 @@
+Unity 2022.3.62f2 API compile check, C# 9.0, .NET Standard 2.1, 17 runtime files and 8 editor files
+Standalone...
+Editor runtime...
+Editor tools...
+Passed compile checks. Unity Editor was not launched.
+BaseLayout1.unity 30 82
+BaseLayout0.unity 35 95
+BattleLab.unity 2 7
+scene and prefab structure passed 3 67 184

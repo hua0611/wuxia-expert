@@ -10,6 +10,7 @@
   <ItemGroup>
     <Compile Include="Program.cs" />
     <Compile Include="TableJson.cs" />
+    <Compile Include="*Checks.cs" />
     <Compile Include="../Assets/BattleLab/Editor/Stage/StageArchive.cs" Link="StageArchive.cs" />
     <ProjectReference Include="Core/BattleLab.Core.csproj" />
   </ItemGroup>

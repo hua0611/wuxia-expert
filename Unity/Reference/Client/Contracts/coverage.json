@@ -1,0 +1,42 @@
+{
+  "version": "1.47",
+  "namespaceTypes": 3261,
+  "withCodecPair": 3201,
+  "selected": 463,
+  "domains": {
+    "battle": 55,
+    "inventory": 37,
+    "mission": 41,
+    "shop": 34,
+    "common": 2,
+    "achievement": 6,
+    "event_draw": 67,
+    "chapter": 41,
+    "draw": 21,
+    "equipment": 16,
+    "guild": 64,
+    "hero": 53,
+    "rank": 26
+  },
+  "shapes": {
+    "record": 164,
+    "notify": 65,
+    "request": 108,
+    "response": 109,
+    "config": 17
+  },
+  "declaredFields": 1682,
+  "publishedFields": 1640,
+  "omittedFields": 42,
+  "nestedFields": 376,
+  "namePairs": 108,
+  "clientReferences": 738,
+  "clientMethods": 725,
+  "transportAndCodecTypes": 12,
+  "resourceTypePairs": 9,
+  "resourceFields": {
+    "both": 46,
+    "resource": 16,
+    "dto": 8
+  }
+}

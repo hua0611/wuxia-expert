@@ -1,0 +1,1060 @@
+{
+  "arrays": {
+    "AchieveBaseConfig": {
+      "constructor": 56073,
+      "lengths": [
+        3
+      ]
+    },
+    "BootyConfig": {
+      "constructor": 56181,
+      "lengths": [
+        3
+      ]
+    },
+    "BootyPoolConfig": {
+      "constructor": 56292,
+      "lengths": [
+        3,
+        2
+      ]
+    },
+    "ChouKaPreviewRewardConfig": {
+      "constructor": 56295,
+      "lengths": [
+        3
+      ]
+    },
+    "ChouKaSelectEnsureIDConfig": {
+      "constructor": 56301,
+      "lengths": [
+        16
+      ]
+    },
+    "EquipConstConfig": {
+      "constructor": 56406,
+      "lengths": [
+        3
+      ]
+    },
+    "EquipDecomposeConfig": {
+      "constructor": 56397,
+      "lengths": [
+        2
+      ]
+    },
+    "EquipGrowConfig": {
+      "constructor": 56403,
+      "lengths": [
+        3
+      ]
+    },
+    "EquipPosCuiLianConfig": {
+      "constructor": 56394,
+      "lengths": [
+        2
+      ]
+    },
+    "EquipPosLevelConfig": {
+      "constructor": 56391,
+      "lengths": [
+        2
+      ]
+    },
+    "GetGoodsWayConfig": {
+      "constructor": 56937,
+      "lengths": [
+        3
+      ]
+    },
+    "GoodsConfig": {
+      "constructor": 56925,
+      "lengths": [
+        4
+      ]
+    },
+    "GuildConvoyAttrConfig": {
+      "constructor": 56331,
+      "lengths": [
+        3
+      ]
+    },
+    "GuildLevelConfig": {
+      "constructor": 56565,
+      "lengths": [
+        2
+      ]
+    },
+    "GuildRankConfig": {
+      "constructor": 56553,
+      "lengths": [
+        11
+      ]
+    },
+    "GuildSkillConfig": {
+      "constructor": 56577,
+      "lengths": [
+        2,
+        4
+      ]
+    },
+    "GuildWarStageConfig": {
+      "constructor": 56613,
+      "lengths": [
+        9
+      ]
+    },
+    "HeroStarRollbackConfig": {
+      "constructor": 56673,
+      "lengths": [
+        13
+      ]
+    },
+    "ItemFuncData": {
+      "constructor": 56922,
+      "lengths": [
+        3
+      ]
+    },
+    "LevelUpConsumedConfig": {
+      "constructor": 56676,
+      "lengths": [
+        2
+      ]
+    },
+    "PackageConfig": {
+      "constructor": 57411,
+      "lengths": [
+        6
+      ]
+    },
+    "PackageUpgradeConfig": {
+      "constructor": 57414,
+      "lengths": [
+        8
+      ]
+    },
+    "PlayerExpConfig": {
+      "constructor": 57132,
+      "lengths": [
+        2,
+        2,
+        2
+      ]
+    },
+    "RankConfig": {
+      "constructor": 57159,
+      "lengths": [
+        3
+      ]
+    },
+    "ResBehaviorRule": {
+      "constructor": 57174,
+      "lengths": [
+        3
+      ]
+    },
+    "RewardMissionConfig": {
+      "constructor": 57054,
+      "lengths": [
+        4,
+        5
+      ]
+    },
+    "SeasonRankBootyConfig": {
+      "constructor": 57213,
+      "lengths": [
+        3
+      ]
+    },
+    "ShopGoldConfig": {
+      "constructor": 57393,
+      "lengths": [
+        2
+      ]
+    },
+    "ShopTypeConfig": {
+      "constructor": 57390,
+      "lengths": [
+        2
+      ]
+    },
+    "StarQualityConfig": {
+      "constructor": 56661,
+      "lengths": [
+        2,
+        6
+      ]
+    },
+    "WarSoulEquipMainAttrConfig": {
+      "constructor": 57684,
+      "lengths": [
+        4
+      ]
+    },
+    "WarSoulEquipSlaveAttrConfig": {
+      "constructor": 57687,
+      "lengths": [
+        4
+      ]
+    },
+    "WarSoulEquipSuitConfig": {
+      "constructor": 57690,
+      "lengths": [
+        3
+      ]
+    }
+  },
+  "derived": {
+    "PoolRates": {
+      "rows": 212,
+      "sha256": "c5b38cc1b5071af367123c1a69c4e5d306ad85be8f0636feb887e1be0bd2c1c8"
+    },
+    "PoolRules": {
+      "rows": 61,
+      "sha256": "4f7273ef00aec2a0f071b769d2d64f88011f85e839663c4119904747b48d6f89"
+    }
+  },
+  "tables": {
+    "AchieveBaseConfig": {
+      "bytes": 40035,
+      "columns": 16,
+      "constructor": 56073,
+      "omittedStrings": [
+        "Name",
+        "Desc"
+      ],
+      "rows": 345,
+      "sha256": "65f2131e129f61ea2481c52816374d9a83a1f55618dff1c5853a2082fe0aa1d9",
+      "type": 6619,
+      "version": 1
+    },
+    "AreaPvpGuessShopConfig": {
+      "bytes": 1098,
+      "columns": 8,
+      "constructor": 56135,
+      "omittedStrings": [
+        "GoodsName"
+      ],
+      "rows": 22,
+      "sha256": "f5b27db38fe3ecbaed756969316367241b862e91fb1c9765be0cc17cdeb0e83e",
+      "type": 6642,
+      "version": 1
+    },
+    "BootyConfig": {
+      "bytes": 2048451,
+      "columns": 13,
+      "constructor": 56181,
+      "omittedStrings": [],
+      "rows": 55363,
+      "sha256": "4d43ec2a4c476ca71988840ccc839570f1b7f30aa3e55ec414d277e365cae509",
+      "type": 6665,
+      "version": 1
+    },
+    "BootyPoolConfig": {
+      "bytes": 44408,
+      "columns": 37,
+      "constructor": 56292,
+      "omittedStrings": [
+        "BootyPoolName",
+        "EnterImage",
+        "TabIcon",
+        "ShowImage",
+        "ImageBg",
+        "ImageTitle",
+        "WindowText",
+        "BigWindowText",
+        "MustGetIcon",
+        "RuleDesc",
+        "ProbabilityDesc"
+      ],
+      "rows": 61,
+      "sha256": "242f3f009f28aa16c122abefe8b7877e72baa57d75ecb9706f1e115e1ddec051",
+      "type": 6706,
+      "version": 1
+    },
+    "ChouKaAccumulativeAwardConfig": {
+      "bytes": 2804,
+      "columns": 3,
+      "constructor": 56300,
+      "omittedStrings": [],
+      "rows": 232,
+      "sha256": "b31452533c8588b8eaee651226707db524e30eb4b36580c79277bebe243a70de",
+      "type": 6708,
+      "version": 1
+    },
+    "ChouKaPreviewRewardConfig": {
+      "bytes": 19880,
+      "columns": 7,
+      "constructor": 56295,
+      "omittedStrings": [
+        "CardGroupName",
+        "ColorTop",
+        "ColorBottom",
+        "Desc"
+      ],
+      "rows": 212,
+      "sha256": "68b171c7126f382e1f696bcfb2c492e0095b0a7674a0aa404540a12886d11675",
+      "type": 6707,
+      "version": 1
+    },
+    "ChouKaSelectEnsureIDConfig": {
+      "bytes": 20,
+      "columns": 17,
+      "constructor": 56301,
+      "omittedStrings": [],
+      "rows": 0,
+      "sha256": "1378720377ef30af5f1f57b69ef466e50bf4e4279c0ea613b28e0e0413fae401",
+      "type": 6709,
+      "version": 1
+    },
+    "CurrencyRecoverConfig": {
+      "bytes": 56,
+      "columns": 3,
+      "constructor": 57128,
+      "omittedStrings": [],
+      "rows": 3,
+      "sha256": "38c47c7a161de42901b37f964e629b9a412f1007b405fe80733329ad73a83121",
+      "type": 7014,
+      "version": 1
+    },
+    "CurrencyTypeConfig": {
+      "bytes": 20133,
+      "columns": 5,
+      "constructor": 56936,
+      "omittedStrings": [
+        "CurrencyName",
+        "Icon",
+        "NotEnoughTip",
+        "Desc",
+        "Explanation"
+      ],
+      "rows": 109,
+      "sha256": "aefaa6217c1c71a0851ba90b58fc1d0ff0cd32b262def92fba1777b9b7dbbd92",
+      "type": 6939,
+      "version": 1
+    },
+    "EquipBaseConfig": {
+      "bytes": 76002,
+      "columns": 10,
+      "constructor": 56385,
+      "omittedStrings": [
+        "EquipName",
+        "EquipIcon",
+        "EquipDesc"
+      ],
+      "rows": 480,
+      "sha256": "ab324fe538f4fafa9b3c2da5f60cf342d4dfa9b0980389c68285e3e073d4beb5",
+      "type": 6740,
+      "version": 1
+    },
+    "EquipConstConfig": {
+      "bytes": 72,
+      "columns": 4,
+      "constructor": 56406,
+      "omittedStrings": [],
+      "rows": 4,
+      "sha256": "acb542de2038c8f72a0ec71d20f2ff056452d492ceb0802231beaaea9ec17f19",
+      "type": 6747,
+      "version": 1
+    },
+    "EquipDecomposeConfig": {
+      "bytes": 692,
+      "columns": 7,
+      "constructor": 56397,
+      "omittedStrings": [],
+      "rows": 24,
+      "sha256": "947a21cf35d8fe9d0df2886d4e993c87b8bdb9867512b955f9457c4144fbbc61",
+      "type": 6744,
+      "version": 1
+    },
+    "EquipDecomposeFilterConfig": {
+      "bytes": 74,
+      "columns": 3,
+      "constructor": 56402,
+      "omittedStrings": [],
+      "rows": 6,
+      "sha256": "3205abd67b934b840e57a83d9e689b024f9e99716735c3493e7fde62c1b1b17f",
+      "type": 6745,
+      "version": 1
+    },
+    "EquipExtraAttrConfig": {
+      "bytes": 36212,
+      "columns": 10,
+      "constructor": 56388,
+      "omittedStrings": [],
+      "rows": 1392,
+      "sha256": "ba6f9e20223cfd4f66d5503770aab93a09f8a529064bbeb2665d783cb2922112",
+      "type": 6741,
+      "version": 1
+    },
+    "EquipGrowConfig": {
+      "bytes": 5790,
+      "columns": 12,
+      "constructor": 56403,
+      "omittedStrings": [
+        "ParamText",
+        "GrowIcon",
+        "GrowName"
+      ],
+      "rows": 70,
+      "sha256": "15a2d287ccc8e26e2f063c43addef7843d5eec76a398f160a8ddb01af4c8e7c4",
+      "type": 6746,
+      "version": 1
+    },
+    "EquipPosCuiLianConfig": {
+      "bytes": 2111,
+      "columns": 11,
+      "constructor": 56394,
+      "omittedStrings": [],
+      "rows": 51,
+      "sha256": "7079e0ecd7222008490dabd508dec6bb34e969ec2cd24d5ce8a89a8fb40ef83a",
+      "type": 6743,
+      "version": 1
+    },
+    "EquipPosLevelConfig": {
+      "bytes": 14048,
+      "columns": 7,
+      "constructor": 56391,
+      "omittedStrings": [],
+      "rows": 501,
+      "sha256": "8afb58bad453c3f588807c75596dbad9f3d02a67631252323cd26537fc8fed2f",
+      "type": 6742,
+      "version": 1
+    },
+    "EquipRedConfig": {
+      "bytes": 38,
+      "columns": 3,
+      "constructor": 56411,
+      "omittedStrings": [],
+      "rows": 2,
+      "sha256": "e493541734f9998b1a1cbb7efce0d5e2c36a51eef406723f554cf97628ee707f",
+      "type": 6748,
+      "version": 1
+    },
+    "FaBaoNewProbabilityShowConfig": {
+      "bytes": 193,
+      "columns": 3,
+      "constructor": 56435,
+      "omittedStrings": [
+        "Name",
+        "ProbabilityName"
+      ],
+      "rows": 3,
+      "sha256": "3ad9ad787a6af903a722709ea186ccd13a49fd52cc2c29db176627a3f063f7a9",
+      "type": 6757,
+      "version": 1
+    },
+    "FishShopConfig": {
+      "bytes": 1391,
+      "columns": 10,
+      "constructor": 56852,
+      "omittedStrings": [
+        "GoodsName"
+      ],
+      "rows": 23,
+      "sha256": "1e82572595157138532ff5c965edc1902b9cf2b5dda25228e6791d429dcdd99f",
+      "type": 6907,
+      "version": 1
+    },
+    "GetGoodsWayConfig": {
+      "bytes": 5737,
+      "columns": 6,
+      "constructor": 56937,
+      "omittedStrings": [
+        "WayName"
+      ],
+      "rows": 146,
+      "sha256": "9e72d34782b84055623dd359acdb074ca612b888cc2500e160f0213ac3ede0ed",
+      "type": 6940,
+      "version": 1
+    },
+    "GoodsConfig": {
+      "bytes": 515008,
+      "columns": 32,
+      "constructor": 56925,
+      "omittedStrings": [
+        "Name",
+        "IconName_Man",
+        "IconName_Women",
+        "ItemTypeName",
+        "FuncDesc",
+        "Desc",
+        "ComposeDesc",
+        "CanotUseTip",
+        "GetDesc"
+      ],
+      "rows": 2017,
+      "sha256": "ac0e2873de0f986dbf0a43f79434a1c4c85c19b9fd6e259db91423d3da3843e3",
+      "type": 6936,
+      "version": 1
+    },
+    "GuildActiveTaskDangWeiConfig": {
+      "bytes": 80,
+      "columns": 3,
+      "constructor": 56576,
+      "omittedStrings": [],
+      "rows": 5,
+      "sha256": "8511ca35ae3d7603658588121c5156b7cef3f51c92be263837ef9b0cd4ec6cdc",
+      "type": 6808,
+      "version": 1
+    },
+    "GuildActivityConfig": {
+      "bytes": 317,
+      "columns": 4,
+      "constructor": 56582,
+      "omittedStrings": [
+        "ChallengeName",
+        "BgImgName",
+        "TitleImgName",
+        "LockImgName"
+      ],
+      "rows": 4,
+      "sha256": "4e64434a7b128f2d47ab091d44d23a37539ccc2f16b56a18b56d3a9c0323d86f",
+      "type": 6810,
+      "version": 1
+    },
+    "GuildBossScoreRuleConfig": {
+      "bytes": 480,
+      "columns": 3,
+      "constructor": 57734,
+      "omittedStrings": [],
+      "rows": 23,
+      "sha256": "e40c0548c3bfa37bdf1f955c1b188aa9211fa074a6a0a6b1fb611f6ef7b529d1",
+      "type": 7247,
+      "version": 1
+    },
+    "GuildConvoyAttrConfig": {
+      "bytes": 485,
+      "columns": 11,
+      "constructor": 56331,
+      "omittedStrings": [
+        "Desc"
+      ],
+      "rows": 7,
+      "sha256": "f53d431616af90bfa73579caa6fefd6f31d249fa8fdae479e6874ae3626f3391",
+      "type": 6719,
+      "version": 1
+    },
+    "GuildDonateConfig": {
+      "bytes": 68,
+      "columns": 2,
+      "constructor": 56591,
+      "omittedStrings": [],
+      "rows": 6,
+      "sha256": "32e1ec1c44d5c7b738f817e47eada8f5430a3b44fac474c9e9f3c4d3e4202ea0",
+      "type": 6813,
+      "version": 1
+    },
+    "GuildImpeachConfig": {
+      "bytes": 44,
+      "columns": 2,
+      "constructor": 56588,
+      "omittedStrings": [],
+      "rows": 3,
+      "sha256": "7da8681326b90659b7965e1bcc1945b14e0a549fd33fdd6c0af07b2ed95fc55c",
+      "type": 6812,
+      "version": 1
+    },
+    "GuildLevelConfig": {
+      "bytes": 440,
+      "columns": 7,
+      "constructor": 56565,
+      "omittedStrings": [],
+      "rows": 15,
+      "sha256": "21e6c20309d1e1b0ae4575d274eda65da3067ccbd4338eaba7256b0cb3439ba7",
+      "type": 6805,
+      "version": 1
+    },
+    "GuildParamConfig": {
+      "bytes": 356,
+      "columns": 2,
+      "constructor": 56558,
+      "omittedStrings": [],
+      "rows": 42,
+      "sha256": "53ab30ac3cbc7a6899a70befac329064df7866985582d4dc90f92bf96fc5e6e3",
+      "type": 6802,
+      "version": 1
+    },
+    "GuildRankConfig": {
+      "bytes": 259,
+      "columns": 12,
+      "constructor": 56553,
+      "omittedStrings": [
+        "RankNameID"
+      ],
+      "rows": 4,
+      "sha256": "b5462a0d16a79b84b7bf87917fdb7a89b87a38f41da78fcadefe01e2b3c69752",
+      "type": 6801,
+      "version": 1
+    },
+    "GuildSkillConfig": {
+      "bytes": 186950,
+      "columns": 21,
+      "constructor": 56577,
+      "omittedStrings": [
+        "SkillName",
+        "SmallIcon",
+        "LargeIcon"
+      ],
+      "rows": 1500,
+      "sha256": "cf78bc7b16af14fca7e193ceb903da111c6ed8f54f2b8a4cea85e299beef5055",
+      "type": 6809,
+      "version": 1
+    },
+    "GuildTaskConfig": {
+      "bytes": 2155,
+      "columns": 11,
+      "constructor": 56568,
+      "omittedStrings": [
+        "TaskDesc"
+      ],
+      "rows": 30,
+      "sha256": "bc0dc586ecc446eec65fe5d6b8ce535cb9f462db0216733a9ab86a4d7097477b",
+      "type": 6806,
+      "version": 1
+    },
+    "GuildWarOpenConfig": {
+      "bytes": 404,
+      "columns": 6,
+      "constructor": 56612,
+      "omittedStrings": [],
+      "rows": 16,
+      "sha256": "f848b0e5d392cd2048894798d5dec4d9ca0b7866a011447abfad3090a8789e6a",
+      "type": 6822,
+      "version": 1
+    },
+    "GuildWarParamConfig": {
+      "bytes": 92,
+      "columns": 2,
+      "constructor": 56618,
+      "omittedStrings": [],
+      "rows": 9,
+      "sha256": "be628c8c7432c4b90a47db2d1579f74ea21c8f1b72bd2d6f71bbe30a4101bd2e",
+      "type": 6824,
+      "version": 1
+    },
+    "GuildWarRankBootyConfig": {
+      "bytes": 500,
+      "columns": 4,
+      "constructor": 56624,
+      "omittedStrings": [],
+      "rows": 30,
+      "sha256": "5daa90b92b40fae6530302af12d418a0d1551f30b88938bfd4962241d934590e",
+      "type": 6826,
+      "version": 1
+    },
+    "GuildWarRankConfig": {
+      "bytes": 311,
+      "columns": 10,
+      "constructor": 56621,
+      "omittedStrings": [
+        "RankName",
+        "RankNameImg",
+        "RankIconImg",
+        "BootyPrizeBg"
+      ],
+      "rows": 3,
+      "sha256": "aa1d0c16308a82522102a951b8ff79c28d987a33f96da64d4739ba7dc33fb608",
+      "type": 6825,
+      "version": 1
+    },
+    "GuildWarStageConfig": {
+      "bytes": 452,
+      "columns": 10,
+      "constructor": 56613,
+      "omittedStrings": [
+        "StageName"
+      ],
+      "rows": 8,
+      "sha256": "7f5576a802107cbe773ff9f9f5d99eed0ea3c134c968642377c406650ebccbd8",
+      "type": 6823,
+      "version": 1
+    },
+    "GuildWeeklyActiveTaskConfig": {
+      "bytes": 420,
+      "columns": 4,
+      "constructor": 56573,
+      "omittedStrings": [],
+      "rows": 25,
+      "sha256": "070d6b4fe4fdfbd6a2ae8e7e5661a4645254b577bc662c32f9582e4256ecb163",
+      "type": 6807,
+      "version": 1
+    },
+    "HeroDecomposeConfig": {
+      "bytes": 100,
+      "columns": 4,
+      "constructor": 56660,
+      "omittedStrings": [],
+      "rows": 5,
+      "sha256": "8a07e6cca274ec2c78f00b82ebba8a2e2424ec4978982d1c35d231ed270d8d00",
+      "type": 6841,
+      "version": 1
+    },
+    "HeroStarRollbackConfig": {
+      "bytes": 397868,
+      "columns": 33,
+      "constructor": 56673,
+      "omittedStrings": [],
+      "rows": 3014,
+      "sha256": "9664c07c7d8854157ad9a2701e5e820c6acc12d6a2f286379dce53516eb3df12",
+      "type": 6846,
+      "version": 1
+    },
+    "LadderPriceConfig": {
+      "bytes": 2420,
+      "columns": 4,
+      "constructor": 56960,
+      "omittedStrings": [],
+      "rows": 150,
+      "sha256": "b45ab1b54d37fed1b58211e18fd7697a5f43a3c3dd48b037efdcc72c9b69ee69",
+      "type": 6948,
+      "version": 1
+    },
+    "LevelBoxConfig": {
+      "bytes": 27572,
+      "columns": 4,
+      "constructor": 56249,
+      "omittedStrings": [],
+      "rows": 1722,
+      "sha256": "a0aaf5083701a627ca46332b7dfcbbefb7c0e758ddcab8d9dc58d2b980d7aa63",
+      "type": 6688,
+      "version": 1
+    },
+    "LevelUpConsumedConfig": {
+      "bytes": 19220,
+      "columns": 8,
+      "constructor": 56676,
+      "omittedStrings": [],
+      "rows": 600,
+      "sha256": "1fd197fe119128fbcf069f9e3a5034352b20d8e12eb7f11a70f1126eb0bc65fa",
+      "type": 6847,
+      "version": 1
+    },
+    "MissionActiveDangWeiConfig": {
+      "bytes": 284,
+      "columns": 3,
+      "constructor": 57050,
+      "omittedStrings": [],
+      "rows": 22,
+      "sha256": "2564d99fbfcf5da9b8a9824addaa37c6dcc53b975d5200a79862ed15b727cbe2",
+      "type": 6982,
+      "version": 1
+    },
+    "MissionConfig": {
+      "bytes": 1426,
+      "columns": 12,
+      "constructor": 57045,
+      "omittedStrings": [
+        "MissionDesc"
+      ],
+      "rows": 20,
+      "sha256": "79089e75588e43bb05ec529f96db3a833fbe3d6b682224db04c7ff73c4bdfa42",
+      "type": 6981,
+      "version": 1
+    },
+    "PackageConfig": {
+      "bytes": 605,
+      "columns": 8,
+      "constructor": 57411,
+      "omittedStrings": [
+        "PackageName"
+      ],
+      "rows": 12,
+      "sha256": "f9130560b6abdfb83b4668b00224dc2528f3da4a7ec4c5b2e17c8b2dfa593146",
+      "type": 7133,
+      "version": 1
+    },
+    "PackageUpgradeConfig": {
+      "bytes": 1844,
+      "columns": 29,
+      "constructor": 57414,
+      "omittedStrings": [],
+      "rows": 24,
+      "sha256": "6833f7306d1f94954e485604a2344167a03f59aa7ece6808426d9a37155e35c6",
+      "type": 7134,
+      "version": 1
+    },
+    "PlayerExpConfig": {
+      "bytes": 13620,
+      "columns": 22,
+      "constructor": 57132,
+      "omittedStrings": [],
+      "rows": 200,
+      "sha256": "2c38176b3ce85b1ac7014b6d3337a3768cb33b1e861439631e3ea7bf278965da",
+      "type": 7016,
+      "version": 1
+    },
+    "RankAwardCfg": {
+      "bytes": 4661,
+      "columns": 5,
+      "constructor": 57167,
+      "omittedStrings": [],
+      "rows": 273,
+      "sha256": "afcf4e2e7199eb30461faf2a96b2b0ab1b74fd792c9e58d73ae3d5b2fd6ef777",
+      "type": 7031,
+      "version": 1
+    },
+    "RankAwardTabCfg": {
+      "bytes": 2366,
+      "columns": 2,
+      "constructor": 57164,
+      "omittedStrings": [
+        "TabName",
+        "RuleDesc"
+      ],
+      "rows": 42,
+      "sha256": "1bb4520b8574f5183a871a08b3987783035cf5b329451865bd13cf82e9341515",
+      "type": 7030,
+      "version": 1
+    },
+    "RankConfig": {
+      "bytes": 8495,
+      "columns": 21,
+      "constructor": 57159,
+      "omittedStrings": [
+        "RankName"
+      ],
+      "rows": 99,
+      "sha256": "35fef9c43bf158d27e208e68cc3b752fdb421f29e21997baf65014332e8c0991",
+      "type": 7029,
+      "version": 1
+    },
+    "RewardMissionConfig": {
+      "bytes": 20,
+      "columns": 18,
+      "constructor": 57054,
+      "omittedStrings": [
+        "MissionName",
+        "RewardIcon",
+        "MissionDesc"
+      ],
+      "rows": 0,
+      "sha256": "be178070d55bc0f15463e0065c7c513d90e035f0ad7885429af7e60d4e5f9e74",
+      "type": 6984,
+      "version": 1
+    },
+    "SeasonRankBootyConfig": {
+      "bytes": 7636,
+      "columns": 16,
+      "constructor": 57213,
+      "omittedStrings": [],
+      "rows": 119,
+      "sha256": "4f6fdcac6b62863d06f62b84bfb41d1cd07f52128e00be95de6b2dbf6b67a9b3",
+      "type": 7056,
+      "version": 1
+    },
+    "ShopGoldConfig": {
+      "bytes": 378,
+      "columns": 13,
+      "constructor": 57393,
+      "omittedStrings": [
+        "Name",
+        "Desc",
+        "Icon",
+        "Discount"
+      ],
+      "rows": 3,
+      "sha256": "24ffe43bf8025aed059a0b3f1f0ef258eddb29f091e52ec8fca453a243411c62",
+      "type": 7127,
+      "version": 1
+    },
+    "ShopItemConfig": {
+      "bytes": 639,
+      "columns": 9,
+      "constructor": 57398,
+      "omittedStrings": [
+        "Name",
+        "Desc",
+        "Icon"
+      ],
+      "rows": 6,
+      "sha256": "03f6842a7cc927b381911434ac67d2ebb9ee41cdf7f712c4ddbb9a1ac7e1d790",
+      "type": 7128,
+      "version": 1
+    },
+    "ShopTypeConfig": {
+      "bytes": 2211,
+      "columns": 13,
+      "constructor": 57390,
+      "omittedStrings": [
+        "ShopName",
+        "ShopDesc"
+      ],
+      "rows": 14,
+      "sha256": "befae27bce9b10209d20ea5b51872bb177f6477c472a3f730c117da4d2542168",
+      "type": 7126,
+      "version": 1
+    },
+    "SlgBossGuildRankAwardCfg": {
+      "bytes": 6920,
+      "columns": 5,
+      "constructor": 57497,
+      "omittedStrings": [],
+      "rows": 345,
+      "sha256": "fdd3ad023bfc83ff548b9189f89d505ffe16caa299ea910bf9031d44764df46d",
+      "type": 7163,
+      "version": 1
+    },
+    "SlgBossPlayerRankAwardCfg": {
+      "bytes": 15140,
+      "columns": 6,
+      "constructor": 57500,
+      "omittedStrings": [],
+      "rows": 630,
+      "sha256": "e1ea2c510d4ce648a2ead0854b215ab63c60f49d09344ac82a58c6ae463e8e5d",
+      "type": 7164,
+      "version": 1
+    },
+    "SlgGuildRankConfig": {
+      "bytes": 3800,
+      "columns": 9,
+      "constructor": 57476,
+      "omittedStrings": [],
+      "rows": 105,
+      "sha256": "7c057b1a9637f68cf2d4310e9fb170151d369fbff5231c6bf8873555f88fceeb",
+      "type": 7156,
+      "version": 1
+    },
+    "SlgPlayerRankConfig": {
+      "bytes": 4556,
+      "columns": 6,
+      "constructor": 57479,
+      "omittedStrings": [],
+      "rows": 189,
+      "sha256": "1bf6389deca120a7cfbb4000af091c0fed6572b7a19fcd0a8cadfc67a52e33ba",
+      "type": 7157,
+      "version": 1
+    },
+    "StarQualityConfig": {
+      "bytes": 9272,
+      "columns": 33,
+      "constructor": 56661,
+      "omittedStrings": [
+        "StarIcon",
+        "StarQualityCardBgImg",
+        "StarQualityHeadBgImg"
+      ],
+      "rows": 61,
+      "sha256": "c5772c1dc9c137f96bb6266c72fb1a57b450a555801cf5f6c8b9b7b104d91400",
+      "type": 6842,
+      "version": 1
+    },
+    "TeamChallengeAchievemenConfig": {
+      "bytes": 215,
+      "columns": 4,
+      "constructor": 57593,
+      "omittedStrings": [],
+      "rows": 15,
+      "sha256": "7f1f329b1f06377cb18df54413648ab7f9b73f7b0454f59c9fe7ad028a8dda0c",
+      "type": 7198,
+      "version": 1
+    },
+    "TeamChallengeAchievemenTaskConfig": {
+      "bytes": 5896,
+      "columns": 12,
+      "constructor": 57594,
+      "omittedStrings": [
+        "Name",
+        "Desc"
+      ],
+      "rows": 58,
+      "sha256": "186c49346e2121fd9ec5f05fdcc9283b92c71ec52e74bffa33c3a9124614e3f9",
+      "type": 7199,
+      "version": 1
+    },
+    "TeamXiayiShopConfig": {
+      "bytes": 1111,
+      "columns": 8,
+      "constructor": 57602,
+      "omittedStrings": [
+        "ShopName"
+      ],
+      "rows": 21,
+      "sha256": "f0509baeea4d31ad938a82e70d38cc762a6400fa6fe9aab1a0c9336eef7e0b54",
+      "type": 7201,
+      "version": 1
+    },
+    "WarSoulEquipAttrPoolConfig": {
+      "bytes": 532,
+      "columns": 4,
+      "constructor": 57683,
+      "omittedStrings": [],
+      "rows": 32,
+      "sha256": "40a350980a4d4933312d22131e5565d50126a986360c2560b845d99b7fb8e93b",
+      "type": 7230,
+      "version": 1
+    },
+    "WarSoulEquipBaseConfig": {
+      "bytes": 5537,
+      "columns": 8,
+      "constructor": 57677,
+      "omittedStrings": [
+        "Name",
+        "Icon",
+        "Desc"
+      ],
+      "rows": 51,
+      "sha256": "12f952460f2bffc5714c4dfa1589d04e431a272ce73afe11e707581d4e746ddb",
+      "type": 7228,
+      "version": 1
+    },
+    "WarSoulEquipLevelConfig": {
+      "bytes": 1820,
+      "columns": 3,
+      "constructor": 57680,
+      "omittedStrings": [],
+      "rows": 150,
+      "sha256": "0d6b2ddeb7fc31ca8fb94012d33948d5c642074ba2a0a57bd511705128623f5d",
+      "type": 7229,
+      "version": 1
+    },
+    "WarSoulEquipMainAttrConfig": {
+      "bytes": 21620,
+      "columns": 14,
+      "constructor": 57684,
+      "omittedStrings": [],
+      "rows": 600,
+      "sha256": "cfdf096fe26468efda8c9ccf4db975b6d6b04d7f76be1fad107242ee04ed7735",
+      "type": 7231,
+      "version": 1
+    },
+    "WarSoulEquipSlaveAttrConfig": {
+      "bytes": 660,
+      "columns": 13,
+      "constructor": 57687,
+      "omittedStrings": [],
+      "rows": 20,
+      "sha256": "f0408e8502a2c9af939a47533c52801f7e4af8ee560d7e578fec5ce6434a5232",
+      "type": 7232,
+      "version": 1
+    },
+    "WarSoulEquipSuitConfig": {
+      "bytes": 3870,
+      "columns": 8,
+      "constructor": 57690,
+      "omittedStrings": [
+        "Name",
+        "SuitDesc",
+        "SkillName",
+        "SkillUnlockHint",
+        "SkillIcon",
+        "SkillDesc"
+      ],
+      "rows": 16,
+      "sha256": "2ec903b728391ac045164402d22359d164a53666c8d7bea1384fe089c6be72a0",
+      "type": 7233,
+      "version": 1
+    },
+    "WeeklyMissionActiveAwardConfig": {
+      "bytes": 1780,
+      "columns": 4,
+      "constructor": 57053,
+      "omittedStrings": [],
+      "rows": 110,
+      "sha256": "e04d3a18bfe84c03aa57431cbc84aac360e428b4debd727df9815c839bf812d5",
+      "type": 6983,
+      "version": 1
+    }
+  }
+}

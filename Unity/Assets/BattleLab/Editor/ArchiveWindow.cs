@@ -36,7 +36,7 @@ namespace BattleStudy.EditorTools
         void OnEnable()=>Load(tab,search);
         static IEnumerable<string> Tables()
         {
-            foreach(string root in new[]{ Path.Combine(Paths147.Repo,"data","1.47"),Paths147.Reference("Study"),Path.Combine(Application.dataPath,"BattleLab","Resources","Study") })
+            foreach(string root in new[]{ Path.Combine(Paths147.Repo,"data","1.47"),Paths147.Reference("Study"),Paths147.Reference("Client"),Path.Combine(Application.dataPath,"BattleLab","Resources","Study") })
                 if(Directory.Exists(root))
                     foreach(string file in Directory.EnumerateFiles(root,"*",SearchOption.AllDirectories))
                         if(new[]{".csv",".tsv",".json",".jsonl"}.Contains(Path.GetExtension(file)))

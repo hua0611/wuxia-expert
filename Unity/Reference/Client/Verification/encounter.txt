@@ -1,0 +1,12 @@
+Level 103603 wave 3 frame 300 monster 精英怪37-免傷怪 #136322 area 103 AI 910371
+Inputs: 30 Hz, earlier bosses removed, distance 2.5, full HP, immediate action completion, draw 0.5, valid hit at 1, 2 and 3 seconds.
+  Attach 1104: Added
+  +1 node 1000 HorizontalMoveType
+  +2 node 1004 ToMiniPosMoveType
+  +3 node 702 SkillAttackType slot 2 skill 910372
+  +4 node 604 WaitType
+  +30 hit 1, flags Invincible -> Invincible
+  +60 hit 2, flags Invincible -> Invincible
+  +82 node 702 SkillAttackType slot 2 skill 910372
+  +83 node 604 WaitType
+  +90 hit 3, flags Invincible -> None

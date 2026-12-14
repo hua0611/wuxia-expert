@@ -8,7 +8,7 @@ dotnet run --project Checks/Verify.csproj -c Release
 
 驗證工具直接編譯 `Assets/BattleLab/Core` 中的 C#。核心專案以 C# 9 和 .NET Standard 2.1 為目標，命令列程式使用 .NET 8。過程不需要 APK、網路服務或 Unity 授權。
 
-在 Unity 程式碼內呼叫同一組檢查時，傳入負責顯示訊息的函式。
+在 Unity 程式碼內呼叫原有的核心斷言時，傳入負責顯示訊息的函式。
 
 ```csharp
 BattleStudy.BattleChecks.Run(line => UnityEngine.Debug.Log(line));
@@ -27,3 +27,14 @@ BattleStudy.BattleChecks.Run(line => UnityEngine.Debug.Log(line));
 核心斷言通過後，工具會讀取六份試算 CSV，驗證 15,983 組俠客設定、6,411 組傷害索引與 560 組絕學。接著測試四個蓄力臨界點與無目標時的延遲出手，最後從儲存庫的 `data/1.47` 讀取關卡和敵人資料，核對搜尋與索引。
 
 命令列版本使用 `TableJson.cs` 以 System.Text.Json 讀取欄位，與 Unity 編輯器使用的 JsonUtility 分開。若要測試 Unity 自身的解析器，請在編輯器選 **Battle Lab → Verify Stages and AI**。
+
+## 客戶端檢查
+
+主程式接著執行 [主線流程](ClientLoopChecks.cs)、[AI](AgentChecks.cs)、[狀態](EffectChecks.cs)、[帳本](LedgerChecks.cs) 和 [免傷怪情境](EncounterChecks.cs)。若只想重播免傷怪，從 Unity 目錄執行下列第一行。第二行獨立測試[校準工具](../Reference/Client/Calibration/)。
+
+```sh
+dotnet run --project Checks/Verify.csproj -c Release -- --encounter 103603 3
+dotnet run --project Checks/Calibration -c Release -- --self-test
+```
+
+[讀取每一項實驗的條件與限制](../Reference/Client/)

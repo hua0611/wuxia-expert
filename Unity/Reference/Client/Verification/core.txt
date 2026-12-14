@@ -1,0 +1,54 @@
+Passed 10,000 products, formula, timing and hit pipeline checks.
+403001 +0%  30Hz 39 frames / 15Hz 20 frames
+403001 +1%  30Hz 39 frames / 15Hz 20 frames
+403001 +3%  30Hz 38 frames / 15Hz 19 frames
+403001 +30%  30Hz 30 frames / 15Hz 15 frames
+Hit 1  Health { HP = 1000, Temp = 30, Shield = 50, Charges = 2 }
+Hit 2  Health { HP = 1000, Temp = 30, Shield = 50, Charges = 1 }
+Hit 3  Health { HP = 1000, Temp = 30, Shield = 50, Charges = 0 }
+Hit 4  Health { HP = 980, Temp = 0, Shield = 0, Charges = 0 }
+PlayRules checks passed.
+Frame 1  已施放  彈藥 10
+Frame 39  間隔未到  彈藥 10
+Frame 40  狀態限制  彈藥 10
+Frame 41  已施放  彈藥 9
+Core checks passed: 10087
+403001 delay Q32 = 429496736, dt x 3 = 429496731, first eligible step = 4, range reached on movement 42
+101002 three new contacts in one batch: processed 3, keep = True
+403001 | PVP=False | Param1=5927054868 | isolated result=13799
+403001 | PVP=True | Param1=4939212390 | isolated result=11499
+403011 | 30 Hz | step 66 -> 403111, step 67 -> 403211
+403011 +0% | interval 39 steps | minimum whole reduction 41%
+403011 +30% | interval 30 steps | minimum whole reduction 55%
+Flight checks passed: 94
+All checks passed.
+通過  15983 組俠客設定  •  6411 組傷害索引  •  560 組絕學
++39 幀   #1   技能 403111   未滿   剩餘 9
++39 幀   #1   技能 403211   蓄滿   剩餘 9
++30 幀   #1   技能 403111   未滿   剩餘 9
++30 幀   #1   技能 403211   蓄滿   剩餘 9
+Trial integration passed.
+關卡資料驗證通過。574 關，105177 波，5598 個敵人編號，91 棵 AI 樹。
+Stage search passed.
+100101 / 30 Hz: spawn #30, #60; after 2 defeats refill +2 at #90; boss #63 paused 120 frames.
+100102 / 30 Hz: wave 68 defeated, marked, released, then clock resumed.
+ClientLoop (15 Hz, immediate external defeats): 574 stages, 105177 records, 4136298 frames, 842661 created including 182889 replacements
+ClientLoop (30 Hz, immediate external defeats): 574 stages, 105177 records, 8268584 frames, 848717 created including 188344 replacements
+AI 91 trees, 10 task types, 486108 updates, 20131 cast starts.
+AI 136322 → 910371 → 702 → slot 2 → 910372. HP switch, loop and weights passed.
+AI 33 path records, circle, AABB, line and synthetic grid checks passed.
+Buff checks passed: 14482 rules with layers, 12018 usable skill links, 5 modes, timers and triggers.
+Ledger passed 642 checks, 61 pools, 550 upgrades, synthetic outcomes only.
+Level 103603 wave 3 frame 300 monster 精英怪37-免傷怪 #136322 area 103 AI 910371
+Inputs: 30 Hz, earlier bosses removed, distance 2.5, full HP, immediate action completion, draw 0.5, valid hit at 1, 2 and 3 seconds.
+  Attach 1104: Added
+  +1 node 1000 HorizontalMoveType
+  +2 node 1004 ToMiniPosMoveType
+  +3 node 702 SkillAttackType slot 2 skill 910372
+  +4 node 604 WaitType
+  +30 hit 1, flags Invincible -> Invincible
+  +60 hit 2, flags Invincible -> Invincible
+  +82 node 702 SkillAttackType slot 2 skill 910372
+  +83 node 604 WaitType
+  +90 hit 3, flags Invincible -> None
+PASS calibration checks: 5 synthetic rows, 7 invalid-input checks, 0 real observations.

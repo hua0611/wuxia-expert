@@ -1,0 +1,6 @@
+﻿origin,caseId,hero,star,level,mode,hz,speedPct,chargeCutPct,reloadCutPct,shot,observedFrame,observedMs,msTolerance,observedSkill,element,attack,armor,critical,penetration,poFangBp,critExtraBp,critReduceBp,blockBp,additiveBp,reduceBp,addRatioBp,damageRatioBp,damageReduceBp,pvpAddBp,pvpReduceBp,observedDamage
+synthetic,early,4003,6,1,PVE,30,0,40,0,1,39,,,403111,1,10000,0,0,,,,,,,,,,,,,13799
+synthetic,full,4003,6,1,PVE,30,0,41,0,1,40,1320,34,403211,1,10000,0,0,,,,,,,,,,,,,27609
+synthetic,pvp,4003,6,1,PVP,15,0,41,0,1,20,,,403211,1,10000,0,1,,,,,,,,,,,,,35998
+synthetic,different,4003,6,1,PVE,30,0,41,0,1,,,,403111,1,10000,0,0,,,,,,,,,,,,,13799
+synthetic,time,4003,6,1,PVE,30,0,41,0,2,,2590,0,,,,,,,,,,,,,,,,,,

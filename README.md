@@ -2,6 +2,12 @@
 
 在手機或電腦上查詢俠客、技能與主線關卡，比對功法，試算強化成本。
 
+## 1.47 客戶端流程與離線實驗
+
+[從免傷怪的 90 幀紀錄開始](Unity/Reference/Client/) · [波次](Unity/Reference/Client/Waves/) · [AI](Unity/Reference/Client/AI/) · [技能與狀態](Unity/Reference/Client/Effects/) · [養成與抽卡](Unity/Reference/Client/Progression/) · [通訊型別](Unity/Reference/Client/Contracts/) · [本機資料庫](Unity/Reference/Client/Store/)
+
+可在 Unity 的「關卡流程」重播 574 關的出怪與補怪，並用測試擊殺事件推進至本機結算。原版的連線登入、伺服器結算及正式資料庫未取得。[驗證紀錄](Unity/Reference/Client/Verification/) 附有已執行的檢查與條件。
+
 ## Unity 戰鬥研究室
 
 [開啟專案與操作說明](Unity/) · [逐幀計算程式](Unity/Assets/BattleLab/Core/) · [程式索引](Unity/Reference/Metadata/) · [階層與資源](Unity/Reference/Bundles/) · [動畫](Unity/Reports/Layouts.md)

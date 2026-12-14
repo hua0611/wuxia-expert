@@ -12,6 +12,6 @@ def generate():
         data='fileFormatVersion: 2\nguid: '+guid(path.relative_to(ROOT).as_posix())+'\n'
         if path.is_dir():data+='folderAsset: yes\n'
         if path.suffix=='.cs':data+='MonoImporter:\n  externalObjects: {}\n  serializedVersion: 2\n  defaultReferences: []\n  executionOrder: 0\n  icon: {instanceID: 0}\n'
-        else:data+=('TextScriptImporter' if path.suffix in ('.csv','.txt','.json') else 'DefaultImporter')+':\n  externalObjects: {}\n'
+        else:data+=('TextScriptImporter' if path.suffix in ('.csv','.txt','.json','.bytes') else 'DefaultImporter')+':\n  externalObjects: {}\n'
         meta.write_text(data+'  userData:\n  assetBundleName:\n  assetBundleVariant:\n',encoding='utf8')
 if __name__=='__main__':generate()

@@ -77,3 +77,8 @@ if __name__ == '__main__':
     for command in (['metadata_index.py', '--verify-only'], ['layout_check.py'], ['pack_trees.py']):
         subprocess.run([sys.executable, *command], cwd=HERE, check=True)
     check_coverage()
+    for command in (['wave_archive.py'], ['flow_index.py', '--verify-only'],
+                    ['agent_index.py', '--verify-only'], ['effect_export.py'],
+                    ['progression.py', '--verify-only'], ['contracts.py', '--verify-only'],
+                    ['client_store.py', '--self-test']):
+        subprocess.run([sys.executable, *command], cwd=HERE, check=True)

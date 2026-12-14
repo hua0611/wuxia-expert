@@ -1,0 +1,13 @@
+Feature	TypeID	Assembly	FullName	Kind
+serializer	18087	DodProtoBase.dll	ProtoBase.BProtoBaseStruct	interface
+serializer	18088	DodProtoBase.dll	ProtoBase.PbStack	class
+serializer	18089	DodProtoBase.dll	ProtoBase.PbWriteBuf	class
+serializer	18090	DodProtoBase.dll	ProtoBase.PbReadBuf	class
+HTTP	14226	Assembly-CSharp.dll	DodGame.HttpRequestImp	class
+HTTP	16835	GameBase.dll	DodGame.IHttpRequest	interface
+HTTP	17579	GameNative.dll	DodGame.HttpConnection	class
+WebSocket	14256	Assembly-CSharp.dll	DodGame.ClientWebSocket	class
+WebSocket	14257	Assembly-CSharp.dll	DodGame.DodWebSocketWrap	class
+TCP	17472	DodGameLib.dll	TcpSocket	class
+TCP	17568	GameNative.dll	DodGame.ClientTcpSocket	class
+UDP	15219	BattleCore.dll	BattleCore.UdpSocket	class

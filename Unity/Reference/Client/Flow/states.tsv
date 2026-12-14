@@ -1,0 +1,7 @@
+TypeID	FieldID	State	Value
+247	1769	None	0
+247	1770	Loading	1
+247	1771	LoadingErr	2
+247	1772	InBattle	3
+247	1773	WaitFinStage	4
+247	1774	EndBattle	5

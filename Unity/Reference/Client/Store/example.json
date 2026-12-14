@@ -1,0 +1,18 @@
+{
+  "profile_id": 1,
+  "tables": {
+    "CSHeroEntry": [{"HeroNO": 1, "HeroID": 4003, "Level": 1, "Star": 6}],
+    "CSItemData": [{"ItemGID": 1, "ItemID": 99, "StackCnt": 2, "ItemType": 1}],
+    "CSCurrencyDataEntry": [{"CurrencyType": 1, "CurrencyValue": 120}],
+    "CSEquipEntry": [{"EquipGID": 1, "EquipID": 101}],
+    "CSEquipPosEntry": [{"TeamID": 1, "EquipHeroType": 1, "EquipPosType": 2, "PosLevel": 3, "PosCuiLianLevel": 1, "CuiLianFailCnt": 1, "EquipData": {"EquipGID": 1, "EquipID": 101}}],
+    "CSLevelDataEntry": [{"LevelInfo": {"LevelID": 103603, "Difficult": 1}, "PassCount": 2, "BattleStar": 3}],
+    "CSChouKaBootyPoolEntry": [{"BootyPoolID": 1, "ChouKaCnt": 5, "EnsureCnt": 4, "IsTopBaodi": 0}],
+    "ProtoOneTaskEntry": [{"TaskID": 1, "Progress": 2, "TotalProgress": 10}],
+    "CSDailyMissionEntry": [{"MissionID": 2, "Progress": 3, "ProgressMax": 5, "HaveDrawn": 0}],
+    "CSAchieveEntry": [{"AchieveID": 5, "Progress": 4, "ProgressMax": 4, "HaveDrawn": 1}],
+    "CSRoleGuildTaskEntry": [{"TaskID": 3, "Progress": 1, "MaxProgress": 4}],
+    "CSRankInfo": [{"RankStats": 1, "StatsVal": 120, "AgoRanking": 10, "CurrRanking": 8}],
+    "CSOneShopItemData": [{"ShopID": 1, "BootyID": 5, "CurrencyType": 1, "CurrencyNum": 10, "LeftBuyCnt": 2}]
+  }
+}

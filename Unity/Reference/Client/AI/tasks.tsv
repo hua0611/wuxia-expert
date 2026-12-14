@@ -1,0 +1,799 @@
+ID	Task	CampaignTrees	ActiveChildren	IgnoredAfterZero	DirectSelfEdge
+303	MoveEndPosType	0	-	-	0
+305	PathType	0	-	-	0
+306	PathType	0	-	-	0
+307	PathType	0	-	-	0
+308	PathType	0	-	-	0
+320	PathType	0	-	-	0
+321	PathType	0	-	-	0
+341	PathType	0	-	-	0
+342	PathType	0	-	-	0
+343	PathType	0	-	-	0
+351	PathType	0	-	-	0
+352	PathType	0	-	-	0
+353	PathType	0	-	-	0
+354	PathType	0	-	-	0
+355	PathType	0	-	-	0
+356	PathType	0	-	-	0
+357	PathType	0	-	-	0
+358	PathType	0	-	-	0
+359	PathType	0	-	-	0
+360	PathType	0	-	-	0
+361	PathType	0	-	-	0
+362	PathType	0	-	-	0
+363	PathType	0	-	-	0
+364	PathType	0	-	-	0
+365	PathType	0	-	-	0
+366	PathType	0	-	-	0
+367	PathType	0	-	-	0
+368	PathType	0	-	-	0
+369	PathType	0	-	-	0
+370	PathType	0	-	-	0
+371	PathType	0	-	-	0
+372	PathType	0	-	-	0
+373	PathType	0	-	-	0
+374	PathType	0	-	-	0
+390	CurveType	0	-	-	0
+391	CurveType	0	-	-	0
+392	CurveType	0	-	-	0
+393	CurveType	0	-	-	0
+394	CurveType	0	-	-	0
+395	CurveType	0	-	-	0
+401	GuardCircleType	0	-	-	0
+402	GuardCircleType	0	-	-	0
+403	GuardCircleType	0	-	-	0
+404	GuardCircleType	0	-	-	0
+411	GuardCircleType	0	-	-	0
+501	GuardRectType	0	-	-	0
+502	GuardRectType	0	-	-	0
+511	GuardRectType	0	-	-	0
+512	GuardRectType	0	-	-	0
+513	GuardRectType	0	-	-	0
+514	GuardRectType	0	-	-	0
+521	GuardRectType	0	-	-	0
+522	GuardRectType	0	-	-	0
+531	GuardRectType	0	-	-	0
+601	WaitType	1	-	-	0
+602	WaitType	4	-	-	0
+603	WaitType	0	-	-	0
+604	WaitType	75	-	-	0
+605	WaitType	2	-	-	0
+606	WaitType	5	-	-	0
+607	WaitType	4	-	-	0
+608	WaitType	7	-	-	0
+609	WaitType	0	-	-	0
+610	WaitType	2	-	-	0
+611	WaitType	0	-	-	0
+612	WaitType	0	-	-	0
+613	WaitType	0	-	-	0
+614	WaitType	0	-	-	0
+615	WaitType	0	-	-	0
+616	WaitType	0	-	-	0
+617	WaitType	0	-	-	0
+701	SkillAttackType	83	-	-	0
+702	SkillAttackType	67	-	-	0
+703	SkillAttackType	17	-	-	0
+704	SkillAttackType	8	-	-	0
+705	SkillAttackType	5	-	-	0
+706	SkillAttackType	2	-	-	0
+707	SkillAttackType	1	-	-	0
+708	SkillAttackType	0	-	-	0
+709	SkillAttackType	0	-	-	0
+710	SkillAttackType	0	-	-	0
+711	SkillAttackType	0	-	-	0
+712	SkillAttackType	0	-	-	0
+713	SkillAttackType	0	-	-	0
+714	SkillAttackType	0	-	-	0
+800	JustMoveXorY	0	-	-	0
+801	JustMoveXorY	0	-	-	0
+802	JustMoveXorY	0	-	-	0
+803	JustMoveXorY	0	-	-	0
+804	JustMoveXorY	0	-	-	0
+805	JustMoveXorY	0	-	-	0
+806	JustMoveXorY	0	-	-	0
+812	JustMoveXorY	0	-	-	0
+813	JustMoveXorY	0	-	-	0
+814	JustMoveXorY	0	-	-	0
+901	JustMoveXorY	0	-	-	0
+999	HorizontalMoveType	3	-	-	0
+1000	HorizontalMoveType	17	-	-	0
+1001	HorizontalMoveType	0	-	-	0
+1002	VerticalMoveType	0	-	-	0
+1003	VerticalMoveType	0	-	-	0
+1004	ToMiniPosMoveType	25	-	-	0
+1005	ToMiniPosMoveType	24	-	-	0
+1006	VerticalMoveType	0	-	-	0
+1007	VerticalMoveType	0	-	-	0
+1008	VerticalMoveType	0	-	-	0
+1009	VerticalMoveType	0	-	-	0
+1010	VerticalMoveType	0	-	-	0
+1011	ToMiniPosMoveType	15	-	-	0
+1012	BasePlayerDistance	13	900001 1004 1004	-	0
+1013	BasePlayerDistance	9	900001 1014 1014	-	0
+1014	ToMiniPosHorizontalMoveType	12	-	-	0
+1015	BasePlayerDistance	0	603 1005 1005	-	0
+1016	BasePlayerDistance	0	603 1011 1011	-	0
+1017	BasePlayerDistance	0	920105 1005 1005	-	0
+1018	BasePlayerDistance	0	920106 1005 1005	-	0
+1019	BasePlayerDistance	0	920107 1005 1005	-	0
+1020	BasePlayerDistance	0	920108 1005 1005	-	0
+1021	BasePlayerDistance	14	900002 1004 1004	-	0
+1022	BasePlayerDistance	2	900002 1014 1014	-	0
+1023	BasePlayerDistance	21	900001 1005 1005	-	0
+1024	BasePlayerDistance	12	900001 1011 1011	-	0
+1025	BasePlayerDistance	18	900002 1005 1005	-	0
+1026	BasePlayerDistance	13	900002 1011 1011	-	0
+1027	BasePlayerDistance	1	920105 1011 1011	-	0
+1028	BasePlayerDistance	1	920106 1011 1011	-	0
+1029	BasePlayerDistance	1	920107 1011 1011	-	0
+1030	BasePlayerDistance	1	920108 1011 1011	-	0
+1031	BasePlayerDistance	1	920109 1011 1011	-	0
+1032	BasePlayerDistance	1	920110 1011 1011	-	0
+1033	BasePlayerDistance	2	900001 1034 1034	-	0
+1034	ToMiniPosHorizontalMoveType	2	-	-	0
+1035	ToMiniPosMoveType	3	-	-	0
+1036	BasePlayerDistance	0	900007 1005 1005	-	0
+1037	BasePlayerDistance	0	930115 1005 1005	-	0
+1038	BasePlayerDistance	0	930116 1005 1005	-	0
+1039	BasePlayerDistance	0	930117 1005 1005	-	0
+1040	BasePlayerDistance	0	930118 1005 1005	-	0
+1041	BasePlayerDistance	0	930119 1005 1005	-	0
+1042	BasePlayerDistance	0	930120 1005 1005	-	0
+1043	BasePlayerDistance	0	930121 1005 1005	-	0
+1044	BasePlayerDistance	0	930122 1005 1005	-	0
+1045	BasePlayerDistance	0	930123 1005 1005	-	0
+1046	BasePlayerDistance	3	900008 1005 1005	-	0
+1047	BasePlayerDistance	3	900008 1011 1011	-	0
+1048	BasePlayerDistance	1	921105 1035 1035	-	0
+1049	BasePlayerDistance	1	921106 1035 1035	-	0
+1050	BasePlayerDistance	1	921107 1035 1035	-	0
+1051	BasePlayerDistance	1	921108 1035 1035	-	0
+1052	BasePlayerDistance	1	921109 1035 1035	-	0
+1053	BasePlayerDistance	1	921110 1035 1035	-	0
+1054	BasePlayerDistance	1	921143 1005 1005	-	0
+1055	BasePlayerDistance	2	900001 1035 1035	-	0
+1056	BasePlayerDistance	1	900002 1035 1035	-	0
+1057	BasePlayerDistance	1	900008 1035 1035	-	0
+1058	DirMoveType	1	-	-	0
+1059	DirMoveType	0	-	-	0
+1061	SettingCustomProperty	3	-	-	0
+1062	SettingCustomProperty	3	-	-	0
+1063	SettingCustomProperty	0	-	-	0
+1064	SettingCustomProperty	0	-	-	0
+1065	HorizontalMoveType	1	-	-	0
+1066	ToMiniPosMoveType	1	-	-	0
+1067	BasePlayerDistance	1	900001 1066 1066	-	0
+1068	BasePlayerDistance	1	900002 1066 1066	-	0
+1069	BasePlayerDistance	0	981105 1035 1035	-	0
+1070	BasePlayerDistance	0	981106 1035 1035	-	0
+1071	BasePlayerDistance	0	981107 1035 1035	-	0
+1072	BasePlayerDistance	0	981108 1035 1035	-	0
+1073	BasePlayerDistance	0	981109 1035 1035	-	0
+1074	BasePlayerDistance	0	981110 1035 1035	-	0
+1075	BasePlayerDistance	0	981133 1005 1005	-	0
+1076	BasePlayerDistance	1	910253 1004 1004	-	0
+1077	ToMiniPosMoveType	1	-	-	0
+1078	BasePlayerDistance	1	1081 1005 1005	-	0
+1079	BasePlayerDistance	1	1082 1005 1005	-	0
+1080	BasePlayerDistance	1	1083 1005 1005	-	0
+1081	SequeneceType	1	701 607	-	0
+1082	SequeneceType	1	702 607	-	0
+1083	SequeneceType	1	703 606	-	0
+1084	BasePlayerDistance	1	1086 1005 1005	-	0
+1085	BasePlayerDistance	1	1087 1005 1005	-	0
+1086	SequeneceType	1	701 607	-	0
+1087	SequeneceType	1	702 607	-	0
+1088	BasePlayerDistance	1	900009 1005 1005	-	0
+1089	BasePlayerDistance	1	900009 1011 1011	-	0
+1090	HorizontalMoveType	0	-	-	0
+1091	HorizontalMoveType	0	-	-	0
+1092	ToMiniPosMoveType	0	-	-	0
+1093	ToMiniPosMoveType	0	-	-	0
+1094	ToMiniPosMoveType	0	-	-	0
+1095	ToMiniPosHorizontalMoveType	0	-	-	0
+1096	BasePlayerDistance	0	900001 1004 1004	-	0
+1097	BasePlayerDistance	0	900001 1092 1092	-	0
+1098	BasePlayerDistance	0	900001 1094 1094	-	0
+1099	BasePlayerDistance	0	900002 1094 1094	-	0
+1100	BasePlayerDistance	0	900008 1094 1094	-	0
+1101	HorizontalMoveType	0	-	-	0
+1102	HorizontalMoveType	0	-	-	0
+1103	VerticalMoveType	0	-	-	0
+1104	VerticalMoveType	0	-	-	0
+1105	ToMiniPosMoveType	0	-	-	0
+1106	BasePlayerDistance	0	900001 1105 1105	-	0
+1107	BasePlayerDistance	0	900001 1108 1108	-	0
+1108	ToMiniPosHorizontalMoveType	0	-	-	0
+1109	BasePlayerDistance	0	900010 1011 1011	-	0
+10000	SequeneceType	0	1008 1004	-	0
+10001	SequeneceType	0	1004	-	0
+10002	SequeneceType	0	1008 1004 701 602	-	0
+10003	SequeneceType	0	1004 602	-	0
+10004	SequeneceType	0	1007 701 604	-	0
+10005	SequeneceType	0	701	-	0
+10006	SequeneceType	0	1005 701 603 701 603 702 603 701 603	-	0
+10007	SequeneceType	0	1005 701 603 701 603 702 603 701 603	-	0
+10008	SequeneceType	0	1005 701 1010 702 1005 701 1010 702	-	0
+10009	SequeneceType	0	1006 701 603 701 1010 702 1005 701 603	-	0
+10010	SequeneceType	0	1000 10011	-	0
+10011	SequeneceType	0	1004 701 604	-	0
+10012	SequeneceType	0	1001 10013	-	0
+10013	SequeneceType	0	701 604	-	0
+10014	RandomSelectType	1	702 703 704	-	0
+10015	RandomSelectType	0	706 707	-	0
+10016	RandomSelectType	1	701 702	-	0
+10017	RandomSelectType	0	702 703	-	0
+10018	RandomSelectType	1	701 702 703	-	0
+50101	SequeneceType	0	50102	-	0
+50102	BasePlayerDistance	0	50103 611 611	-	0
+50103	SequeneceType	0	50104 50105	-	0
+50104	SequeneceType	0	701 615	-	0
+50105	SequeneceType	0	702 615	-	0
+50201	SequeneceType	0	50202	-	0
+50202	BasePlayerDistance	0	50203 611 611	-	0
+50203	SequeneceType	0	50204 50205	-	0
+50204	SequeneceType	0	701 615	-	0
+50205	SequeneceType	0	702 615	-	0
+100001	SequeneceType	0	303	-	0
+100201	SequeneceType	0	305 303	-	0
+100301	SequeneceType	0	306 303	-	0
+100401	SequeneceType	0	307 303	-	0
+100501	SequeneceType	0	308 303	-	0
+100600	SequeneceType	0	341 342 343 303	-	0
+100601	SequeneceType	0	351 352 353 303	-	0
+100602	SequeneceType	0	354 355 356 303	-	0
+100603	SequeneceType	0	357 358 359 303	-	0
+100604	SequeneceType	0	360 361 362 303	-	0
+100605	SequeneceType	0	363 364 365 303	-	0
+100606	SequeneceType	0	366 367 368 303	-	0
+100607	SequeneceType	0	369 370 371 303	-	0
+100608	SequeneceType	0	372 373 374 303	-	0
+100701	SequeneceType	0	390 303	-	0
+100702	SequeneceType	0	391 303	-	0
+100703	SequeneceType	0	392 303	-	0
+100704	SequeneceType	0	393 303	-	0
+100705	SequeneceType	0	394 303	-	0
+100706	SequeneceType	0	395 303	-	0
+100801	SequeneceType	0	320 303	-	0
+100802	SequeneceType	0	321 303	-	0
+200001	SequeneceType	0	812 701 303	-	0
+200002	SequeneceType	0	800 701 303	-	0
+200003	SequeneceType	0	801 701 303	-	0
+200004	SequeneceType	0	802 701 303	-	0
+200005	SequeneceType	0	803 701 303	-	0
+200006	SequeneceType	0	804 701 303	-	0
+200007	SequeneceType	0	805 701 303	-	0
+200008	SequeneceType	0	812 701 801 701 303	-	0
+200009	SequeneceType	0	800 701 802 701 303	-	0
+200010	SequeneceType	0	801 701 803 701 303	-	0
+200011	SequeneceType	0	802 701 804 701 303	-	0
+200012	SequeneceType	0	803 701 805 701 303	-	0
+200013	SequeneceType	0	804 701 806 701 303	-	0
+210001	RandomSelectType	0	200001 200002 200003 200004 200005	-	0
+210002	RandomSelectType	0	200008 200009 200010 200011	-	0
+210003	RandomSelectType	0	200005 200004 200001 200002 200003 200008 200009 200010 200011	-	0
+300001	SequeneceType	0	701 601 702 601 703 601	-	0
+300002	SequeneceType	0	812 604 702 602 802 604 711 602 303	-	0
+300003	SequeneceType	0	812 604 701 602 802 604 703 602 303	-	0
+300004	SequeneceType	0	814	-	0
+300005	SequeneceType	0	813 701 800 702 803 714 303	-	0
+300006	SequeneceType	0	812 701 801 702 803 714 303	-	0
+310001	RandomSelectType	0	300005 300006	-	0
+310002	SequeneceType	0	813 701 800 702 803 702 303	-	0
+310003	SequeneceType	0	812 702 801 701 803 714 303	-	0
+310004	SequeneceType	0	812 701 602 801 702 803 702 303	-	0
+390000	SequeneceType	0	605 708	-	0
+390001	RandomSelectType	0	300002 300003	-	0
+900001	SequeneceType	60	701 604	-	0
+900002	SequeneceType	49	702 604	-	0
+900003	SequeneceType	0	701 605	-	0
+900004	SequeneceType	0	701 606	-	0
+900005	SequeneceType	0	701 607	-	0
+900006	SequeneceType	0	701 708	-	0
+900007	SequeneceType	0	701	-	0
+900008	SequeneceType	7	703 604	-	0
+900009	SequeneceType	2	704 604	-	0
+900010	SequeneceType	0	703 604	-	0
+900011	SequeneceType	1	1000 1004 900012	-	0
+900012	SequeneceType	1	1012	-	0
+900031	SequeneceType	1	1014 900032	-	0
+900032	SequeneceType	1	1013	-	0
+900051	SequeneceType	0	1101 1105 900052	-	0
+900052	SequeneceType	0	1106	-	0
+900061	SequeneceType	0	1108 900062	-	0
+900062	SequeneceType	0	1107	-	0
+901231	SequeneceType	0	1004 900012	-	0
+901232	SequeneceType	0	1012	-	0
+910011	SequeneceType	1	1014 910012	-	0
+910012	SequeneceType	1	1013	-	0
+910021	SequeneceType	1	1000 1004 910022	-	0
+910022	SequeneceType	1	1012	-	0
+910031	SequeneceType	1	701 1004 910032	-	0
+910032	SequeneceType	1	1021	-	0
+910041	SequeneceType	1	1014 910042	-	0
+910042	SequeneceType	1	1013	-	0
+910051	SequeneceType	1	1000 1004 910052	-	0
+910052	SequeneceType	1	1021	-	0
+910061	SequeneceType	1	701 604	-	0
+910071	SequeneceType	1	1000 1004 910072	-	0
+910072	SequeneceType	1	1012	-	0
+910081	SequeneceType	1	702 604	-	0
+910091	SequeneceType	1	701 601	-	0
+910101	SequeneceType	0	1000 1004 910102	-	0
+910102	SequeneceType	0	1012	-	0
+910111	SequeneceType	1	1014 910112	-	0
+910112	SequeneceType	1	1013	-	0
+910121	SequeneceType	1	701 1000 1004 910122	-	0
+910122	SequeneceType	1	1021	-	0
+910131	SequeneceType	1	1004 910132	-	0
+910132	SequeneceType	1	1012	-	0
+910141	SequeneceType	1	1014 910142	-	0
+910142	SequeneceType	2	1033	-	0
+910151	SequeneceType	1	1000 1004 910152	-	0
+910152	SequeneceType	1	1021	-	0
+910161	SequeneceType	1	1014 910162	-	0
+910162	SequeneceType	1	1013	-	0
+910171	SequeneceType	1	1000 1004 910172	-	0
+910172	SequeneceType	1	1021	-	0
+910181	SequeneceType	0	1014 910172	-	0
+910182	SequeneceType	0	1013	-	0
+910231	SequeneceType	1	1000 1004 910232	-	0
+910232	SequeneceType	1	1012	-	0
+910241	SequeneceType	1	1004 701 910242	-	0
+910242	SequeneceType	1	1021	-	0
+910251	SequeneceType	1	1077 1076 910252	-	0
+910252	SequeneceType	1	1021	-	0
+910253	SequeneceType	1	701 607	-	0
+910261	SequeneceType	1	608 701	-	0
+910271	SequeneceType	1	1061 910272	-	0
+910272	SequeneceType	1	1013 910273	-	0
+910273	SequeneceType	1	1062 910274	-	0
+910274	SequeneceType	1	1021	-	0
+910281	SequeneceType	1	1061 910282	-	0
+910282	SequeneceType	1	1021 910283	-	0
+910283	SequeneceType	1	1062 910284	-	0
+910284	SequeneceType	1	1012 910285	-	0
+910285	SequeneceType	1	1021	-	0
+910291	SequeneceType	1	608 910292	-	0
+910292	SequeneceType	1	701 610	-	0
+910301	SequeneceType	1	608 910302	-	0
+910302	SequeneceType	1	701 610	-	0
+910311	SequeneceType	1	1000 1004 910312	-	0
+910312	SequeneceType	1	1012	-	0
+910321	SequeneceType	1	1065 1004 910322	-	0
+910322	SequeneceType	1	1012	-	0
+910331	SequeneceType	1	1058 701 910332	-	0
+910332	SequeneceType	1	1021	-	0
+910341	SequeneceType	0	1000 1004 910342	-	0
+910342	SequeneceType	0	1012	-	0
+910351	SequeneceType	1	1000 1004 910352	-	0
+910352	SequeneceType	1	1021	-	0
+910353	SequeneceType	0	701 910354	-	0
+910354	SequeneceType	0	1021	-	0
+910361	SequeneceType	1	701 1000 1004 910362	-	0
+910362	SequeneceType	1	1021	-	0
+910371	SequeneceType	1	1000 1004 910372	-	0
+910372	SequeneceType	1	1021	-	0
+910381	SequeneceType	1	1014 910382	-	0
+910382	SequeneceType	1	1013 1013 1022	-	0
+910391	SequeneceType	1	1000 1004 910392	-	0
+910392	SequeneceType	1	1012	-	0
+910401	SequeneceType	1	702 1000 1004 910402	-	0
+910402	SequeneceType	1	1012	-	0
+910411	SequeneceType	1	1014 910142	-	0
+910412	SequeneceType	0	1033	-	0
+910421	SequeneceType	1	701 607 703 1004 910422	-	0
+910422	SequeneceType	1	607 702 1012 607	-	0
+910431	SequeneceType	1	701 604	-	0
+910432	SequeneceType	0	1013	-	0
+910441	SequeneceType	1	701 910442	-	0
+910442	SequeneceType	1	1013	-	0
+910451	SequeneceType	1	1014 910452	-	0
+910452	SequeneceType	1	1013 1013 1022	-	0
+910461	SequeneceType	0	1014 910462	-	0
+910462	SequeneceType	0	1013 1013 1022	-	0
+910471	SequeneceType	0	1101 1105 910472	-	0
+910472	SequeneceType	0	1012	-	0
+910481	SequeneceType	0	1108 910482	-	0
+910482	SequeneceType	0	1107	-	0
+910491	SequeneceType	0	1101 1105 910492	-	0
+910492	SequeneceType	0	1012	-	0
+910501	SequeneceType	0	701 1105 910492	-	0
+910502	SequeneceType	0	1106	-	0
+910511	SequeneceType	0	701 1101 1105 910502	-	0
+910512	SequeneceType	0	1106	-	0
+910521	SequeneceType	1	1000 1004 910522	-	0
+910522	SequeneceType	1	1012	-	0
+910531	SequeneceType	1	702 1000 1012 701 1012 910532	-	0
+910532	SequeneceType	1	1021 702 701	-	0
+910533	RandomSelectType	0	1012 702 1012 702 1012	-	0
+910541	SequeneceType	0	1000 1012 701 1012 701	-	0
+910551	SequeneceType	1	1014 910552	-	0
+910552	SequeneceType	1	702	-	0
+920011	SequeneceType	1	1005 920012	-	0
+920012	SequeneceType	1	1023 1023 1025	-	0
+920021	SequeneceType	1	1011 1024 1024 1026 920022	-	0
+920022	SequeneceType	1	1024 1024 1024 1026	-	0
+920031	SequeneceType	1	1011 920032	-	0
+920032	SequeneceType	1	1024 1024 1026	-	0
+920041	SequeneceType	1	1011 920042	-	0
+920042	SequeneceType	1	1024 1024 1026	-	0
+920051	SequeneceType	1	1005 1023 1023 1025 920052	-	0
+920052	SequeneceType	1	1023 1023 1023 1025	-	0
+920061	SequeneceType	1	1005 920062	-	0
+920062	SequeneceType	1	1023 1023 1025	-	0
+920071	SequeneceType	1	1005 920072	-	0
+920072	SequeneceType	1	1025 1023 1023 1023 1023	-	0
+920081	SequeneceType	1	706 701 920082	-	0
+920082	SequeneceType	1	920083	-	0
+920083	RandomSelectType	1	701 702 703 704 705	-	0
+920091	SequeneceType	0	1005 920092	-	0
+920092	SequeneceType	0	1023 1023 1025	-	0
+920101	SequeneceType	1	1011 920102	-	0
+920102	SequeneceType	1	1027 1027 1030 920103	-	0
+920103	SequeneceType	1	1028 1028 1031 920104	-	0
+920104	SequeneceType	1	1029 1029 1032	-	0
+920105	SequeneceType	1	701 605	-	0
+920106	SequeneceType	1	701 606	-	0
+920107	SequeneceType	1	701 608	-	0
+920108	SequeneceType	1	702 605	-	0
+920109	SequeneceType	1	702 606	-	0
+920110	SequeneceType	1	702 608	-	0
+920111	SequeneceType	1	1005 920112	-	0
+920112	SequeneceType	1	1023 1023 1025	-	0
+920121	SequeneceType	1	1011 920122	-	0
+920122	SequeneceType	1	1024 1024 1026	-	0
+920131	SequeneceType	1	1005 920132	-	0
+920132	SequeneceType	1	1023 1023 1025	-	0
+920141	SequeneceType	1	1005 920142	-	0
+920142	SequeneceType	1	1023 1046 1025	-	0
+920151	SequeneceType	1	1011 920152	-	0
+920152	SequeneceType	1	1024 1024 1026	-	0
+920161	SequeneceType	1	1011 920162	-	0
+920162	SequeneceType	1	1024 1024 1026	-	0
+920171	SequeneceType	1	1005 920172	-	0
+920172	SequeneceType	1	1023 1023 1025	-	0
+921011	SequeneceType	0	1005 921012	-	0
+921012	SequeneceType	0	1023 1023 1025	-	0
+921021	SequeneceType	1	1011 1047 1047 1026 921022	-	0
+921022	SequeneceType	1	1047 1047 1047 1026	-	0
+921031	SequeneceType	1	1035 921032	-	0
+921032	SequeneceType	1	1055 1057 1056	-	0
+921041	SequeneceType	1	1011 921042	-	0
+921042	SequeneceType	1	1024 1024 1026	-	0
+921051	SequeneceType	1	1005 1023 1023 1025 921052	-	0
+921052	SequeneceType	1	1023 1023 1023 1025	-	0
+921061	SequeneceType	1	1005 921062	-	0
+921062	SequeneceType	1	1023 1023 1025	-	0
+921071	SequeneceType	1	1005 921072	-	0
+921072	SequeneceType	1	1025 1023 1023 1023 1023	-	0
+921081	SequeneceType	1	706 701 707 921082	-	0
+921082	SequeneceType	1	921083	-	0
+921083	RandomSelectType	1	701 702 703 704 705	-	0
+921091	SequeneceType	0	1005 921092	-	0
+921092	SequeneceType	0	1023 1023 1025	-	0
+921101	SequeneceType	1	1035 921102	-	0
+921102	SequeneceType	1	1048 1048 1051 921103	-	0
+921103	SequeneceType	1	1049 1049 1052 921104	-	0
+921104	SequeneceType	1	1050 1050 1053	-	0
+921105	SequeneceType	1	701 605	-	0
+921106	SequeneceType	1	701 606	-	0
+921107	SequeneceType	1	701 608	-	0
+921108	SequeneceType	1	702 605	-	0
+921109	SequeneceType	1	702 606	-	0
+921110	SequeneceType	1	702 608	-	0
+921111	SequeneceType	1	1005 921112	-	0
+921112	SequeneceType	1	1023 1023 1025	-	0
+921121	SequeneceType	1	1011 921122	-	0
+921122	SequeneceType	1	1024 1024 1026	-	0
+921131	SequeneceType	1	1005 921132	-	0
+921132	SequeneceType	1	1023 1023 1025	-	0
+921141	SequeneceType	1	1005 921142	-	0
+921142	SequeneceType	1	1054 1054 1023 1046	-	0
+921143	SequeneceType	1	702	-	0
+921151	SequeneceType	1	1011 921152	-	0
+921152	SequeneceType	1	1024 1024 1026	-	0
+921161	SequeneceType	1	1011 921162	-	0
+921162	SequeneceType	1	1024 1047 1026	-	0
+921171	SequeneceType	1	1005 921172	-	0
+921172	SequeneceType	1	1023 1023 1025	-	0
+921181	SequeneceType	1	1011 921182	-	0
+921182	SequeneceType	1	703 607 1084 1084 1085 921183	-	0
+921183	SequeneceType	1	704 607 1084 1084 1085 921184	-	0
+921184	SequeneceType	1	705 607 1084 1084 1085 921185	-	0
+921185	SequeneceType	1	1084 1084 1085	-	0
+921186	WaitType	0	-	-	0
+921191	SequeneceType	1	1011 921192	-	0
+921192	SequeneceType	1	1024 1026 1024	-	0
+921201	SequeneceType	1	1066 921202	-	0
+921202	SequeneceType	1	1067 1068 1067	-	0
+921211	SequeneceType	1	1005 704 921212	-	0
+921212	SequeneceType	1	1078 1079 1078 1079 1080	-	0
+921221	SequeneceType	1	1005 921222	-	0
+921222	SequeneceType	1	1023 1023 1025	-	0
+921223	WaitType	0	-	-	0
+921241	SequeneceType	1	1061 921242	-	0
+921242	SequeneceType	1	1023 1023 1025 921243	-	0
+921243	SequeneceType	1	1062 921244	-	0
+921244	SequeneceType	1	1046 1088	-	0
+921251	SequeneceType	1	1005 921252	-	0
+921252	SequeneceType	1	1025 1023 703 1023	-	0
+921253	WaitType	0	-	-	0
+921271	SequeneceType	1	1005 921272	-	0
+921272	SequeneceType	1	1023 1023 1025	-	0
+921281	SequeneceType	1	705 1011 921282	-	0
+921282	SequeneceType	1	921283 1089	-	0
+921283	RandomSelectType	1	1024 1026 1047	-	0
+921291	SequeneceType	1	1005 921292	-	0
+921292	SequeneceType	1	1023 701 1023 702	-	0
+921311	SequeneceType	1	999 921312	-	0
+921312	SequeneceType	1	921313 602 921314	-	0
+921313	SequeneceType	1	701 999 702 999 703 999	-	0
+921314	SequeneceType	1	999 10018	-	0
+921321	SequeneceType	1	701 608 702 921322	-	0
+921322	SequeneceType	1	701 608 701 608 702 608	-	0
+921331	SequeneceType	1	999 921332	-	0
+921332	SequeneceType	1	921333 602 921334	-	0
+921333	SequeneceType	1	701 999 702 999 703 999 704	-	0
+921334	SequeneceType	1	999 10014	-	0
+921341	SequeneceType	0	1005 921342	-	0
+921342	SequeneceType	0	921343 602 921344	-	0
+921343	SequeneceType	0	701 1023 702 1023 703 1023	-	0
+921344	SequeneceType	0	1005 10018	-	0
+921351	SequeneceType	0	1005 921352	-	0
+921352	SequeneceType	0	921353 602 921354	-	0
+921353	SequeneceType	0	701 1023 702 1023	-	0
+921354	SequeneceType	0	1005 10016	-	0
+921381	SequeneceType	1	1000 921382	-	0
+921382	SequeneceType	1	921383 602 921384	-	0
+921383	SequeneceType	1	1023 701 1023 702 1023 703 1023	-	0
+921384	SequeneceType	1	1023 10016 1023 703 1023	-	0
+921411	SequeneceType	1	999 921412	-	0
+921412	SequeneceType	1	921413 606 921414	-	0
+921413	SequeneceType	1	606 701 999 606 701 999 606 702 999	-	0
+921414	SequeneceType	1	701 999 606 701 999 606 701 999 606 702	-	0
+921431	SequeneceType	1	1005 921432	-	0
+921432	SequeneceType	1	921433 921434	-	0
+921433	SequeneceType	1	1005 701 704 703	-	0
+921434	SequeneceType	1	705 701 1005 608 701 1005 608	-	0
+921441	SequeneceType	1	1055 921442	-	0
+921442	SequeneceType	1	921443 602	-	0
+921443	SequeneceType	1	701 606 701 606 701 606 702	-	0
+921444	SequeneceType	0	921445 921446	-	0
+921445	SequeneceType	0	702 703 608	-	0
+921446	SequeneceType	0	704 608 704 608 704 608 705 608	-	0
+929998	FollowMasterPlaySkill	0	-	-	0
+929999	SequeneceType	0	702 701 703	-	0
+930011	SequeneceType	0	930014 930015 930018 930012	-	0
+930012	SequeneceType	0	930016 930017 930018	-	0
+930013	SequeneceType	0	607 706 607 706 608 10014	-	0
+930014	SequeneceType	0	607 706 607 706 608 705	-	0
+930015	SequeneceType	0	607 706 607 706 608 707	-	0
+930016	SequeneceType	0	607 706 608 704 607 706 608 705	-	0
+930017	SequeneceType	0	607 706 608 704 607 706 608 707	-	0
+930018	SequeneceType	0	607 706 607 706 608 708	-	0
+930021	SequeneceType	0	701 604	-	0
+930031	SequeneceType	0	701 604	-	0
+930111	SequeneceType	0	1005 1023 1023 1036 1025 930124 930125 930126 930127 930112	-	0
+930112	SequeneceType	0	930128 930129	-	0
+930113	RandomSelectType	0	703 704 705	-	0
+930114	RandomSelectType	0	706 707	-	0
+930115	SequeneceType	0	701 605	-	0
+930116	SequeneceType	0	930113 605	-	0
+930117	SequeneceType	0	930114 605	-	0
+930118	SequeneceType	0	701 606	-	0
+930119	SequeneceType	0	930113 606	-	0
+930120	SequeneceType	0	930114 606	-	0
+930121	SequeneceType	0	701 607	-	0
+930122	SequeneceType	0	930113 607	-	0
+930123	SequeneceType	0	930114 607	-	0
+930124	SequeneceType	0	1037 1037 1036 1038	-	0
+930125	SequeneceType	0	1037 1037 1036 1039	-	0
+930126	SequeneceType	0	1040 1040 1036 1041	-	0
+930127	SequeneceType	0	1040 1040 1036 1042	-	0
+930128	SequeneceType	0	1043 1043 1036 1044	-	0
+930129	SequeneceType	0	1043 1043 1036 1045	-	0
+930211	SequeneceType	0	930212	-	0
+930212	SequeneceType	0	930214 930213 930216 930213 930214 930216	-	0
+930213	SequeneceType	0	607 701 608 703 608 704	-	0
+930214	SequeneceType	0	607 703 607 702 607 703	-	0
+930215	SequeneceType	0	607 703 607 704 607 703	-	0
+930216	SequeneceType	0	607 703 607 702 606 705	-	0
+930231	SequeneceType	0	701	-	0
+930311	SequeneceType	0	608 930313 608 705 608 706 608 707 930312	-	0
+930312	SequeneceType	0	608 705 608 706 608 707	-	0
+930313	RandomSelectType	0	701 702 703	-	0
+930314	RandomSelectType	0	705 706 707	-	0
+930315	SequeneceType	0	704 930312	-	0
+930316	SequeneceType	0	704 708 930317	-	0
+930317	SequeneceType	0	608 707 608 705 608 706 608 708	-	0
+930321	SequeneceType	0	607	-	0
+930411	SequeneceType	0	930416	-	0
+930412	SequeneceType	0	607 707 607 701 608	-	0
+930413	SequeneceType	0	708 607 703 707 710	-	0
+930414	SequeneceType	0	608 704 608	-	0
+930415	SequeneceType	0	708 607 709	-	0
+930416	SequeneceType	0	930412 930413 930414 930415	-	0
+930417	SequeneceType	0	702 930413 930414 930415 930416	-	0
+930418	SequeneceType	0	608 705 608 930415 930416	-	0
+930419	SequeneceType	0	608 706 608 930415 930416	-	0
+930420	SequeneceType	0	709 930416	-	0
+930421	SequeneceType	0	701 930422	-	0
+930422	SequeneceType	0	607	-	0
+930511	SequeneceType	0	608 701 608 704 608 702 608 703 930512	-	0
+930512	SequeneceType	0	608 930513 608 930513 608 704	-	0
+930513	RandomSelectType	0	701 702 703	-	0
+930531	SequeneceType	0	900001	-	0
+930611	SequeneceType	0	608 701 608 702 608 703 608 704 930612	-	0
+930612	SequeneceType	0	930613 930613 608 706	-	0
+930613	SequeneceType	0	608 705 608 930614 608 930614 608 930614	-	0
+930614	RandomSelectType	0	701 702 703 704	-	0
+930621	SequeneceType	0	608 703 608 704 608 705 608 701 930622	-	0
+930622	SequeneceType	0	930623 608 704 705 930623	-	0
+930623	SequeneceType	0	608 702 608 704 706 930624 608 703 608 930624	-	0
+930624	RandomSelectType	0	701 702	-	0
+930631	SequeneceType	0	608 701 608 704 608 703 608 702 930632	-	0
+930632	SequeneceType	0	930633 608 703 608 704 930633	-	0
+930633	SequeneceType	0	608 701 608 703 608 930634 605 702 607 701	-	0
+930634	RandomSelectType	0	701 703 704	-	0
+930635	SequeneceType	0	705 608 701 608 703 608 930632	-	0
+930661	SequeneceType	0	608 701 608 702 608 703 930662	-	0
+930662	SequeneceType	0	608 704 608 930663	-	0
+930663	SequeneceType	0	608 701 608 930664 608 701 608 930664 608 930664	-	0
+930664	RandomSelectType	0	702 703	-	0
+930665	SequeneceType	0	608 710 608 930666	-	0
+930666	SequeneceType	0	608 706 608 708 608 930667 608 706 608 709	-	0
+930667	RandomSelectType	0	707 708	-	0
+930668	SequeneceType	0	705 610 706 608 707 608 708 608 709 930665	-	0
+930671	SequeneceType	0	706 930672	-	0
+930672	RandomSelectType	0	930673 930674	-	0
+930673	SequeneceType	0	608 701 608 702 608 701 608 703 608 705	-	0
+930674	SequeneceType	0	608 702 608 701 608 702 608 703 608 705	-	0
+930675	SequeneceType	0	704 608 705 930672	-	0
+930676	FollowMasterPlaySkill	0	-	-	0
+930677	SequeneceType	0	704 930676	-	0
+930711	SequeneceType	0	608 702 608 703 608 701 608 704 930712	-	0
+930712	SequeneceType	0	930713	-	0
+930713	RandomSelectType	0	930714 930715 930716	-	0
+930714	SequeneceType	0	608 701 608 702 608 703 608 704	-	0
+930715	SequeneceType	0	608 701 608 703 608 702 608 704	-	0
+930716	SequeneceType	0	608 703 608 701 608 702 608 704	-	0
+930721	SequeneceType	0	608 701 608 703 608 702 608 705 930722	-	0
+930722	SequeneceType	0	930723	-	0
+930723	RandomSelectType	0	930724 930725 930726	-	0
+930724	SequeneceType	0	608 701 608 702 608 703 608 704	-	0
+930725	SequeneceType	0	608 701 608 703 608 702 608 704	-	0
+930726	SequeneceType	0	608 703 608 701 608 702 608 704	-	0
+930731	SequeneceType	0	608 701 608 703 608 702 608 704 930732	-	0
+930732	SequeneceType	0	930733	-	0
+930733	RandomSelectType	0	930734 930735 930736	-	0
+930734	SequeneceType	0	608 702 608 703 608 701 608 704	-	0
+930735	SequeneceType	0	608 701 608 702 608 703 608 704	-	0
+930736	SequeneceType	0	608 703 608 701 608 702 608 704	-	0
+930741	SequeneceType	0	608 701 608 703 608 702 608 704 930742	-	0
+930742	SequeneceType	0	930743	-	0
+930743	RandomSelectType	0	930744 930745 930746	-	0
+930744	SequeneceType	0	608 702 608 703 608 701 608 704	-	0
+930745	SequeneceType	0	608 701 608 702 608 703 608 704	-	0
+930746	SequeneceType	0	608 703 608 701 608 702 608 704	-	0
+931411	SequeneceType	0	608 701 608 702 608 703 608 931412	-	0
+931412	SequeneceType	0	931413 608 705	-	0
+931413	SequeneceType	0	608 705 608 931414 608 931414 608 931414	-	0
+931414	SequeneceType	0	701 702 703	-	0
+931421	SequeneceType	0	607 1012 701 1012 701 931422	-	0
+931422	SequeneceType	0	701 1012 701 1012 701	-	0
+931451	SequeneceType	0	608 701 608 702 608 703 608 931452	-	0
+931452	SequeneceType	0	931453 607 704	-	0
+931453	SequeneceType	0	608 931454 608 931454 608 931454	-	0
+931454	SequeneceType	0	701 702 703 607 704	-	0
+940011	SequeneceType	0	1014 940012	-	0
+940012	SequeneceType	0	1013	-	0
+940021	SequeneceType	0	1004 940022	-	0
+940022	SequeneceType	0	1012	-	0
+940031	SequeneceType	0	1004 900012	-	0
+940032	SequeneceType	0	1012	-	0
+940041	SequeneceType	0	1000 1004 900012	-	0
+940042	SequeneceType	0	1012	-	0
+940051	SequeneceType	0	701	-	0
+940061	SequeneceType	0	701	-	0
+940111	SequeneceType	0	940112	-	0
+940112	SequeneceType	0	940113	-	0
+940113	RandomSelectType	0	701 702 703 704 705	-	0
+940151	FollowMasterPlaySkill	0	-	-	0
+940161	SequeneceType	0	610	-	0
+940201	SequeneceType	0	1011 940202	-	0
+940202	SequeneceType	0	940203 1089	-	0
+940203	SequeneceType	0	1024 1026 1047	-	0
+940211	SequeneceType	0	701 940212	-	0
+940212	SequeneceType	0	1025	-	0
+940221	SequeneceType	0	701	-	0
+940231	SequeneceType	0	701	-	0
+940241	SequeneceType	0	701	-	0
+940251	SequeneceType	0	607	-	0
+940261	SequeneceType	0	607	-	0
+940401	SequeneceType	0	1012	-	0
+940411	SequeneceType	0	617	-	0
+981011	SequeneceType	0	1005 981012	-	0
+981012	SequeneceType	0	1023 1023 1025	-	0
+981021	SequeneceType	0	1011 1047 1024 1026 981022	-	0
+981022	SequeneceType	0	1047 1047 1024 1026	-	0
+981031	SequeneceType	0	1035 981032	-	0
+981032	SequeneceType	0	1055 1057 1056	-	0
+981041	SequeneceType	0	1011 981042	-	0
+981042	SequeneceType	0	1024 1024 1026	-	0
+981051	SequeneceType	0	1005 1023 1023 1025 981052	-	0
+981052	SequeneceType	0	1023 1023 1023 1046	-	0
+981061	SequeneceType	0	1005 981062	-	0
+981062	SequeneceType	0	1023 1023 1025	-	0
+981071	SequeneceType	0	1005 981072	850 750	0
+981072	SequeneceType	0	1025 1023 1023 1023 1023	200	0
+981081	SequeneceType	0	706 701 707 981082	-	0
+981082	SequeneceType	0	981083	-	0
+981083	RandomSelectType	0	701 702 703 704 705	200	0
+981101	SequeneceType	0	1035 921102	-	0
+981102	SequeneceType	0	1069 1069 1072 981102	-	1
+981103	SequeneceType	0	1070 1070 1073 981104	-	0
+981104	SequeneceType	0	1071 1071 1074	-	0
+981105	SequeneceType	0	701 605	-	0
+981106	SequeneceType	0	701 606	-	0
+981107	SequeneceType	0	701 608	-	0
+981108	SequeneceType	0	702 605	-	0
+981109	SequeneceType	0	702 606	-	0
+981110	SequeneceType	0	702 608	-	0
+981111	SequeneceType	0	1005 981112	252	0
+981112	SequeneceType	0	1023 1023 1025	-	0
+981121	SequeneceType	0	1011 981122	-	0
+981122	SequeneceType	0	1024 1026 1024	-	0
+981131	SequeneceType	0	1005 981132	-	0
+981132	SequeneceType	0	1025 1075	-	0
+981133	SequeneceType	0	701 701 604	-	0
+981141	SequeneceType	0	1005 981142	-	0
+981142	SequeneceType	0	1054 1054 1023 1046	-	0
+981143	SequeneceType	0	702	-	0
+981151	SequeneceType	0	1011 981152	-	0
+981152	SequeneceType	0	1024 1024 1026	-	0
+981161	SequeneceType	0	1011 981162	-	0
+981162	SequeneceType	0	1024 1047 1026	-	0
+981171	SequeneceType	0	1005 981172	-	0
+981172	SequeneceType	0	1023 1023 1025	-	0
+981191	SequeneceType	0	1011 981192	-	0
+981192	SequeneceType	0	1024 1026 1024	-	0
+981201	SequeneceType	0	1066 981202	-	0
+981202	SequeneceType	0	1067 1068 1067	-	0
+981301	SequeneceType	0	703 981302	-	0
+981302	SequeneceType	0	1023 1023 1025	-	0
+981401	SequeneceType	0	1011 981402	-	0
+981402	SequeneceType	0	1024 1024 1026	-	0
+981501	SequeneceType	0	1005 1023 1023 1025 981502	-	0
+981502	SequeneceType	0	1023 1023 1023 1025	-	0
+981601	SequeneceType	0	1004 981602	-	0
+981602	SequeneceType	0	1012	-	0
+981701	SequeneceType	0	1014 981702	-	0
+981702	SequeneceType	0	1013	-	0
+990001	SequeneceType	0	1090 1004 990002	-	0
+990002	SequeneceType	0	1096	-	0
+990011	SequeneceType	0	1091 990012	-	0
+990012	SequeneceType	0	1097	-	0
+990021	SequeneceType	0	1093 920012	-	0
+990022	SequeneceType	0	1023 1023 1025	-	0
+990031	SequeneceType	0	1011 990032	-	0
+990032	SequeneceType	0	1098 1098 1099	-	0
+1000111	SequeneceType	0	701 611 701 611 702 1000112	-	0
+1000112	SequeneceType	0	611 701	-	0
+1000121	SequeneceType	0	611 702	-	0
+1000211	SequeneceType	0	701 612 701 612 701 612 702 1000212	-	0
+1000212	SequeneceType	0	612 701	-	0
+1000311	SequeneceType	0	701 614 701 614 701 614 702 1000312	-	0
+1000312	SequeneceType	0	614 701	-	0
+1000411	SequeneceType	0	701 614 701 614 701 614 702 1000312	-	0
+1000412	SequeneceType	0	614 701	-	0
+1000511	SequeneceType	0	701 614 701 614 701 614 702 1000512	-	0
+1000512	SequeneceType	0	614 701	-	0
+1000611	SequeneceType	0	701 614 701 614 702 1000612	-	0
+1000612	SequeneceType	0	614 701	-	0
+1000711	SequeneceType	0	701 614 701 614 701 614 702 1000712	-	0
+1000712	SequeneceType	0	614 701	-	0
+1000811	SequeneceType	0	701 614 701 614 701 614 702 1000812	-	0
+1000812	SequeneceType	0	614 701	-	0
+1000911	SequeneceType	0	701 614 701 614 701 614 702 1000912	-	0
+1000912	SequeneceType	0	614 701	-	0

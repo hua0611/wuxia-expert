@@ -5,12 +5,18 @@ using BattleStudy;
 
 internal static class Program
 {
-    private static void Main()
+    private static void Main(string[] args)
     {
-        BattleChecks.Run(Console.WriteLine);
         var root = new DirectoryInfo(AppContext.BaseDirectory);
         while(root!=null && !Directory.Exists(Path.Combine(root.FullName,"Assets","BattleLab")))root=root.Parent;
         if(root==null)throw new DirectoryNotFoundException("Unity/Assets/BattleLab");
+        if(args.Length!=0)
+        {
+            if(args.Length!=3 || args[0]!="--encounter")throw new ArgumentException("--encounter LevelID WaveID");
+            EncounterChecks.Run(root.Parent.FullName,int.Parse(args[1]),int.Parse(args[2]),Console.WriteLine);
+            return;
+        }
+        BattleChecks.Run(Console.WriteLine);
         var data=new StudyData(name=>File.ReadAllText(Path.Combine(root.FullName,"Assets","BattleLab","Resources","Study",name+".csv")));
         Console.WriteLine(data.Validate());
         var row=data.Heroes[4003].First(r=>r.Star==6 && r.Level==1);
@@ -37,5 +43,11 @@ internal static class Program
            || archive.Find("",true).Any(hit=>hit.waves.Any(w=>!archive.Monsters[w.Monster].BossCandidate)))
             throw new Exception("Stage search mismatch");
         Console.WriteLine("Stage search passed.");
+        string repoRoot=root.Parent.FullName;
+        ClientLoopChecks.Run(repoRoot,Console.WriteLine);
+        AgentChecks.Run(repoRoot,Console.WriteLine);
+        EffectChecks.Run(repoRoot,Console.WriteLine);
+        LedgerChecks.Run(repoRoot,Console.WriteLine);
+        EncounterChecks.Run(repoRoot,103603,3,Console.WriteLine);
     }
 }

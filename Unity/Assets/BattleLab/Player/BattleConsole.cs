@@ -10,6 +10,7 @@ namespace BattleStudy
     [DisallowMultipleComponent]
     public sealed class BattleConsole : MonoBehaviour
     {
+        readonly SessionPanel session=new SessionPanel();
         StudyData data;
         StudyData.Row hero;
         StudyData.Element[] elements;
@@ -91,6 +92,7 @@ namespace BattleStudy
         }
         void Update()
         {
+            if(tab==4)session.Update(Time.unscaledDeltaTime);
             if(!running)return;
             elapsed+=Time.unscaledDeltaTime;
             while(elapsed>=1f/fps) {elapsed-=1f/fps;Advance();}
@@ -158,12 +160,12 @@ namespace BattleStudy
             else
             {
                 GUILayout.BeginHorizontal();
-                var captions=new[]{"逐幀推演","技能與倍率","受擊與絕學","測試結果"};
+                var captions=new[]{"逐幀推演","技能與倍率","受擊與絕學","測試結果","關卡流程"};
                 for(int j=0;j<captions.Length;j++)
                 {
                     var savedColor=GUI.backgroundColor;
                     if(j==tab)GUI.backgroundColor=Jade;
-                    if(Button(captions[j])){tab=j;scroll=Vector2.zero;running=false;}
+                    if(Button(captions[j])){tab=j;scroll=Vector2.zero;running=false;session.Pause();}
                     GUI.backgroundColor=savedColor;
                 }
                 GUILayout.EndHorizontal();
@@ -186,7 +188,7 @@ namespace BattleStudy
                     GUILayout.EndHorizontal();
                     GUILayout.Space(6);
                 }
-                if(tab==0)Timing();else if(tab==1)Skill();else if(tab==2)Other();else Checks();
+                if(tab==0)Timing();else if(tab==1)Skill();else if(tab==2)Other();else if(tab==3)Checks();else session.Draw(section,line,accent,btn);
                 GUILayout.Space(18);
                 GUILayout.Label("1.47   /   離線設定與局部分支試算。尚未逐幀比對實機。",line);
                 GUILayout.EndScrollView();
