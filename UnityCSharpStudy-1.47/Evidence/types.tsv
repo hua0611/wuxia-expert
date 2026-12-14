@@ -1,0 +1,25 @@
+TypeID	Assembly	FullName	BaseType	Kind	MethodCount	FieldCount
+23	GameLogic.dll	GameLogicMain	object	class	21	4
+1802	GameLogic.dll	C4Game.GameApp	C4Game.Singleton<C4Game.GameApp>	class	13	1
+1805	GameLogic.dll	C4Game.ILogicSys		interface	9	0
+14514	BattleCore.dll	BattleCore.ActorEntity	BattleCore.Entity	class	148	71
+14564	BattleCore.dll	BattleCore.AITaskStatus	System.Enum	enum	0	3
+14565	BattleCore.dll	BattleCore.AIBaseTask	object	class	21	7
+14580	BattleCore.dll	BattleCore.AISequeneceTask	BattleCore.AIBaseTask	class	4	2
+14582	BattleCore.dll	BattleCore.AISkillAttackTask	BattleCore.AIBaseTask	class	4	3
+14586	BattleCore.dll	BattleCore.AIWaitTask	BattleCore.AIBaseTask	class	4	3
+14902	BattleCore.dll	BattleCore.FTimerType	System.Enum	enum	0	5
+14903	BattleCore.dll	BattleCore.FTimer	object	class	4	12
+14904	BattleCore.dll	BattleCore.FTimerList	object	class	6	3
+14905	BattleCore.dll	BattleCore.FTimerMgr	BattleCore.BattleSystem	class	15	5
+15023	BattleCore.dll	BattleCore.BattleContext	object	class	27	30
+15024	BattleCore.dll	BattleCore.IBattleCoreDriver		interface	6	0
+15127	BattleCore.dll	BattleCore.BattleStep	object	class	12	5
+15153	BattleCore.dll	BattleCore.WaveFuncBase	object	class	5	3
+15154	BattleCore.dll	BattleCore.WaveFuncByMonsterPlaySkill	BattleCore.WaveFuncBase	class	4	1
+15155	BattleCore.dll	BattleCore.WaveFuncByTime	BattleCore.WaveFuncBase	class	2	0
+15156	BattleCore.dll	BattleCore.WaveFuncByWaveState	BattleCore.WaveFuncBase	class	3	5
+15157	BattleCore.dll	BattleCore.WaveFuncCtr	object	class	4	2
+15325	BattleCore.dll	BattleCore.WaveEventFuncType	System.Enum	enum	0	4
+15328	BattleCore.dll	BattleCore.LevelWaveConfig	object	class	3	28
+17977	DodFixMinLib.dll	BattleCore.FP	System.ValueType	struct	53	46

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>讀懂一幀 · Unity C# 閱讀室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182f32;background:#f5f4ef;font:16px/1.65 system-ui,"Noto Sans TC","Microsoft JhengHei",sans-serif}
+main,header{width:min(1160px,94%);margin:auto}header{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid #c8d3ce}
+header b{font-size:17px}header small,.tag{font:600 12px/1.5 monospace;letter-spacing:.09em;color:#24665e}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.25;letter-spacing:-.03em;margin:24px 0 6px}h2{font-size:24px;margin:0}p{margin:6px 0 15px}small,.sub{color:#48615e}button,input,select{font:inherit;cursor:pointer;color:inherit;border:1px solid #b9c6bf;background:white;padding:8px 14px;border-radius:7px;min-height:43px;max-width:100%}
+button:hover,select:hover{border-color:#137160}button[aria-pressed=true],.action{background:#116657;color:white;border-color:#116657}button:focus-visible,input:focus-visible,select:focus-visible,pre:focus-visible{outline:3px solid #e49139}
+.controls,.tabs,.bar,.inputline{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.tabs{margin:22px 0 18px}.tabs button{font-size:15px}.lesson{background:#fff;border:1px solid #d1d9d3;border-radius:14px;overflow:hidden}
+.explain{padding:20px 23px 4px}.explain p{font-size:16px;max-width:90ch}.try{border-top:1px solid #e0e7e1;background:#edf6f2;padding:15px 23px}
+output{display:block;font:600 15px/1.6 ui-monospace,monospace;overflow-wrap:anywhere;color:#135349;margin-top:10px}
+.bar{padding:12px 18px;color:#def0e8;background:#1a3538;justify-content:space-between}.bar button{background:#28484b;color:#e9f4e8;border-color:#42716e;font-size:14px;padding:5px 11px;min-height:36px}.bar button[aria-pressed=true]{background:#d1f6df;color:#15393b}
+#src{background:#12272d;color:#f4eee3}pre{font:14px/1.75 ui-monospace,Consolas,"Liberation Mono",monospace;margin:0;overflow:auto;max-height:66vh;padding:16px;tab-size:4}
+.ln{display:inline-block;width:3.3em;color:#80a4a5;text-align:right;margin-right:16px;user-select:none}
+.kw{color:#9dd6ff}.num{color:#ffc384}.note{color:#a8daba}.hit{background:#26484a;display:inline-block;min-width:100%}.place{font-size:13px;font-family:monospace;overflow-wrap:anywhere;max-width:100%}.jump{color:#086451;text-decoration:underline;background:none;border:0;padding:0;min-height:auto}
+.search{margin:26px 0 12px}.inputline input{cursor:text;width:32%;min-width:200px}.inputline select{min-width:0;flex:1}.lab{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.lab input{accent-color:#146957;width:130px}.lab b{font-family:monospace}.foot{font-size:14px;color:#465c5e;margin:18px 0 45px}.info{font-size:14px;padding:12px 22px;overflow-wrap:anywhere}
+@media(max-width:690px){header small{font-size:10px;letter-spacing:0}header{padding:13px 0}main,header{width:92%}.tabs{gap:5px}.tabs button{padding:7px 10px;font-size:14px}.explain,.try{padding:13px 15px}.bar{padding:10px 13px}.inputline input,.inputline select{min-width:100%;width:100%}pre{font-size:13px;padding:12px 9px;white-space:pre-wrap;overflow-wrap:anywhere}.ln{margin-right:8px;width:2.2em}.info{padding:10px 13px}.lab input{width:120px}.hit{max-width:100%}}
+</style>
+<header><b>◫　Unity C# 閱讀室</b><small>1.47　/　離線版</small></header>
+<main>
+<h1>從一行 C# 讀懂一幀</h1>
+<p class="sub">選一個問題，先猜程式會回傳什麼，再對照 C# 和編譯後的指令。下方可查 17 個型別的 117 個方法。</p>
+<div id="tabs" class="tabs" aria-label="課程"></div>
+<section class="lesson">
+<div class="explain"><span class="tag" id="tag"></span><h2 id="title"></h2><p id="explanation"></p></div>
+<div class="try" id="exercise">
+<div class="lab" id="clock">
+<button id="hz15">15 Hz</button><button id="hz30">30 Hz</button>
+<label for="frame">第 <b id="frameId">15</b> 幀</label><input type="range" id="frame" min="0" value="15" max="16"><button id="next">加一幀</button>
+</div>
+<div class="lab" id="actor"><button id="alive">仍有效</button><button id="gone">已銷毀</button></div>
+<div class="lab" id="guess"><button id="show">看推演結果</button></div>
+<output id="result" aria-live="polite"></output>
+</div>
+<div class="bar"><span class="place" id="file"></span><div class="controls"><button id="cs">C# 推演</button><button id="arm">ARM64 指令</button></div></div>
+<div id="src"><pre tabindex="0" id="code"></pre></div>
+<div class="info" id="related"></div></section>
+<section class="search"><h2>查閱全部方法</h2>
+<p class="sub">輸入編號或英文名稱，再從清單選擇。試試看 Update、FP 或 100510。</p>
+<div class="inputline"><input type="search" id="q" aria-label="搜尋方法" placeholder="方法名稱或編號"><select id="list" aria-label="選擇方法"></select><button class="action" id="read">讀取方法 ↑</button></div>
+<small id="total" role="status"></small></section>
+<p class="foot">這份教材依據 1.47 的成員索引與 ARM64 指令重寫。方法名、欄位和部分分支可以核對，變數命名、註解、外部服務及示範場景由教學版補上。小實驗以 JavaScript 呈現相同規則，真正的 C# 測試在壓縮檔的 Checks 目錄。頁面不需要連線。</p>
+<noscript>請下載後使用開啟 JavaScript 的瀏覽器閱讀，或開啟壓縮檔中的 README.md。</noscript>
+</main>
+<script>
+const rows=/* METHODS */;
+const el=id=>document.getElementById(id), entry=id=>rows.find(x=>+x.MethodID===+id);
+const lessons=[
+[102088,'時間判斷','一秒到了嗎？','這個方法只做兩件事。先確認 m_cfg 有值，再用 >= 比較時間。把門檻設成 1 秒，試試 15 Hz 的第 15 和 16 幀。時間的最小單位是 1 秒的 2³² 分之一。','clock',[120447,101845,98398],[12,13,16,26,28]],
+[97901,'物件相等','有物件，為什麼 == null 仍為真？','這個類別自訂了 ==。它把銷毀旗標也納入判斷。試試同一個物件的兩種狀態，再讀 L0003 與 L0012。is null 永遠只檢查參考本身。','actor',[97902,97903,98284],[3,9,11,12,13]],
+[18432,'系統清單','A 更新時加入 B，B 會立刻執行嗎？','L0021 在迴圈前讀取清單長度。L0047 的 3 可以在 ILogicSys 的方法槽位中查到 OnUpdate。請先預測 B 第一次收到的回呼。','B 的 OnInit 立即執行。這輪 Update 只跑 A。之後 LateUpdate 重新讀取長度，A 與 B 都會執行。',[194,18430,18433],[21,47,52,57,58,59,60]],
+[101844,'邏輯幀','一幀裡，先讀指令還是先更新？','觀察 input 的三個方法和委派。這裡的 FixedUpdate 是 Battle 的一般方法，由程式呼叫。Unity 自己的 FixedUpdate 是另一個入口。','時間 → BeginFrame → RunCmd → Battle.FixedUpdate → EndFrame → 可選的 m_lateStep。',[101842,101843,101845],[]],
+[100498,'計時器','兩個計時器同時到期，誰先執行？','先登記甲，再登記乙，兩個到期時間都設為第 1 秒。從串列尾端往前找，看看相等時會不會停下來。','乙先執行。插入時只會停在嚴格更早的節點，所以新的乙排在甲前面。',[100505,100509,100510],[]],
+[98397,'AI 任務','AI 會等到幾秒？','假設進入時是第 10 秒，抽到 2.5 秒，IdleTimeRate 是 0.5。留意倍率是加在原等待時間上，或直接取代它。','10 + 2.5 + 2.5 × 0.5 = 13.75。下一個 OnUpdate 看到當前時間大於等於期限時退出。',[98398,98365,98285],[]],
+[120433,'定點數','為什麼 2.5 與 3.5 的進位方向不同？','先看小數部分是否正好等於一半，再看整數最低位。L0025 檢查原始數值第 32 位，對應整數的奇偶。','剛好一半時往偶數取整。2.5 變成 2，3.5 變成 4，−2.5 則變成 −2。',[120431,120432,120437],[21,23,25,33]]
+];
+let current, lesson, mode='cs', rate=15, destroyed=true;
+const pressed=(id,on)=>el(id).setAttribute('aria-pressed',String(on));
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+function syntax(line){
+ const k=line.indexOf('//'), code=esc(k<0?line:line.slice(0,k));
+ return code.replace(/\b(class|bool|return|operator|private|public|protected|new|struct|int|uint|long|internal|void|if|else|for|while|static|this|override|virtual|true|false|null|var|is|unchecked|ref|out)\b/g,'<span class="kw">$1</span>').replace(/\b(0x[\da-fA-F]+|\d+)\b/g,'<span class="num">$1</span>')+(k<0?'':'<span class="note">'+esc(line.slice(k))+'</span>');
+}
+function codeView(){
+ const isCode=mode==='cs', r=current;
+ pressed('cs',isCode);pressed('arm',!isCode);
+ el('file').textContent='M'+r.MethodID+'   /   '+(isCode?r.Source:r.Listing).split('/').pop();
+ el('code').innerHTML=(isCode?r.code:r.asm).split('\n').map((s,i)=>isCode?'<span class="ln">'+(+r.Line+i)+'</span>'+syntax(s):(lesson&&lesson[6].includes(i)?'<span class="hit">'+esc(s)+'</span>':esc(s))).join('\n');
+ el('code').scrollTop=0;el('code').scrollLeft=0;
+}
+function jump(id,scroll=true){
+ current=entry(id);lesson=lessons.find(t=>t[0]===+id);mode='cs';
+ [...el('tabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(lesson===lessons[i])));
+ el('tag').textContent=current.Type+'   /   M'+id;
+ el('title').textContent=lesson?lesson[2]:current.Signature.split('(')[0].split(' ').pop()+'()';
+ el('explanation').textContent=lesson?lesson[3]:current.Signature;
+ el('exercise').style.display=lesson?'':'none';
+ if(lesson){
+  const name=['actor','clock'].includes(lesson[4])?lesson[4]:'guess';
+  ['clock','actor','guess'].forEach(k=>el(k).style.display=k===name?'flex':'none');
+  el('result').textContent=''; el('show').textContent='看推演結果';
+  if(name==='clock')setRate(15);if(name==='actor')setActor(true);
+ }
+ const near=lesson?lesson[5]:rows.filter(t=>t.Type===current.Type&&t!==current).slice(0,5).map(t=>+t.MethodID);
+ el('related').textContent='接著讀　';
+ near.forEach(i=>{const r=entry(i), b=document.createElement('button');b.className='jump';b.textContent=r.Signature.split('(')[0].split(' ').pop()+' · '+i;b.onclick=()=>jump(i);el('related').append(b,'　')});
+ codeView();if(scroll)document.querySelector('.lesson').scrollIntoView();
+}
+function calc(){
+ let f=+el('frame').value;el('frameId').textContent=f;
+ const raw=Math.round(4294967296/rate)*f;
+ el('next').disabled=f===rate+1;
+ el('result').textContent='raw '+raw.toLocaleString('en-US')+' ≥ 4,294,967,296  →  '+(raw>=4294967296?'true，已到期':'false，尚未到期');
+}
+function setActor(v){destroyed=v;pressed('alive',!v);pressed('gone',v);el('result').textContent='a == null  →  '+v+'     ／     a is null  →  false'}
+function setRate(r){rate=r;el('frame').max=r+1;el('frame').value=r;pressed('hz15',r===15);pressed('hz30',r===30);calc()}
+function filter(){
+ const q=el('q').value.trim().toLowerCase().replace(/^m(?=\d)/,'');
+ const list=el('list');list.replaceChildren();
+ rows.filter(x=>(x.MethodID+' '+x.Type+' '+x.Signature).toLowerCase().includes(q)).forEach(x=>list.add(new Option(x.MethodID+'  ·  '+x.Type.split('.').pop()+'.'+x.Signature.split('(')[0].split(' ').pop(),x.MethodID)));
+ el('read').disabled=!list.length;el('total').textContent=list.length?'找到 '+list.length+' 個方法':'沒有符合的項目。請試試 Trigger。';
+}
+lessons.forEach((t,i)=>{let b=document.createElement('button');b.textContent=(i+1)+'  '+t[1];b.onclick=()=>jump(t[0],false);el('tabs').append(b)});
+el('hz15').onclick=()=>setRate(15);el('hz30').onclick=()=>setRate(30);
+el('frame').oninput=calc;el('next').onclick=()=>{el('frame').stepUp();calc()};
+el('alive').onclick=()=>setActor(false);el('gone').onclick=()=>setActor(true);
+el('show').onclick=()=>{const open=el('result').textContent!=='';el('result').textContent=open?'':lesson[4];el('show').textContent=open?'看推演結果':'隱藏結果'};
+el('cs').onclick=()=>{mode='cs';codeView()};el('arm').onclick=()=>{mode='arm';codeView()};
+el('q').oninput=filter;el('read').onclick=()=>jump(+el('list').value);
+el('q').onkeydown=e=>{if(e.key==='Enter'&&el('list').length)el('read').click()};
+filter();jump(102088,false);
+</script>
+</html>

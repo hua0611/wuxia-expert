@@ -1,0 +1,118 @@
+MethodID	TypeID	Type	Signature	Source	Line	Listing	ListingLine	Instructions
+193	23	GameLogicMain	public static void Start()	Assets/Study/App/GameLogicMain.cs	10	Evidence/23_GameLogicMain.asm	1	22
+194	23	GameLogicMain	public static void Update()	Assets/Study/App/GameLogicMain.cs	12	Evidence/23_GameLogicMain.asm	25	22
+195	23	GameLogicMain	public static void LateUpdate()	Assets/Study/App/GameLogicMain.cs	14	Evidence/23_GameLogicMain.asm	49	22
+196	23	GameLogicMain	public static void FixedUpdate()	Assets/Study/App/GameLogicMain.cs	16	Evidence/23_GameLogicMain.asm	73	22
+18430	1802	C4Game.GameApp	protected bool AddLogicSys(C4Game.ILogicSys logicSys)	Assets/Study/App/GameApp.cs	12	Evidence/1802_GameApp.asm	1	171
+18431	1802	C4Game.GameApp	public void Start()	Assets/Study/App/GameApp.cs	23	Evidence/1802_GameApp.asm	174	67
+18432	1802	C4Game.GameApp	public void Update()	Assets/Study/App/GameApp.cs	30	Evidence/1802_GameApp.asm	243	67
+18433	1802	C4Game.GameApp	public void LateUpdate()	Assets/Study/App/GameApp.cs	42	Evidence/1802_GameApp.asm	312	67
+18434	1802	C4Game.GameApp	public void FixedUpdate()	Assets/Study/App/GameApp.cs	49	Evidence/1802_GameApp.asm	381	67
+18437	1802	C4Game.GameApp	public void Destroy()	Assets/Study/App/GameApp.cs	56	Evidence/1802_GameApp.asm	450	67
+18438	1802	C4Game.GameApp	public void OnApplicationPause(bool pause)	Assets/Study/App/GameApp.cs	63	Evidence/1802_GameApp.asm	519	80
+97901	14514	BattleCore.ActorEntity	public static bool op_Equality(BattleCore.ActorEntity obj1, BattleCore.ActorEntity obj2)	Assets/Study/Ai/ActorEntity.cs	9	Evidence/14514_ActorEntity.asm	1	15
+97902	14514	BattleCore.ActorEntity	public static bool op_Inequality(BattleCore.ActorEntity obj1, BattleCore.ActorEntity obj2)	Assets/Study/Ai/ActorEntity.cs	19	Evidence/14514_ActorEntity.asm	18	15
+97903	14514	BattleCore.ActorEntity	public virtual bool Equals(object obj2)	Assets/Study/Ai/ActorEntity.cs	22	Evidence/14514_ActorEntity.asm	35	9
+98278	14565	BattleCore.AIBaseTask	public uint get_AIType()	Assets/Study/Ai/AIBaseTask.cs	31	Evidence/14565_AIBaseTask.asm	1	6
+98284	14565	BattleCore.AIBaseTask	internal bool CheckCondition()	Assets/Study/Ai/AIBaseTask.cs	35	Evidence/14565_AIBaseTask.asm	9	81
+98285	14565	BattleCore.AIBaseTask	public void Enter(uint parentId)	Assets/Study/Ai/AIBaseTask.cs	51	Evidence/14565_AIBaseTask.asm	92	17
+98286	14565	BattleCore.AIBaseTask	internal bool IsRunningStatus()	Assets/Study/Ai/AIBaseTask.cs	61	Evidence/14565_AIBaseTask.asm	111	4
+98287	14565	BattleCore.AIBaseTask	public void Update()	Assets/Study/Ai/AIBaseTask.cs	65	Evidence/14565_AIBaseTask.asm	117	3
+98288	14565	BattleCore.AIBaseTask	public void Exit()	Assets/Study/Ai/AIBaseTask.cs	69	Evidence/14565_AIBaseTask.asm	122	10
+98291	14565	BattleCore.AIBaseTask	protected virtual void OnInit()	Assets/Study/Ai/AIBaseTask.cs	78	Evidence/14565_AIBaseTask.asm	134	1
+98292	14565	BattleCore.AIBaseTask	protected virtual void OnEnter()	Assets/Study/Ai/AIBaseTask.cs	82	Evidence/14565_AIBaseTask.asm	137	10
+98293	14565	BattleCore.AIBaseTask	protected virtual void OnUpdate()	Assets/Study/Ai/AIBaseTask.cs	86	Evidence/14565_AIBaseTask.asm	149	1
+98294	14565	BattleCore.AIBaseTask	protected virtual void OnExit()	Assets/Study/Ai/AIBaseTask.cs	90	Evidence/14565_AIBaseTask.asm	152	1
+98364	14580	BattleCore.AISequeneceTask	protected virtual void OnInit()	Assets/Study/Ai/AISequeneceTask.cs	9	Evidence/14580_AISequeneceTask.asm	1	39
+98365	14580	BattleCore.AISequeneceTask	protected virtual void OnUpdate()	Assets/Study/Ai/AISequeneceTask.cs	21	Evidence/14580_AISequeneceTask.asm	42	74
+98366	14580	BattleCore.AISequeneceTask	protected virtual void OnEnter()	Assets/Study/Ai/AISequeneceTask.cs	17	Evidence/14580_AISequeneceTask.asm	118	2
+98371	14582	BattleCore.AISkillAttackTask	protected virtual void OnInit()	Assets/Study/Ai/AISkillAttackTask.cs	9	Evidence/14582_AISkillAttackTask.asm	1	96
+98372	14582	BattleCore.AISkillAttackTask	protected virtual void OnEnter()	Assets/Study/Ai/AISkillAttackTask.cs	21	Evidence/14582_AISkillAttackTask.asm	99	83
+98373	14582	BattleCore.AISkillAttackTask	protected virtual void OnUpdate()	Assets/Study/Ai/AISkillAttackTask.cs	40	Evidence/14582_AISkillAttackTask.asm	184	18
+98396	14586	BattleCore.AIWaitTask	protected virtual void OnInit()	Assets/Study/Ai/AIWaitTask.cs	7	Evidence/14586_AIWaitTask.asm	1	41
+98397	14586	BattleCore.AIWaitTask	protected virtual void OnEnter()	Assets/Study/Ai/AIWaitTask.cs	16	Evidence/14586_AIWaitTask.asm	44	56
+98398	14586	BattleCore.AIWaitTask	protected virtual void OnUpdate()	Assets/Study/Ai/AIWaitTask.cs	25	Evidence/14586_AIWaitTask.asm	102	42
+100492	14903	BattleCore.FTimer	public static bool IsNull(BattleCore.FTimer timer)	Assets/Study/Timers/FTimer.cs	30	Evidence/14903_FTimer.asm	1	7
+100493	14903	BattleCore.FTimer	public virtual void InitFromPool()	Assets/Study/Timers/FTimer.cs	37	Evidence/14903_FTimer.asm	10	34
+100494	14903	BattleCore.FTimer	public virtual void Destroy()	Assets/Study/Timers/FTimer.cs	50	Evidence/14903_FTimer.asm	46	36
+100495	14903	BattleCore.FTimer	public void .ctor()	Assets/Study/Timers/FTimer.cs	64	Evidence/14903_FTimer.asm	84	2
+100496	14904	BattleCore.FTimerList	public void AddTail(BattleCore.FTimer node)	Assets/Study/Timers/FTimerList.cs	10	Evidence/14904_FTimerList.asm	1	16
+100497	14904	BattleCore.FTimerList	public void AddToHead(BattleCore.FTimer node)	Assets/Study/Timers/FTimerList.cs	25	Evidence/14904_FTimerList.asm	19	16
+100498	14904	BattleCore.FTimerList	public void AddSorted(BattleCore.FTimer node, BattleCore.FP triggerTime)	Assets/Study/Timers/FTimerList.cs	40	Evidence/14904_FTimerList.asm	37	61
+100499	14904	BattleCore.FTimerList	public void Remove(BattleCore.FTimer node)	Assets/Study/Timers/FTimerList.cs	66	Evidence/14904_FTimerList.asm	100	25
+100500	14904	BattleCore.FTimerList	public void Clear()	Assets/Study/Timers/FTimerList.cs	80	Evidence/14904_FTimerList.asm	127	3
+100501	14904	BattleCore.FTimerList	public void .ctor()	Assets/Study/Timers/FTimerList.cs	88	Evidence/14904_FTimerList.asm	132	2
+100502	14905	BattleCore.FTimerMgr	protected virtual bool OnInit()	Assets/Study/Timers/FTimerMgr.cs	27	Evidence/14905_FTimerMgr.asm	1	2
+100503	14905	BattleCore.FTimerMgr	protected virtual void OnDestroy()	Assets/Study/Timers/FTimerMgr.cs	30	Evidence/14905_FTimerMgr.asm	5	2
+100504	14905	BattleCore.FTimerMgr	public void CreateLoopTimer(ref BattleCore.FTimer timer, string source, BattleCore.FP interval, System.Action timerAction)	Assets/Study/Timers/FTimerMgr.cs	33	Evidence/14905_FTimerMgr.asm	9	118
+100505	14905	BattleCore.FTimerMgr	public BattleCore.FTimer CreateOnceTimer(string source, BattleCore.FP elapse, System.Action timerAction)	Assets/Study/Timers/FTimerMgr.cs	46	Evidence/14905_FTimerMgr.asm	129	50
+100506	14905	BattleCore.FTimerMgr	public void CreateLoopFrameTimer(ref BattleCore.FTimer timer, string source, System.Action timerAction)	Assets/Study/Timers/FTimerMgr.cs	55	Evidence/14905_FTimerMgr.asm	181	75
+100507	14905	BattleCore.FTimerMgr	public BattleCore.FTimer CreateOnceFrameTimer(string source, System.Action timerAction)	Assets/Study/Timers/FTimerMgr.cs	65	Evidence/14905_FTimerMgr.asm	258	17
+100508	14905	BattleCore.FTimerMgr	public void DestroyTimer(ref BattleCore.FTimer timer)	Assets/Study/Timers/FTimerMgr.cs	74	Evidence/14905_FTimerMgr.asm	277	39
+100509	14905	BattleCore.FTimerMgr	protected virtual void FixedUpdate()	Assets/Study/Timers/FTimerMgr.cs	95	Evidence/14905_FTimerMgr.asm	318	12
+100510	14905	BattleCore.FTimerMgr	private void UpdateTickTimer(BattleCore.FTimerList list)	Assets/Study/Timers/FTimerMgr.cs	104	Evidence/14905_FTimerMgr.asm	332	106
+100511	14905	BattleCore.FTimerMgr	private void UpdateFrameTimer(BattleCore.FTimerList list)	Assets/Study/Timers/FTimerMgr.cs	153	Evidence/14905_FTimerMgr.asm	440	31
+100512	14905	BattleCore.FTimerMgr	private void UpdateOnceFrameTimer(BattleCore.FTimerList list)	Assets/Study/Timers/FTimerMgr.cs	173	Evidence/14905_FTimerMgr.asm	473	41
+100513	14905	BattleCore.FTimerMgr	private void DoDestroy(BattleCore.FTimer timer)	Assets/Study/Timers/FTimerMgr.cs	200	Evidence/14905_FTimerMgr.asm	516	8
+100514	14905	BattleCore.FTimerMgr	private BattleCore.FTimer AllocTimer(string source, System.Action timerAction)	Assets/Study/Timers/FTimerMgr.cs	207	Evidence/14905_FTimerMgr.asm	526	32
+100515	14905	BattleCore.FTimerMgr	private void TryFreeTimer(BattleCore.FTimer timer)	Assets/Study/Timers/FTimerMgr.cs	217	Evidence/14905_FTimerMgr.asm	560	33
+100516	14905	BattleCore.FTimerMgr	public void .ctor()	Assets/Study/Timers/FTimerMgr.cs	225	Evidence/14905_FTimerMgr.asm	595	42
+101836	15127	BattleCore.BattleStep	public virtual BattleCore.BattleContext get_Context()	Assets/Study/Loop/BattleStep.cs	14	Evidence/15127_BattleStep.asm	1	7
+101837	15127	BattleCore.BattleStep	public virtual int get_RealFps()	Assets/Study/Loop/BattleStep.cs	17	Evidence/15127_BattleStep.asm	10	2
+101838	15127	BattleCore.BattleStep	public void SetLateStepAction(System.Action<uint> action)	Assets/Study/Loop/BattleStep.cs	20	Evidence/15127_BattleStep.asm	14	2
+101839	15127	BattleCore.BattleStep	public uint get_CurrFrameId()	Assets/Study/Loop/BattleStep.cs	23	Evidence/15127_BattleStep.asm	18	2
+101840	15127	BattleCore.BattleStep	public void Init(BattleCore.Battle battle)	Assets/Study/Loop/BattleStep.cs	26	Evidence/15127_BattleStep.asm	22	4
+101841	15127	BattleCore.BattleStep	protected virtual void OnInit()	Assets/Study/Loop/BattleStep.cs	33	Evidence/15127_BattleStep.asm	28	1
+101842	15127	BattleCore.BattleStep	public virtual void UpdateStep()	Assets/Study/Loop/BattleStep.cs	36	Evidence/15127_BattleStep.asm	31	115
+101843	15127	BattleCore.BattleStep	public void StepNext()	Assets/Study/Loop/BattleStep.cs	66	Evidence/15127_BattleStep.asm	148	4
+101844	15127	BattleCore.BattleStep	private void Simulate(uint frameId)	Assets/Study/Loop/BattleStep.cs	73	Evidence/15127_BattleStep.asm	154	41
+101845	15127	BattleCore.BattleStep	private void UpdateContextTime(uint frameId)	Assets/Study/Loop/BattleStep.cs	85	Evidence/15127_BattleStep.asm	197	35
+101846	15127	BattleCore.BattleStep	public void RecoverFrameTime()	Assets/Study/Loop/BattleStep.cs	92	Evidence/15127_BattleStep.asm	234	55
+101847	15127	BattleCore.BattleStep	public void .ctor()	Assets/Study/Loop/BattleStep.cs	98	Evidence/15127_BattleStep.asm	291	26
+102079	15153	BattleCore.WaveFuncBase	public void OnCreate(BattleCore.WaveFuncCtr owner, BattleCore.LevelWaveConfig cfg)	Assets/Study/Waves/WaveFuncBase.cs	9	Evidence/15153_WaveFuncBase.asm	1	4
+102080	15153	BattleCore.WaveFuncBase	protected virtual void Init()	Assets/Study/Waves/WaveFuncBase.cs	18	Evidence/15153_WaveFuncBase.asm	7	1
+102081	15153	BattleCore.WaveFuncBase	public virtual bool TriggerSkillEvent(BattleCore.ActorEntity actror, uint skill)	Assets/Study/Waves/WaveFuncBase.cs	21	Evidence/15153_WaveFuncBase.asm	10	2
+102082	15153	BattleCore.WaveFuncBase	public virtual bool Trigger(BattleCore.FP time)	Assets/Study/Waves/WaveFuncBase.cs	27	Evidence/15153_WaveFuncBase.asm	14	2
+102083	15153	BattleCore.WaveFuncBase	public void .ctor()	Assets/Study/Waves/WaveFuncBase.cs	33	Evidence/15153_WaveFuncBase.asm	18	2
+102084	15154	BattleCore.WaveFuncByMonsterPlaySkill	protected virtual void Init()	Assets/Study/Waves/WaveFuncByMonsterPlaySkill.cs	7	Evidence/15154_WaveFuncByMonsterPlaySkill.asm	1	2
+102085	15154	BattleCore.WaveFuncByMonsterPlaySkill	public virtual bool Trigger(BattleCore.FP time)	Assets/Study/Waves/WaveFuncByMonsterPlaySkill.cs	13	Evidence/15154_WaveFuncByMonsterPlaySkill.asm	5	2
+102086	15154	BattleCore.WaveFuncByMonsterPlaySkill	public virtual bool TriggerSkillEvent(BattleCore.ActorEntity actror, uint skill)	Assets/Study/Waves/WaveFuncByMonsterPlaySkill.cs	19	Evidence/15154_WaveFuncByMonsterPlaySkill.asm	9	39
+102087	15154	BattleCore.WaveFuncByMonsterPlaySkill	public void .ctor()	Assets/Study/Waves/WaveFuncByMonsterPlaySkill.cs	35	Evidence/15154_WaveFuncByMonsterPlaySkill.asm	50	2
+102088	15155	BattleCore.WaveFuncByTime	public virtual bool Trigger(BattleCore.FP time)	Assets/Study/Waves/WaveFuncByTime.cs	5	Evidence/15155_WaveFuncByTime.asm	1	31
+102089	15155	BattleCore.WaveFuncByTime	public void .ctor()	Assets/Study/Waves/WaveFuncByTime.cs	13	Evidence/15155_WaveFuncByTime.asm	34	2
+102090	15156	BattleCore.WaveFuncByWaveState	protected virtual void Init()	Assets/Study/Waves/WaveFuncByWaveState.cs	11	Evidence/15156_WaveFuncByWaveState.asm	1	68
+102091	15156	BattleCore.WaveFuncByWaveState	public virtual bool Trigger(BattleCore.FP time)	Assets/Study/Waves/WaveFuncByWaveState.cs	44	Evidence/15156_WaveFuncByWaveState.asm	71	35
+102092	15156	BattleCore.WaveFuncByWaveState	public void .ctor()	Assets/Study/Waves/WaveFuncByWaveState.cs	63	Evidence/15156_WaveFuncByWaveState.asm	108	2
+102093	15157	BattleCore.WaveFuncCtr	public void .ctor(BattleCore.BattleLevelLogic logic, BattleCore.LevelMonsterMgr mgr)	Assets/Study/Waves/WaveFuncCtr.cs	8	Evidence/15157_WaveFuncCtr.asm	1	11
+102094	15157	BattleCore.WaveFuncCtr	public BattleCore.WaveFuncBase CreateWaveFunc(BattleCore.LevelWaveConfig cfg)	Assets/Study/Waves/WaveFuncCtr.cs	15	Evidence/15157_WaveFuncCtr.asm	14	20
+102095	15157	BattleCore.WaveFuncCtr	private BattleCore.WaveFuncBase CreteFunc(BattleCore.WaveEventFuncType type)	Assets/Study/Waves/WaveFuncCtr.cs	25	Evidence/15157_WaveFuncCtr.asm	36	38
+102096	15157	BattleCore.WaveFuncCtr	public void OnDestroy()	Assets/Study/Waves/WaveFuncCtr.cs	42	Evidence/15157_WaveFuncCtr.asm	76	2
+120428	17977	BattleCore.FP	public static int Sign(BattleCore.FP value)	Assets/Study/Math/FP.cs	36	Evidence/17977_FP.asm	1	4
+120429	17977	BattleCore.FP	public static BattleCore.FP Abs(BattleCore.FP value)	Assets/Study/Math/FP.cs	38	Evidence/17977_FP.asm	7	29
+120430	17977	BattleCore.FP	public static BattleCore.FP FastAbs(BattleCore.FP value)	Assets/Study/Math/FP.cs	40	Evidence/17977_FP.asm	38	3
+120431	17977	BattleCore.FP	public static BattleCore.FP Floor(BattleCore.FP value)	Assets/Study/Math/FP.cs	43	Evidence/17977_FP.asm	43	2
+120432	17977	BattleCore.FP	public static BattleCore.FP Ceiling(BattleCore.FP value)	Assets/Study/Math/FP.cs	45	Evidence/17977_FP.asm	47	27
+120433	17977	BattleCore.FP	public static BattleCore.FP Round(BattleCore.FP value)	Assets/Study/Math/FP.cs	47	Evidence/17977_FP.asm	76	39
+120434	17977	BattleCore.FP	public static BattleCore.FP op_Addition(BattleCore.FP x, BattleCore.FP y)	Assets/Study/Math/FP.cs	58	Evidence/17977_FP.asm	117	2
+120435	17977	BattleCore.FP	public static BattleCore.FP op_Subtraction(BattleCore.FP x, BattleCore.FP y)	Assets/Study/Math/FP.cs	60	Evidence/17977_FP.asm	121	2
+120436	17977	BattleCore.FP	public static BattleCore.FP FastSub(BattleCore.FP x, BattleCore.FP y)	Assets/Study/Math/FP.cs	62	Evidence/17977_FP.asm	125	2
+120437	17977	BattleCore.FP	public static BattleCore.FP op_Multiply(BattleCore.FP x, BattleCore.FP y)	Assets/Study/Math/FP.cs	66	Evidence/17977_FP.asm	129	31
+120438	17977	BattleCore.FP	public static BattleCore.FP FastMul(BattleCore.FP x, BattleCore.FP y)	Assets/Study/Math/FP.cs	79	Evidence/17977_FP.asm	162	9
+120442	17977	BattleCore.FP	public static BattleCore.FP op_UnaryNegation(BattleCore.FP x)	Assets/Study/Math/FP.cs	64	Evidence/17977_FP.asm	173	28
+120443	17977	BattleCore.FP	public static bool op_Equality(BattleCore.FP x, BattleCore.FP y)	Assets/Study/Math/FP.cs	82	Evidence/17977_FP.asm	203	3
+120444	17977	BattleCore.FP	public static bool op_Inequality(BattleCore.FP x, BattleCore.FP y)	Assets/Study/Math/FP.cs	84	Evidence/17977_FP.asm	208	3
+120445	17977	BattleCore.FP	public static bool op_GreaterThan(BattleCore.FP x, BattleCore.FP y)	Assets/Study/Math/FP.cs	86	Evidence/17977_FP.asm	213	3
+120446	17977	BattleCore.FP	public static bool op_LessThan(BattleCore.FP x, BattleCore.FP y)	Assets/Study/Math/FP.cs	88	Evidence/17977_FP.asm	218	3
+120447	17977	BattleCore.FP	public static bool op_GreaterThanOrEqual(BattleCore.FP x, BattleCore.FP y)	Assets/Study/Math/FP.cs	90	Evidence/17977_FP.asm	223	3
+120448	17977	BattleCore.FP	public static bool op_LessThanOrEqual(BattleCore.FP x, BattleCore.FP y)	Assets/Study/Math/FP.cs	92	Evidence/17977_FP.asm	228	3
+120462	17977	BattleCore.FP	public static BattleCore.FP op_Implicit(int value)	Assets/Study/Math/FP.cs	33	Evidence/17977_FP.asm	233	2
+120463	17977	BattleCore.FP	public float AsFloat()	Assets/Study/Math/FP.cs	97	Evidence/17977_FP.asm	237	25
+120464	17977	BattleCore.FP	public int AsInt()	Assets/Study/Math/FP.cs	99	Evidence/17977_FP.asm	264	22
+120465	17977	BattleCore.FP	public long AsLong()	Assets/Study/Math/FP.cs	101	Evidence/17977_FP.asm	288	22
+120466	17977	BattleCore.FP	public static float ToFloat(BattleCore.FP value)	Assets/Study/Math/FP.cs	103	Evidence/17977_FP.asm	312	24
+120467	17977	BattleCore.FP	public static int ToInt(BattleCore.FP value)	Assets/Study/Math/FP.cs	105	Evidence/17977_FP.asm	338	21
+120471	17977	BattleCore.FP	public virtual bool Equals(BattleCore.FP other)	Assets/Study/Math/FP.cs	94	Evidence/17977_FP.asm	361	4
+120475	17977	BattleCore.FP	public static BattleCore.FP FromRaw(long rawValue)	Assets/Study/Math/FP.cs	29	Evidence/17977_FP.asm	367	1
+120476	17977	BattleCore.FP	public long get_RawValue()	Assets/Study/Math/FP.cs	31	Evidence/17977_FP.asm	370	2
+120477	17977	BattleCore.FP	private void .ctor(long rawValue)	Assets/Study/Math/FP.cs	25	Evidence/17977_FP.asm	374	2
+120478	17977	BattleCore.FP	public void .ctor(int value)	Assets/Study/Math/FP.cs	27	Evidence/17977_FP.asm	378	3

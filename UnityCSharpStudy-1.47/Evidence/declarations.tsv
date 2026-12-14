@@ -1,0 +1,369 @@
+MethodID	TypeID	Signature	Slot
+178	23	public static bool IsWXDirectPlayFlowActive()	
+179	23	private static void InitLog()	
+180	23	public static bool InitInSkillEditorMode()	
+181	23	public static bool Init()	
+182	23	private static void RegisterWXDirectPlayListener()	
+183	23	private static void OnWXDirectAdStatusChange(System.Collections.Generic.Dictionary<string, bool> directAdStatus)	
+184	23	private static void LogWXDirectPlayStateDecision(System.Collections.Generic.Dictionary<string, bool> directAdStatus)	
+185	23	private static bool IsWXDirectPlay()	
+186	23	private static bool IsWXDirectPlayAd(System.Collections.Generic.Dictionary<string, bool> directAdStatus)	
+187	23	private static bool IsWXDirectPlayContinueSelected(System.Collections.Generic.Dictionary<string, bool> directAdStatus)	
+188	23	private static void EnterWXDirectPlayLevel()	
+189	23	private static uint GetWXDirectPlayAdPlayIdFromLaunchOptions()	
+190	23	private static void LogWXDirectPlayPreloadState(uint playId)	
+191	23	private static void FinishWXDirectPlayLevelAndShowLogin()	
+192	23	internal static void TryShowLoginAfterWXDirectPlayLevelEnd()	
+193	23	public static void Start()	
+194	23	public static void Update()	
+195	23	public static void LateUpdate()	
+196	23	public static void FixedUpdate()	
+197	23	public static void Destroy()	
+198	23	public static void OnApplicationPause(bool isPause)	
+18430	1802	protected bool AddLogicSys(C4Game.ILogicSys logicSys)	
+18431	1802	public void Start()	
+18432	1802	public void Update()	
+18433	1802	public void LateUpdate()	
+18434	1802	public void FixedUpdate()	
+18435	1802	public void RoleLogin()	
+18436	1802	public void RoleLogout()	
+18437	1802	public void Destroy()	
+18438	1802	public void OnApplicationPause(bool pause)	
+18439	1802	public void Init()	
+18440	1802	private void InitSystemSetting()	
+18441	1802	private void RegistAllSystem()	
+18442	1802	public void .ctor()	
+18449	1805	public abstract bool OnInit()	0
+18450	1805	public abstract void OnDestroy()	1
+18451	1805	public abstract void OnStart()	2
+18452	1805	public abstract void OnUpdate()	3
+18453	1805	public abstract void OnLateUpdate()	4
+18454	1805	public abstract void OnFixedUpdate()	5
+18455	1805	public abstract void OnRoleLogout()	6
+18456	1805	public abstract void OnRoleLogin()	7
+18457	1805	public abstract void OnApplicationPause(bool pause)	8
+97811	14514	public BattleCore.ActorEntityCreateData get_CreateData()	
+97812	14514	private void set_CreateData(BattleCore.ActorEntityCreateData value)	
+97813	14514	public uint get_ActorID()	
+97814	14514	public BattleCore.ActorEntitySide get_ActorEntitySide()	
+97815	14514	private void set_ActorEntitySide(BattleCore.ActorEntitySide value)	
+97816	14514	internal void OnPhysicsPositionChanged(in BattleCore.TSVector2 displacement)	
+97817	14514	public BattleCore.ActorEntity get_Summoner()	
+97818	14514	private void set_Summoner(BattleCore.ActorEntity value)	
+97819	14514	public bool get_IsDieBySummoner()	
+97820	14514	private void set_IsDieBySummoner(bool value)	
+97821	14514	public abstract uint get_ActorConfigId()	7
+97822	14514	public bool get_IsCreateFinish()	
+97823	14514	private void set_IsCreateFinish(bool value)	
+97824	14514	public BattleCore.ActorStateID get_CurrState()	
+97825	14514	internal void set_CurrState(BattleCore.ActorStateID value)	
+97826	14514	public bool get_IsSlaveTeam()	
+97827	14514	internal void set_IsSlaveTeam(bool value)	
+97828	14514	public bool get_IsInBattle()	
+97829	14514	internal void set_IsInBattle(bool value)	
+97830	14514	public virtual int get_ActorAttrID()	8
+97831	14514	public virtual BattleCore.AnimStageEnum get_CurStageEnum()	9
+97832	14514	public BattleCore.BattlePlayer get_OwnPlayer()	
+97833	14514	internal void set_OwnPlayer(BattleCore.BattlePlayer value)	
+97834	14514	private void OnEntityStateChg(BattleCore.ActorStateID oldVal, BattleCore.ActorStateID newVal)	
+97835	14514	protected virtual void OnActorStateChange(BattleCore.ActorStateID oldVal, BattleCore.ActorStateID newVal)	10
+97836	14514	public abstract BattleCore.ActorEntityType get_ActorType()	11
+97837	14514	public BattleCore.ActorSM get_SM()	
+97838	14514	private void set_SM(BattleCore.ActorSM value)	
+97839	14514	public BattleCore.BuffManger get_BuffMgr()	
+97840	14514	private void set_BuffMgr(BattleCore.BuffManger value)	
+97841	14514	internal BattleCore.ActorMoveCmpt get_MoveCmpt()	
+97842	14514	internal void set_MoveCmpt(BattleCore.ActorMoveCmpt value)	
+97843	14514	internal BattleCore.EntityDummyPoint get_DmPoint()	
+97844	14514	private void set_DmPoint(BattleCore.EntityDummyPoint value)	
+97845	14514	internal void ClearCopySKillData()	
+97846	14514	internal void RecordAttackedTarget(BattleCore.ActorEntity target)	
+97847	14514	internal bool HasAttackedTarget(BattleCore.ActorEntity target)	
+97848	14514	internal void SomeTimeAddBuff58InCDOKBuff(BattleCore.FP time, int buffId)	
+97849	14514	internal BattleCore.LiveAndDieTogetherState getLiveAndDieTogetherState(int buffId)	
+97850	14514	internal void SetLiveAndDieTogetherState(int buffId, BattleCore.LiveAndDieTogetherState state)	
+97851	14514	internal void RemoveLiveAndDieTogetherState(int buffId)	
+97852	14514	public BattleCore.HeroDestroyType get_CurDestroyType()	
+97853	14514	public BattleCore.ActorBornType get_BornType()	
+97854	14514	internal void set_BornType(BattleCore.ActorBornType value)	
+97855	14514	public int get_BornIdx()	
+97856	14514	internal void set_BornIdx(int value)	
+97857	14514	public bool get_IsDied()	
+97858	14514	public BattleCore.ActorEntity get_Target()	
+97859	14514	public void set_Target(BattleCore.ActorEntity value)	
+97860	14514	public virtual bool CanBeBackOff()	12
+97861	14514	public bool get_IsFrozen()	
+97862	14514	public void set_IsFrozen(bool value)	
+97863	14514	public bool get_IsDontConsumeBullets()	
+97864	14514	public bool get_IsLossOfBarrier()	
+97865	14514	public bool get_IsInvincible()	
+97866	14514	public virtual bool get_IsNotToBeSelected()	13
+97867	14514	internal BattleCore.TSVector get_Position()	
+97868	14514	internal void set_Position(BattleCore.TSVector value)	
+97869	14514	public BattleCore.TSVector get_Forward()	
+97870	14514	internal void set_Forward(BattleCore.TSVector value)	
+97871	14514	internal virtual bool get_IsDieDestroy()	14
+97872	14514	public bool get_CanRelive()	
+97873	14514	public virtual uint GetSkillByIdx(uint idx)	15
+97874	14514	public virtual uint GetAITaskID()	16
+97875	14514	public virtual bool get_IsBoss()	17
+97876	14514	public virtual bool get_IsNormalMonster()	18
+97877	14514	public BattleCore.ActorData get_ActorData()	
+97878	14514	private void set_ActorData(BattleCore.ActorData value)	
+97879	14514	public BattleCore.ActorConfigData get_ConfigData()	
+97880	14514	private void set_ConfigData(BattleCore.ActorConfigData value)	
+97881	14514	public BattleCore.ActorVisualRuntime get_VisualRuntime()	
+97882	14514	private void set_VisualRuntime(BattleCore.ActorVisualRuntime value)	
+97883	14514	public virtual string get_name()	5
+97884	14514	public bool get_IsAICanAttackState()	
+97885	14514	public void set_IsAICanAttackState(bool value)	
+97886	14514	public bool get_IsHero()	
+97887	14514	public bool get_IsInBattleHero()	
+97888	14514	public bool get_IsDoor()	
+97889	14514	public bool get_IsWarPartner()	
+97890	14514	public bool get_IsWarSoul()	
+97891	14514	public bool get_IsMonster()	
+97892	14514	public virtual BattleCore.TSVector get_AtkDir()	19
+97893	14514	public virtual void set_AtkDir(BattleCore.TSVector value)	20
+97894	14514	public virtual BattleCore.TSVector get_LastClickPos()	21
+97895	14514	internal virtual void set_LastClickPos(BattleCore.TSVector value)	22
+97896	14514	public virtual bool get_IsCaptain()	23
+97897	14514	internal virtual void set_IsCaptain(bool value)	24
+97898	14514	public bool CheckBuffMuteAttack()	
+97899	14514	public void set_TranslatePos(BattleCore.TSVector value)	
+97900	14514	public int get_SkillDispSwitchLevel()	
+97901	14514	public static bool op_Equality(BattleCore.ActorEntity obj1, BattleCore.ActorEntity obj2)	
+97902	14514	public static bool op_Inequality(BattleCore.ActorEntity obj1, BattleCore.ActorEntity obj2)	
+97903	14514	public virtual bool Equals(object obj2)	0
+97904	14514	internal BattleCore.ActorEntityEventDispatcher get_Event()	
+97905	14514	private void set_Event(BattleCore.ActorEntityEventDispatcher value)	
+97906	14514	internal void .ctor(BattleCore.BattleContext context)	
+97907	14514	internal T AddCmpt<T>()	
+97908	14514	public T GetCmpt<T>()	
+97909	14514	internal void RemoveCmpt<T>()	
+97910	14514	private void FreeCmpt(BattleCore.ActorEntityCmpt cmpt)	
+97911	14514	private bool AddCmpt_Imp<T>(T cmpt)	
+97912	14514	private void BeforeDestroyAllCmpt()	
+97913	14514	private void DestroyAllCmpt()	
+97914	14514	protected virtual string GetActorName()	25
+97915	14514	public virtual BattleCore.ActorEntity GetOwnerEntity()	26
+97916	14514	internal void SetBaseData(BattleCore.ActorEntitySide side, BattleCore.BattlePlayer ownPlayer, BattleCore.ActorEntity summoner, bool isDieBySummoner)	
+97917	14514	internal bool Create(BattleCore.ActorEntityCreateData createData)	
+97918	14514	protected virtual void AfterCreated()	27
+97919	14514	private void BaseInit()	
+97920	14514	protected bool BaseAfterInit()	
+97921	14514	protected virtual void SetInitHP()	28
+97922	14514	protected virtual void OnSetInitHP()	29
+97923	14514	private void InitInnerCmpt()	
+97924	14514	private void InitOtherState()	
+97925	14514	protected void AddSkillCaster()	
+97926	14514	internal void Destroy()	
+97927	14514	internal void CallFixedUpdate(BattleCore.FP deltaTime)	
+97928	14514	protected virtual bool OnCreate(BattleCore.ActorEntityCreateData createData)	30
+97929	14514	protected virtual bool OnEnterMap()	31
+97930	14514	protected virtual bool OnInitActorAttr()	32
+97931	14514	protected virtual void InitModelAttr()	33
+97932	14514	protected virtual void OnUpdate()	34
+97933	14514	protected virtual void OnDestroy()	35
+97934	14514	internal virtual void RecordDamage(BattleCore.Int128 damage)	36
+97935	14514	internal virtual void RecordShield(BattleCore.Int128 damage)	37
+97936	14514	internal virtual void RecordHealing(BattleCore.Int128 damage)	38
+97937	14514	internal virtual void RecordDamageTaken(BattleCore.Int128 damage)	39
+97938	14514	internal BattleCore.SkillCaster get_SkillCaster()	
+97939	14514	private void set_SkillCaster(BattleCore.SkillCaster value)	
+97940	14514	internal BattleCore.ActorEntity GetCurTarget(uint skillId)	
+97941	14514	internal void ProcessLibrarySkill(uint skillId)	
+97942	14514	internal void RemoversLibrarySkill(uint skillId)	
+97943	14514	private void UpdateHeroFrozenState()	
+97944	14514	public virtual bool IsMaxComposeLv()	40
+97945	14514	public bool CheckSetBuffStateId(int buffStateId)	
+97946	14514	public bool CanHit()	
+97947	14514	public bool CheckDieBySummoner()	
+97948	14514	internal bool TriggerDie(bool isCheckLockHp)	
+97949	14514	protected void DebugAttrData(string attrSource, uint actorConfigId)	
+97950	14514	protected void DebugAttrData(string attrSource, uint actorConfigId, int dataType, int addType, BattleCore.FP value)	
+97951	14514	public System.Collections.Generic.Dictionary<byte, System.Collections.Generic.List<BattleCore.GongFaTagAddBuffData>> get_TagBuffDic()	
+97952	14514	public void AddTagBuff(byte tag, BattleCore.GongFaTagAddBuffData addBuffData)	
+97953	14514	private void AddBuffByGongFaTag(BattleCore.ActorEntity actorEntity, byte gongFaTag, BattleCore.GongFaTagAddBuffData addBuffData)	
+97954	14514	private void AddBuffByGongFaCount(BattleCore.ActorEntity actorEntity, BattleCore.GongFaTagAddBuffData addBuffData, int gongFaCount)	
+97955	14514	private void AddBuffByGongFaTag(BattleCore.ActorEntity actorEntity, byte gongFaTag, int buffID)	
+97956	14514	private void AddBuffByGongFaCount(BattleCore.ActorEntity actorEntity, int buffID, int gongFaCount)	
+97957	14514	internal void AddAttr(BattleCore.ResAttrImpactData[] attrList)	
+97958	14514	internal void AddAttr(System.Collections.Generic.List<BattleCore.ResAttrImpactData> attrList)	
+98278	14565	public uint get_AIType()	
+98279	14565	public virtual void InitFromPool()	4
+98280	14565	private void FreeTask()	
+98281	14565	public virtual void Destroy()	5
+98282	14565	public void Init(BattleCore.AITaskConfig cfg, BattleCore.ActorEntity ownActor, BattleCore.AICmpt ai)	
+98283	14565	private void InitConditions()	
+98284	14565	internal bool CheckCondition()	
+98285	14565	public void Enter(uint parentId)	
+98286	14565	internal bool IsRunningStatus()	
+98287	14565	public void Update()	
+98288	14565	public void Exit()	
+98289	14565	public void ChangeAIData()	
+98290	14565	protected virtual void OnChangeAIData()	6
+98291	14565	protected virtual void OnInit()	7
+98292	14565	protected virtual void OnEnter()	8
+98293	14565	protected virtual void OnUpdate()	9
+98294	14565	protected virtual void OnExit()	10
+98295	14565	protected virtual void OnDestroy()	11
+98296	14565	private static BattleCore.AIBaseTask CreateAIProcesser(BattleCore.AITaskConfig aiCfg)	
+98297	14565	public static BattleCore.AIBaseTask CreateAIProcesser(BattleCore.AITaskConfig aiCfg, BattleCore.ActorEntity ownActor, BattleCore.AICmpt ai)	
+98298	14565	public void .ctor()	
+98364	14580	protected virtual void OnInit()	7
+98365	14580	protected virtual void OnUpdate()	9
+98366	14580	protected virtual void OnEnter()	8
+98367	14580	public void .ctor()	
+98371	14582	protected virtual void OnInit()	7
+98372	14582	protected virtual void OnEnter()	8
+98373	14582	protected virtual void OnUpdate()	9
+98374	14582	public void .ctor()	
+98396	14586	protected virtual void OnInit()	7
+98397	14586	protected virtual void OnEnter()	8
+98398	14586	protected virtual void OnUpdate()	9
+98399	14586	public void .ctor()	
+100492	14903	public static bool IsNull(BattleCore.FTimer timer)	
+100493	14903	public virtual void InitFromPool()	4
+100494	14903	public virtual void Destroy()	5
+100495	14903	public void .ctor()	
+100496	14904	public void AddTail(BattleCore.FTimer node)	
+100497	14904	public void AddToHead(BattleCore.FTimer node)	
+100498	14904	public void AddSorted(BattleCore.FTimer node, BattleCore.FP triggerTime)	
+100499	14904	public void Remove(BattleCore.FTimer node)	
+100500	14904	public void Clear()	
+100501	14904	public void .ctor()	
+100502	14905	protected virtual bool OnInit()	5
+100503	14905	protected virtual void OnDestroy()	7
+100504	14905	public void CreateLoopTimer(ref BattleCore.FTimer timer, string source, BattleCore.FP interval, System.Action timerAction)	
+100505	14905	public BattleCore.FTimer CreateOnceTimer(string source, BattleCore.FP elapse, System.Action timerAction)	
+100506	14905	public void CreateLoopFrameTimer(ref BattleCore.FTimer timer, string source, System.Action timerAction)	
+100507	14905	public BattleCore.FTimer CreateOnceFrameTimer(string source, System.Action timerAction)	
+100508	14905	public void DestroyTimer(ref BattleCore.FTimer timer)	
+100509	14905	protected virtual void FixedUpdate()	6
+100510	14905	private void UpdateTickTimer(BattleCore.FTimerList list)	
+100511	14905	private void UpdateFrameTimer(BattleCore.FTimerList list)	
+100512	14905	private void UpdateOnceFrameTimer(BattleCore.FTimerList list)	
+100513	14905	private void DoDestroy(BattleCore.FTimer timer)	
+100514	14905	private BattleCore.FTimer AllocTimer(string source, System.Action timerAction)	
+100515	14905	private void TryFreeTimer(BattleCore.FTimer timer)	
+100516	14905	public void .ctor()	
+101053	15023	public static BattleCore.IBattleCoreDriver get_Driver()	
+101054	15023	public static void set_Driver(BattleCore.IBattleCoreDriver value)	
+101055	15023	internal BattleCore.FP get_deltaTime()	
+101056	15023	private void set_deltaTime(BattleCore.FP value)	
+101057	15023	public int get_fps()	
+101058	15023	private void set_fps(int value)	
+101059	15023	public bool get_IsWin()	
+101060	15023	internal void set_IsWin(bool value)	
+101061	15023	public BattleCore.PlayerManager get_PlayerMgr()	
+101062	15023	public byte get_skipFrameMode()	
+101063	15023	private void set_skipFrameMode(byte value)	
+101064	15023	public BattleCore.FP get_skipFrameRatio()	
+101065	15023	private void set_skipFrameRatio(BattleCore.FP value)	
+101066	15023	public uint get_EntityCount()	
+101067	15023	internal void set_EntityCount(uint value)	
+101068	15023	public void Init(int _fps, int _randSeed, byte _skipFrameMode)	
+101069	15023	internal uint AllocNextSkillGID()	
+101070	15023	public void SaveSnap()	
+101071	15023	public bool get_IsPVPLevel()	
+101072	15023	public bool NeedMirrorByActorSide(BattleCore.ActorEntity caster)	
+101073	15023	public bool NeedMirrorByActorForward(BattleCore.ActorEntity actor)	
+101074	15023	public BattleCore.BattleLevelLogicType GetLogicType()	
+101075	15023	internal BattleCore.ChapterType GetChapterType()	
+101076	15023	public bool IsSeasonChapterType()	
+101077	15023	public bool IsSceneHaveWarSoul()	
+101078	15023	public bool IsFirstPlayer(ulong roleId)	
+101079	15023	public void .ctor()	
+101080	15024	public abstract byte[] LoadBinAsset(string fileName)	0
+101081	15024	public abstract SkillDispData LoadSkillDispData(string resPath)	1
+101082	15024	public abstract float GetUnityTime()	2
+101083	15024	public abstract float GetUnityRealTime()	3
+101084	15024	public abstract int GetUnityFrameCount()	4
+101085	15024	public abstract void ReportException(string exception, string message)	5
+101836	15127	public virtual BattleCore.BattleContext get_Context()	4
+101837	15127	public virtual int get_RealFps()	5
+101838	15127	public void SetLateStepAction(System.Action<uint> action)	
+101839	15127	public uint get_CurrFrameId()	
+101840	15127	public void Init(BattleCore.Battle battle)	
+101841	15127	protected virtual void OnInit()	6
+101842	15127	public virtual void UpdateStep()	7
+101843	15127	public void StepNext()	
+101844	15127	private void Simulate(uint frameId)	
+101845	15127	private void UpdateContextTime(uint frameId)	
+101846	15127	public void RecoverFrameTime()	
+101847	15127	public void .ctor()	
+102079	15153	public void OnCreate(BattleCore.WaveFuncCtr owner, BattleCore.LevelWaveConfig cfg)	
+102080	15153	protected virtual void Init()	4
+102081	15153	public virtual bool TriggerSkillEvent(BattleCore.ActorEntity actror, uint skill)	5
+102082	15153	public virtual bool Trigger(BattleCore.FP time)	6
+102083	15153	public void .ctor()	
+102084	15154	protected virtual void Init()	4
+102085	15154	public virtual bool Trigger(BattleCore.FP time)	6
+102086	15154	public virtual bool TriggerSkillEvent(BattleCore.ActorEntity actror, uint skill)	5
+102087	15154	public void .ctor()	
+102088	15155	public virtual bool Trigger(BattleCore.FP time)	6
+102089	15155	public void .ctor()	
+102090	15156	protected virtual void Init()	4
+102091	15156	public virtual bool Trigger(BattleCore.FP time)	6
+102092	15156	public void .ctor()	
+102093	15157	public void .ctor(BattleCore.BattleLevelLogic logic, BattleCore.LevelMonsterMgr mgr)	
+102094	15157	public BattleCore.WaveFuncBase CreateWaveFunc(BattleCore.LevelWaveConfig cfg)	
+102095	15157	private BattleCore.WaveFuncBase CreteFunc(BattleCore.WaveEventFuncType type)	
+102096	15157	public void OnDestroy()	
+102812	15328	public void .ctor()	
+102813	15328	public virtual ProtoBase.PbError.ErrorType pack(ProtoBase.PbWriteBuf destBuf, uint cutVer, ProtoBase.PbStack stack)	4
+102814	15328	public virtual ProtoBase.PbError.ErrorType unpack(ProtoBase.PbReadBuf srcBuf, uint cutVer, ProtoBase.PbStack stack)	5
+120428	17977	public static int Sign(BattleCore.FP value)	
+120429	17977	public static BattleCore.FP Abs(BattleCore.FP value)	
+120430	17977	public static BattleCore.FP FastAbs(BattleCore.FP value)	
+120431	17977	public static BattleCore.FP Floor(BattleCore.FP value)	
+120432	17977	public static BattleCore.FP Ceiling(BattleCore.FP value)	
+120433	17977	public static BattleCore.FP Round(BattleCore.FP value)	
+120434	17977	public static BattleCore.FP op_Addition(BattleCore.FP x, BattleCore.FP y)	
+120435	17977	public static BattleCore.FP op_Subtraction(BattleCore.FP x, BattleCore.FP y)	
+120436	17977	public static BattleCore.FP FastSub(BattleCore.FP x, BattleCore.FP y)	
+120437	17977	public static BattleCore.FP op_Multiply(BattleCore.FP x, BattleCore.FP y)	
+120438	17977	public static BattleCore.FP FastMul(BattleCore.FP x, BattleCore.FP y)	
+120439	17977	public static int CountLeadingZeroes(ulong x)	
+120440	17977	public static BattleCore.FP op_Division(BattleCore.FP x, BattleCore.FP y)	
+120441	17977	private static BattleCore.FP Div(BattleCore.FP x, BattleCore.FP y)	
+120442	17977	public static BattleCore.FP op_UnaryNegation(BattleCore.FP x)	
+120443	17977	public static bool op_Equality(BattleCore.FP x, BattleCore.FP y)	
+120444	17977	public static bool op_Inequality(BattleCore.FP x, BattleCore.FP y)	
+120445	17977	public static bool op_GreaterThan(BattleCore.FP x, BattleCore.FP y)	
+120446	17977	public static bool op_LessThan(BattleCore.FP x, BattleCore.FP y)	
+120447	17977	public static bool op_GreaterThanOrEqual(BattleCore.FP x, BattleCore.FP y)	
+120448	17977	public static bool op_LessThanOrEqual(BattleCore.FP x, BattleCore.FP y)	
+120449	17977	public static BattleCore.FP Sqrt(BattleCore.FP x)	
+120450	17977	public static BattleCore.FP Sin(BattleCore.FP x)	
+120451	17977	public static BattleCore.FP FastSin(BattleCore.FP x)	
+120452	17977	public static long ClampSinValue(long angle, out bool flipHorizontal, out bool flipVertical)	
+120453	17977	public static BattleCore.FP Cos(BattleCore.FP x)	
+120454	17977	public static BattleCore.FP FastCos(BattleCore.FP x)	
+120455	17977	public static BattleCore.FP Atan(BattleCore.FP z)	
+120456	17977	public static BattleCore.FP Atan2(BattleCore.FP y, BattleCore.FP x)	
+120457	17977	public static BattleCore.FP Acos(BattleCore.FP x)	
+120458	17977	public static BattleCore.FP op_Implicit(long value)	
+120459	17977	public static long op_Explicit(BattleCore.FP value)	
+120460	17977	public static float op_Explicit(BattleCore.FP value)	
+120461	17977	public static BattleCore.FP op_Explicit(System.Decimal value)	
+120462	17977	public static BattleCore.FP op_Implicit(int value)	
+120463	17977	public float AsFloat()	
+120464	17977	public int AsInt()	
+120465	17977	public long AsLong()	
+120466	17977	public static float ToFloat(BattleCore.FP value)	
+120467	17977	public static int ToInt(BattleCore.FP value)	
+120468	17977	public static BattleCore.FP FromFloat(float value)	
+120469	17977	public virtual bool Equals(object obj)	0
+120470	17977	public virtual int GetHashCode()	2
+120471	17977	public virtual bool Equals(BattleCore.FP other)	4
+120472	17977	public virtual int CompareTo(BattleCore.FP other)	5
+120473	17977	public virtual string ToString()	3
+120474	17977	public string ToString(string format)	
+120475	17977	public static BattleCore.FP FromRaw(long rawValue)	
+120476	17977	public long get_RawValue()	
+120477	17977	private void .ctor(long rawValue)	
+120478	17977	public void .ctor(int value)	
+120479	17977	public static long[] get_SinLut()	
+120480	17977	private static void .cctor()	

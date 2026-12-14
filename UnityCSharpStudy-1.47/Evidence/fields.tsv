@@ -1,0 +1,244 @@
+FieldID	TypeID	Signature	OffsetHex
+130	23	private static bool m_init	0x0
+131	23	private static bool m_enteredWXDirectPlayLevel	0x1
+132	23	private static bool m_finishedWXDirectPlayFlow	0x2
+133	23	private static bool m_pendingWXDirectPlayLoginAfterLevelEnd	0x3
+10822	1802	private System.Collections.Generic.List<C4Game.ILogicSys> m_listLogicMgr	0x10
+98137	14514	protected string m_actorName	0x40
+98138	14514	public bool IsNeedSkipFrame	0x48
+98139	14514	public bool PickToNext	0x49
+98140	14514	private BattleCore.ActorEntityCreateData <CreateData>k__BackingField	0x50
+98141	14514	private BattleCore.ActorEntitySide <ActorEntitySide>k__BackingField	0x58
+98142	14514	internal int m_physicsProxyId	0x5c
+98143	14514	internal bool m_physicsBoundsDirty	0x60
+98144	14514	internal BattleCore.TSVector2 m_physicsDisplacement	0x68
+98145	14514	private BattleCore.ActorEntity <Summoner>k__BackingField	0x78
+98146	14514	internal bool IsSummoner	0x80
+98147	14514	private bool <IsDieBySummoner>k__BackingField	0x81
+98148	14514	private bool <IsCreateFinish>k__BackingField	0x82
+98149	14514	private BattleCore.ActorStateID m_currState	0x84
+98150	14514	private bool <IsSlaveTeam>k__BackingField	0x88
+98151	14514	private bool <IsInBattle>k__BackingField	0x89
+98152	14514	private readonly int <ActorAttrID>k__BackingField	0x8c
+98153	14514	private BattleCore.BattlePlayer <OwnPlayer>k__BackingField	0x90
+98154	14514	private BattleCore.ActorSM <SM>k__BackingField	0x98
+98155	14514	private BattleCore.BuffManger <BuffMgr>k__BackingField	0xa0
+98156	14514	private BattleCore.ActorMoveCmpt <MoveCmpt>k__BackingField	0xa8
+98157	14514	private BattleCore.EntityDummyPoint <DmPoint>k__BackingField	0xb0
+98158	14514	internal BattleCore.FP BornTime	0xb8
+98159	14514	internal BattleCore.FP LastTriggerDoubleHitTime	0xc0
+98160	14514	internal BattleCore.FP LastTriggerFrozenTime	0xc8
+98161	14514	internal BattleCore.FP LastTriggerFightBackTime	0xd0
+98162	14514	internal BattleCore.FP LastTriggerDefenseTime	0xd8
+98163	14514	internal BattleCore.FP LastBeFrozenTime	0xe0
+98164	14514	internal bool IsDoubleHitting	0xe8
+98165	14514	internal bool IsTriggerDoubleHitSkill	0xe9
+98166	14514	internal bool IsCopyDoubleHitSkill	0xea
+98167	14514	internal BattleCore.DoubleHitData DoubleHitData	0xf0
+98168	14514	internal uint CopySkillId	0xf8
+98169	14514	internal BattleCore.FP CopySkillDamageRate	0x100
+98170	14514	internal System.Collections.Generic.Dictionary<int, BattleCore.FP> Buff58LastTriggerCDTimeDic	0x108
+98171	14514	internal System.Collections.Generic.Dictionary<string, BattleCore.FP> RepeatTargetLastTriggerTimeDic	0x110
+98172	14514	internal System.Collections.Generic.Dictionary<uint, bool> AttackedTargetDic	0x118
+98173	14514	private BattleCore.FTimer m_buff58Timer	0x120
+98174	14514	internal BattleCore.ActorEntity m_buff58Entity	0x128
+98175	14514	internal bool HaveShareSpecialEffectBuff	0x130
+98176	14514	private System.Collections.Generic.Dictionary<int, BattleCore.LiveAndDieTogetherState> m_liveAndDieTogetherStateDic	0x138
+98177	14514	private System.Collections.Generic.Dictionary<uint, BattleCore.ActorEntity> m_targetRecord	0x140
+98178	14514	private BattleCore.HeroDestroyType <CurDestroyType>k__BackingField	0x148
+98179	14514	private BattleCore.ActorBornType <BornType>k__BackingField	0x14c
+98180	14514	private int <BornIdx>k__BackingField	0x150
+98181	14514	private BattleCore.ActorEntity m_target	0x158
+98182	14514	private bool m_isFrozen	0x160
+98183	14514	public bool IsDieByBossEnter	0x161
+98184	14514	internal BattleCore.FP m_waitDestroyTime	0x168
+98185	14514	internal BattleCore.TSVector MoveForward	0x170
+98186	14514	private BattleCore.ActorData <ActorData>k__BackingField	0x188
+98187	14514	private BattleCore.ActorConfigData <ConfigData>k__BackingField	0x190
+98188	14514	private BattleCore.ActorVisualRuntime <VisualRuntime>k__BackingField	0x198
+98189	14514	public bool IsDestroyed	0x1a0
+98190	14514	public bool IsLeaveMap	0x1a1
+98191	14514	private bool m_lastAICanAttackState	0x1a2
+98192	14514	private bool m_isAICanAttackState	0x1a3
+98193	14514	private BattleCore.TSVector <AtkDir>k__BackingField	0x1a8
+98194	14514	private BattleCore.TSVector <LastClickPos>k__BackingField	0x1c0
+98195	14514	private bool <IsCaptain>k__BackingField	0x1d8
+98196	14514	private BattleCore.TSVector m_translatePos	0x1e0
+98197	14514	private int <SkillDispSwitchLevel>k__BackingField	0x1f8
+98198	14514	public bool IsSkillEditorActor	0x1fc
+98199	14514	private BattleCore.ActorEntityEventDispatcher <Event>k__BackingField	0x200
+98200	14514	private System.Collections.Generic.List<BattleCore.ActorEntityCmpt> m_listCmpt	0x208
+98201	14514	private System.Collections.Generic.Dictionary<System.Type, BattleCore.ActorEntityCmpt> m_mapCmpt	0x210
+98202	14514	private bool m_isDestroyAlling	0x218
+98203	14514	internal BattleCore.SkillOrderTriggerData SkillOrderData	0x220
+98204	14514	private BattleCore.SkillCaster <SkillCaster>k__BackingField	0x228
+98205	14514	public BattleCore.FP CurEnergyStorageTime	0x230
+98206	14514	public BattleCore.FP EnergyStorageTime	0x238
+98207	14514	private System.Collections.Generic.Dictionary<byte, System.Collections.Generic.List<BattleCore.GongFaTagAddBuffData>> m_tagBuffDic	0x240
+98499	14564	public int value__	0x10
+98500	14564	public const BattleCore.AITaskStatus InvalidStatus	
+98501	14564	public const BattleCore.AITaskStatus RunningStatus	
+98502	14565	protected System.Collections.Generic.List<BattleCore.AIBaseTask> m_taskList	0x10
+98503	14565	protected BattleCore.AITaskConfig m_cfg	0x18
+98504	14565	protected BattleCore.ActorEntity m_owner	0x20
+98505	14565	protected BattleCore.AICmpt m_ai	0x28
+98506	14565	private BattleCore.AICondition[] m_conditionList	0x30
+98507	14565	private uint m_parentAiId	0x38
+98508	14565	public BattleCore.AITaskStatus TaskStatus	0x3c
+98546	14580	private int m_index	0x40
+98547	14580	private bool m_isLoop	0x44
+98550	14582	private bool m_inRandomSkill	0x40
+98551	14582	private uint m_skillNum	0x44
+98552	14582	private uint[] m_skillsindex	0x48
+98562	14586	private BattleCore.FP m_minTime	0x40
+98563	14586	private BattleCore.FP m_maxTime	0x48
+98564	14586	private BattleCore.FP m_endTime	0x50
+100568	14902	public int value__	0x10
+100569	14902	public const BattleCore.FTimerType TimerTime	
+100570	14902	public const BattleCore.FTimerType TimerDelayTime	
+100571	14902	public const BattleCore.FTimerType TimerFrameUpdate	
+100572	14902	public const BattleCore.FTimerType TimerFrameOnceUpdate	
+100573	14903	public BattleCore.FTimer m_next	0x10
+100574	14903	public BattleCore.FTimer m_prev	0x18
+100575	14903	public string m_sourceName	0x20
+100576	14903	public System.Action m_callAction	0x28
+100577	14903	public bool m_destroyed	0x30
+100578	14903	public bool m_isFree	0x31
+100579	14903	public bool m_loop	0x32
+100580	14903	public BattleCore.FP m_interval	0x38
+100581	14903	public BattleCore.FP m_triggerTime	0x40
+100582	14903	public bool m_inExeQueue	0x48
+100583	14903	public BattleCore.FTimerType m_type	0x4c
+100584	14903	public BattleCore.FTimerList m_ownList	0x50
+100585	14904	public BattleCore.FTimer m_head	0x10
+100586	14904	public BattleCore.FTimer m_tail	0x18
+100587	14904	public int m_count	0x20
+100588	14905	private BattleCore.FTimerList m_runningList	0x18
+100589	14905	private BattleCore.FTimerList m_delayRunningList	0x20
+100590	14905	private BattleCore.FTimerList m_frameUpdateList	0x28
+100591	14905	private BattleCore.FTimerList m_frameOnceUpdateList	0x30
+100592	14905	private BattleCore.FTimer m_timer	0x38
+101054	15023	private static BattleCore.IBattleCoreDriver m_driver	0x0
+101055	15023	private BattleCore.FP <deltaTime>k__BackingField	0x10
+101056	15023	private int <fps>k__BackingField	0x18
+101057	15023	internal BattleCore.FP time	0x20
+101058	15023	internal BattleCore.Battle battle	0x28
+101059	15023	internal BattleCore.TSRandom random	0x30
+101060	15023	internal BattleCore.PlayerManager playerMgr	0x38
+101061	15023	internal BattleCore.ActorEntityMgr actorMgr	0x40
+101062	15023	internal BattleCore.BattleInput input	0x48
+101063	15023	internal bool IsSkillEditor	0x50
+101064	15023	public bool IsSkillEditorHeroSkill	0x51
+101065	15023	public bool IsSkillEditorIgnoreTarget	0x52
+101066	15023	internal BattleCore.FTimerMgr timerMgr	0x58
+101067	15023	internal BattleCore.SkillDamageHelper damageHelper	0x60
+101068	15023	internal BattleCore.SkillShootUtil shootUtil	0x68
+101069	15023	internal BattleCore.BulletMgr bulletMgr	0x70
+101070	15023	internal BattleCore.BattleLevelLogic logic	0x78
+101071	15023	internal BattleCore.BuffMaxNumMgr buffMaxNumMgr	0x80
+101072	15023	public BattleCore.FP worldbossHpRatio	0x88
+101073	15023	public BattleCore.FP BossHpRatio	0x90
+101074	15023	public bool isStepDebugBattle	0x98
+101075	15023	public BattleCore.EntityVisualFactory visualFactory	0xa0
+101076	15023	public bool IsBattleFinish	0xa8
+101077	15023	private bool <IsWin>k__BackingField	0xa9
+101078	15023	private uint m_nextSkillGID	0xac
+101079	15023	public int randomSeed	0xb0
+101080	15023	internal BattleCore.ProfilerSnapManager profilerSnapManager	0xb8
+101081	15023	private byte <skipFrameMode>k__BackingField	0xc0
+101082	15023	private BattleCore.FP <skipFrameRatio>k__BackingField	0xc8
+101083	15023	private uint <EntityCount>k__BackingField	0xd0
+101736	15127	protected BattleCore.Battle m_ownBattle	0x10
+101737	15127	protected float m_lastFrameTime	0x18
+101738	15127	protected uint m_currFrame	0x1c
+101739	15127	protected BattleCore.FP m_visitPlaySpeed	0x20
+101740	15127	private System.Action<uint> m_lateStep	0x28
+101888	15153	protected BattleCore.LevelWaveConfig m_cfg	0x10
+101889	15153	protected BattleCore.WaveFuncCtr m_ownerCtr	0x18
+101890	15153	internal int m_triggerType	0x20
+101891	15154	private bool m_isTrigger	0x24
+101892	15156	private bool m_isTrigger	0x24
+101893	15156	private BattleCore.LevelWaveConfig m_needkillAllMonsterWaveCfg	0x28
+101894	15156	private bool CheckkillAllMonsterWave	0x30
+101895	15156	private BattleCore.LevelWaveConfig m_needStartWaveCfg	0x38
+101896	15156	private bool CheckWaitStartWave	0x40
+101897	15157	internal BattleCore.BattleLevelLogic m_logic	0x10
+101898	15157	internal BattleCore.LevelMonsterMgr m_ownerMgr	0x18
+103306	15325	public int value__	0x10
+103307	15325	public const BattleCore.WaveEventFuncType WAVE_TIME_TRIGGER	
+103308	15325	public const BattleCore.WaveEventFuncType WAVE_MONSTER_PLAY_SKILL	
+103309	15325	public const BattleCore.WaveEventFuncType ACCORDANCE_OTHER_WAVE_STATE	
+103316	15328	public uint LevelID	0x10
+103317	15328	public uint ShowWaveID	0x14
+103318	15328	public uint WaveID	0x18
+103319	15328	public byte WaveType	0x1c
+103320	15328	public BattleCore.FP TriggerTime	0x20
+103321	15328	public BattleCore.FP LifeTime	0x28
+103322	15328	public int DropEggNum	0x30
+103323	15328	public int DropFeatherNum	0x34
+103324	15328	public int ExtraDropFeatherOrder	0x38
+103325	15328	public uint DropID	0x3c
+103326	15328	public uint MonsterDropNum	0x40
+103327	15328	public byte IsDeleteAllMonster	0x44
+103328	15328	public byte TriggerType	0x45
+103329	15328	public int[] TriggerParams	0x48
+103330	15328	public byte EndType	0x50
+103331	15328	public int[] EndParam	0x58
+103332	15328	public byte EndWin	0x60
+103333	15328	public uint MonsterID	0x64
+103334	15328	public uint BornAreaID	0x68
+103335	15328	public byte IsReplenishMonster	0x6c
+103336	15328	public BattleCore.FP ReplenishMonsterInterval	0x70
+103337	15328	public int ReplenishMonsterNum	0x78
+103338	15328	public uint MonsterNum	0x7c
+103339	15328	public int SingleNum	0x80
+103340	15328	public BattleCore.FP SpawnTime	0x88
+103341	15328	public BattleCore.FP AtkAddRate	0x90
+103342	15328	public BattleCore.FP DamageReduceRate	0x98
+103343	15328	public BattleCore.FP HpAddRate	0xa0
+116166	17977	public long _serializedValue	0x10
+116167	17977	public const long L_MAX_VALUE	
+116168	17977	public const long L_MIN_VALUE	
+116169	17977	public const int NUM_BITS	
+116170	17977	public const int FRACTIONAL_PLACES	
+116171	17977	public const long L_ONE	
+116172	17977	public const long L_TEN	
+116173	17977	public const long L_HALF	
+116174	17977	public const long L_PI_TIMES_2	
+116175	17977	public const long L_PI	
+116176	17977	public const long L_PI_OVER_2	
+116177	17977	public const long L_LN2	
+116178	17977	public const long L_LOG2MAX	
+116179	17977	public const long L_LOG2MIN	
+116180	17977	public const int LUT_SIZE	
+116181	17977	public static readonly BattleCore.FP Precision	0x0
+116182	17977	public static readonly BattleCore.FP MaxValue	0x8
+116183	17977	public static readonly BattleCore.FP MinValue	0x10
+116184	17977	public static readonly BattleCore.FP One	0x18
+116185	17977	public static readonly BattleCore.FP Ten	0x20
+116186	17977	public static readonly BattleCore.FP Half	0x28
+116187	17977	public static readonly BattleCore.FP Zero	0x30
+116188	17977	public static readonly BattleCore.FP PositiveInfinity	0x38
+116189	17977	public static readonly BattleCore.FP NegativeInfinity	0x40
+116190	17977	public static readonly BattleCore.FP NaN	0x48
+116191	17977	public static readonly BattleCore.FP EN1	0x50
+116192	17977	public static readonly BattleCore.FP EN2	0x58
+116193	17977	public static readonly BattleCore.FP EN3	0x60
+116194	17977	public static readonly BattleCore.FP EN4	0x68
+116195	17977	public static readonly BattleCore.FP EN5	0x70
+116196	17977	public static readonly BattleCore.FP EN6	0x78
+116197	17977	public static readonly BattleCore.FP EN7	0x80
+116198	17977	public static readonly BattleCore.FP EN8	0x88
+116199	17977	public static readonly BattleCore.FP EN9	0x90
+116200	17977	public static readonly BattleCore.FP Epsilon	0x98
+116201	17977	public static readonly BattleCore.FP Pi	0xa0
+116202	17977	public static readonly BattleCore.FP PiOver2	0xa8
+116203	17977	public static readonly BattleCore.FP PiTimes2	0xb0
+116204	17977	public static readonly BattleCore.FP PiInv	0xb8
+116205	17977	public static readonly BattleCore.FP PiOver2Inv	0xc0
+116206	17977	public static readonly BattleCore.FP Deg2Rad	0xc8
+116207	17977	public static readonly BattleCore.FP Rad2Deg	0xd0
+116208	17977	public static readonly BattleCore.FP LutInterval	0xd8
+116209	17977	public static readonly BattleCore.FP Log2Max	0xe0
+116210	17977	public static readonly BattleCore.FP Log2Min	0xe8
+116211	17977	public static readonly BattleCore.FP Ln2	0xf0

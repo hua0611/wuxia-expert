@@ -1,0 +1,9 @@
+Unity 2022.3.62f2 API compile check, C# 9.0, .NET Standard 2.1, 23 runtime files and 0 editor files
+Standalone...
+Editor runtime...
+Passed compile checks. Unity Editor was not launched.
+OneSecond.unity 2 7
+scene and prefab structure passed 1 2 7
+117 methods with 2991 instructions
+{'App': 11, 'Ai': 22, 'Timers': 25, 'Loop': 12, 'Waves': 18, 'Math': 29}
+Checked 32 Unity GUIDs, scene and local links

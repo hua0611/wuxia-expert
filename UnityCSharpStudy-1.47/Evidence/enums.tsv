@@ -1,0 +1,10 @@
+FieldID	TypeID	FullName	Name	Hex	Int32
+98500	14564	BattleCore.AITaskStatus	InvalidStatus	0x0	0
+98501	14564	BattleCore.AITaskStatus	RunningStatus	0x1	1
+100569	14902	BattleCore.FTimerType	TimerTime	0x0	0
+100570	14902	BattleCore.FTimerType	TimerDelayTime	0x1	1
+100571	14902	BattleCore.FTimerType	TimerFrameUpdate	0x2	2
+100572	14902	BattleCore.FTimerType	TimerFrameOnceUpdate	0x3	3
+103307	15325	BattleCore.WaveEventFuncType	WAVE_TIME_TRIGGER	0x1	1
+103308	15325	BattleCore.WaveEventFuncType	WAVE_MONSTER_PLAY_SKILL	0x2	2
+103309	15325	BattleCore.WaveEventFuncType	ACCORDANCE_OTHER_WAVE_STATE	0x3	3

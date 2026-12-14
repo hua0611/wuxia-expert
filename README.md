@@ -2,6 +2,12 @@
 
 在手機或電腦上查詢俠客、技能與主線關卡，比對功法，試算強化成本。
 
+## Unity C# 程式閱讀室
+
+[開啟教學專案](UnityCSharpStudy-1.47/) · [C# 程式碼](UnityCSharpStudy-1.47/Assets/Study/) · [方法對照表](UnityCSharpStudy-1.47/Evidence/map.tsv) · [測試](UnityCSharpStudy-1.47/Checks/)
+
+依 1.47 的編譯結果推演 17 個型別、117 個方法，附繁體中文註解與逐幀實驗。用 Unity Hub 加入獨立的 `UnityCSharpStudy-1.47/` 資料夾，或到 [Read.html](UnityCSharpStudy-1.47/Read.html) 選擇 **Download raw file**，下載後用瀏覽器閱讀。
+
 ## 1.47 客戶端流程與離線實驗
 
 [從免傷怪的 90 幀紀錄開始](Unity/Reference/Client/) · [波次](Unity/Reference/Client/Waves/) · [AI](Unity/Reference/Client/AI/) · [技能與狀態](Unity/Reference/Client/Effects/) · [養成與抽卡](Unity/Reference/Client/Progression/) · [通訊型別](Unity/Reference/Client/Contracts/) · [本機資料庫](Unity/Reference/Client/Store/)

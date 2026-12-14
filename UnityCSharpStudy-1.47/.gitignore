@@ -1,0 +1,14 @@
+/Library/
+/Logs/
+/Temp/
+/UserSettings/
+/Obj/
+/Build/
+/Builds/
+/Checks/bin/
+/Checks/obj/
+*.sln
+/*.csproj
+__pycache__/
+.vs/
+.idea/
