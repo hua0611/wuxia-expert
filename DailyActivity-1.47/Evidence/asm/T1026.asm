@@ -1,0 +1,666 @@
+; 10668  C4Game.SevenDaySignInNetMgr::NotifyNoviceSevenDaySignInActCfg
+L0000  stp      x23, x22, [sp, #-0x30]!
+L0001  stp      x21, x20, [sp, #0x10]
+L0002  stp      x19, x30, [sp, #0x20]
+L0003  adrp     x23, ext_0000
+L0004  adrp     x21, ext_0001
+L0005  adrp     x22, ext_0002
+L0006  ldrb     w8, [x23, #3]
+L0007  ldr      x21, [x21, #0x448]
+L0008  ldr      x22, [x22, #0xe08]
+L0009  mov      x19, x2
+L0010  mov      w20, w1
+L0011  tbnz     w8, #0, L0026
+L0012  adrp     x0, ext_0003
+L0013  ldr      x0, [x0, #0x518]
+L0014  bl       ext_0004
+L0015  adrp     x0, ext_0001
+L0016  ldr      x0, [x0, #0x448]
+L0017  bl       ext_0004
+L0018  adrp     x0, ext_0005
+L0019  ldr      x0, [x0, #0x998]
+L0020  bl       ext_0004
+L0021  adrp     x0, ext_0002
+L0022  ldr      x0, [x0, #0xe08]
+L0023  bl       ext_0004
+L0024  mov      w8, #1
+L0025  strb     w8, [x23, #3]
+L0026  ldr      x0, [x22]
+L0027  adrp     x22, ext_0005
+L0028  ldr      x21, [x21]
+L0029  ldr      w8, [x0, #0xe0]
+L0030  ldr      x22, [x22, #0x998]
+L0031  cbnz     w8, L0033
+L0032  bl       ext_0006
+L0033  mov      x0, x21
+L0034  mov      x1, xzr
+L0035  bl       ext_0007
+L0036  ldr      x8, [x22]
+L0037  mov      x21, x0
+L0038  ldr      w9, [x8, #0xe0]
+L0039  cbnz     w9, L0042
+L0040  mov      x0, x8
+L0041  bl       ext_0006
+L0042  mov      w0, w20
+L0043  mov      x1, x19
+L0044  mov      x2, x21
+L0045  mov      x3, xzr
+L0046  bl       DodUtil::CheckHaveError@M2462
+L0047  tbnz     w0, #0, L0063
+L0048  cbz      x19, L0067
+L0049  ldr      x8, [x19, #0x18]
+L0050  cbz      x8, L0067
+L0051  ldr      x19, [x8, #0x998]
+L0052  cbz      x19, L0063
+L0053  adrp     x8, ext_0003
+L0054  ldr      x8, [x8, #0x518]
+L0055  ldr      x0, [x8]
+L0056  bl       ext_0008
+L0057  cbz      x0, L0067
+L0058  mov      x1, x19
+L0059  ldp      x19, x30, [sp, #0x20]
+L0060  ldp      x21, x20, [sp, #0x10]
+L0061  ldp      x23, x22, [sp], #0x30
+L0062  b        SevenDaySignInDataMgr::UpdateNoviceSevenDaySignInCfg@M10657
+L0063  ldp      x19, x30, [sp, #0x20]
+L0064  ldp      x21, x20, [sp, #0x10]
+L0065  ldp      x23, x22, [sp], #0x30
+L0066  ret
+L0067  bl       ext_0009
+
+; 10669  C4Game.SevenDaySignInNetMgr::NotifyNoviceSevenDaySignInActData
+L0000  stp      x23, x22, [sp, #-0x30]!
+L0001  stp      x21, x20, [sp, #0x10]
+L0002  stp      x19, x30, [sp, #0x20]
+L0003  adrp     x23, ext_0000
+L0004  adrp     x21, ext_0001
+L0005  adrp     x22, ext_0002
+L0006  ldrb     w8, [x23, #4]
+L0007  ldr      x21, [x21, #0x450]
+L0008  ldr      x22, [x22, #0xe08]
+L0009  mov      x19, x2
+L0010  mov      w20, w1
+L0011  tbnz     w8, #0, L0026
+L0012  adrp     x0, ext_0003
+L0013  ldr      x0, [x0, #0x518]
+L0014  bl       ext_0004
+L0015  adrp     x0, ext_0001
+L0016  ldr      x0, [x0, #0x450]
+L0017  bl       ext_0004
+L0018  adrp     x0, ext_0005
+L0019  ldr      x0, [x0, #0x998]
+L0020  bl       ext_0004
+L0021  adrp     x0, ext_0002
+L0022  ldr      x0, [x0, #0xe08]
+L0023  bl       ext_0004
+L0024  mov      w8, #1
+L0025  strb     w8, [x23, #4]
+L0026  ldr      x0, [x22]
+L0027  adrp     x22, ext_0005
+L0028  ldr      x21, [x21]
+L0029  ldr      w8, [x0, #0xe0]
+L0030  ldr      x22, [x22, #0x998]
+L0031  cbnz     w8, L0033
+L0032  bl       ext_0006
+L0033  mov      x0, x21
+L0034  mov      x1, xzr
+L0035  bl       ext_0007
+L0036  ldr      x8, [x22]
+L0037  mov      x21, x0
+L0038  ldr      w9, [x8, #0xe0]
+L0039  cbnz     w9, L0042
+L0040  mov      x0, x8
+L0041  bl       ext_0006
+L0042  mov      w0, w20
+L0043  mov      x1, x19
+L0044  mov      x2, x21
+L0045  mov      x3, xzr
+L0046  bl       DodUtil::CheckHaveError@M2462
+L0047  tbnz     w0, #0, L0063
+L0048  cbz      x19, L0067
+L0049  ldr      x8, [x19, #0x18]
+L0050  cbz      x8, L0067
+L0051  ldr      x19, [x8, #0x9a0]
+L0052  cbz      x19, L0063
+L0053  adrp     x8, ext_0003
+L0054  ldr      x8, [x8, #0x518]
+L0055  ldr      x0, [x8]
+L0056  bl       ext_0008
+L0057  cbz      x0, L0067
+L0058  mov      x1, x19
+L0059  ldp      x19, x30, [sp, #0x20]
+L0060  ldp      x21, x20, [sp, #0x10]
+L0061  ldp      x23, x22, [sp], #0x30
+L0062  b        SevenDaySignInDataMgr::UpdateNoviceSevenDaySignInData@M10658
+L0063  ldp      x19, x30, [sp, #0x20]
+L0064  ldp      x21, x20, [sp, #0x10]
+L0065  ldp      x23, x22, [sp], #0x30
+L0066  ret
+L0067  bl       ext_0009
+
+; 10670  C4Game.SevenDaySignInNetMgr::NotifySevenDaySignInActCfg
+L0000  stp      x23, x22, [sp, #-0x30]!
+L0001  stp      x21, x20, [sp, #0x10]
+L0002  stp      x19, x30, [sp, #0x20]
+L0003  adrp     x23, ext_0000
+L0004  adrp     x21, ext_0001
+L0005  adrp     x22, ext_0002
+L0006  ldrb     w8, [x23, #5]
+L0007  ldr      x21, [x21, #0x458]
+L0008  ldr      x22, [x22, #0xe08]
+L0009  mov      x19, x2
+L0010  mov      w20, w1
+L0011  tbnz     w8, #0, L0026
+L0012  adrp     x0, ext_0003
+L0013  ldr      x0, [x0, #0x518]
+L0014  bl       ext_0004
+L0015  adrp     x0, ext_0001
+L0016  ldr      x0, [x0, #0x458]
+L0017  bl       ext_0004
+L0018  adrp     x0, ext_0005
+L0019  ldr      x0, [x0, #0x998]
+L0020  bl       ext_0004
+L0021  adrp     x0, ext_0002
+L0022  ldr      x0, [x0, #0xe08]
+L0023  bl       ext_0004
+L0024  mov      w8, #1
+L0025  strb     w8, [x23, #5]
+L0026  ldr      x0, [x22]
+L0027  adrp     x22, ext_0005
+L0028  ldr      x21, [x21]
+L0029  ldr      w8, [x0, #0xe0]
+L0030  ldr      x22, [x22, #0x998]
+L0031  cbnz     w8, L0033
+L0032  bl       ext_0006
+L0033  mov      x0, x21
+L0034  mov      x1, xzr
+L0035  bl       ext_0007
+L0036  ldr      x8, [x22]
+L0037  mov      x21, x0
+L0038  ldr      w9, [x8, #0xe0]
+L0039  cbnz     w9, L0042
+L0040  mov      x0, x8
+L0041  bl       ext_0006
+L0042  mov      w0, w20
+L0043  mov      x1, x19
+L0044  mov      x2, x21
+L0045  mov      x3, xzr
+L0046  bl       DodUtil::CheckHaveError@M2462
+L0047  tbnz     w0, #0, L0063
+L0048  cbz      x19, L0067
+L0049  ldr      x8, [x19, #0x18]
+L0050  cbz      x8, L0067
+L0051  ldr      x19, [x8, #0x1e18]
+L0052  cbz      x19, L0063
+L0053  adrp     x8, ext_0003
+L0054  ldr      x8, [x8, #0x518]
+L0055  ldr      x0, [x8]
+L0056  bl       ext_0008
+L0057  cbz      x0, L0067
+L0058  mov      x1, x19
+L0059  ldp      x19, x30, [sp, #0x20]
+L0060  ldp      x21, x20, [sp, #0x10]
+L0061  ldp      x23, x22, [sp], #0x30
+L0062  b        SevenDaySignInDataMgr::UpdateSevenDaySignInCfg@M10659
+L0063  ldp      x19, x30, [sp, #0x20]
+L0064  ldp      x21, x20, [sp, #0x10]
+L0065  ldp      x23, x22, [sp], #0x30
+L0066  ret
+L0067  bl       ext_0009
+
+; 10671  C4Game.SevenDaySignInNetMgr::NotifySevenDaySignInActData
+L0000  stp      x23, x22, [sp, #-0x30]!
+L0001  stp      x21, x20, [sp, #0x10]
+L0002  stp      x19, x30, [sp, #0x20]
+L0003  adrp     x23, ext_0000
+L0004  adrp     x21, ext_0001
+L0005  adrp     x22, ext_0002
+L0006  ldrb     w8, [x23, #6]
+L0007  ldr      x21, [x21, #0x460]
+L0008  ldr      x22, [x22, #0xe08]
+L0009  mov      x19, x2
+L0010  mov      w20, w1
+L0011  tbnz     w8, #0, L0026
+L0012  adrp     x0, ext_0003
+L0013  ldr      x0, [x0, #0x518]
+L0014  bl       ext_0004
+L0015  adrp     x0, ext_0001
+L0016  ldr      x0, [x0, #0x460]
+L0017  bl       ext_0004
+L0018  adrp     x0, ext_0005
+L0019  ldr      x0, [x0, #0x998]
+L0020  bl       ext_0004
+L0021  adrp     x0, ext_0002
+L0022  ldr      x0, [x0, #0xe08]
+L0023  bl       ext_0004
+L0024  mov      w8, #1
+L0025  strb     w8, [x23, #6]
+L0026  ldr      x0, [x22]
+L0027  adrp     x22, ext_0005
+L0028  ldr      x21, [x21]
+L0029  ldr      w8, [x0, #0xe0]
+L0030  ldr      x22, [x22, #0x998]
+L0031  cbnz     w8, L0033
+L0032  bl       ext_0006
+L0033  mov      x0, x21
+L0034  mov      x1, xzr
+L0035  bl       ext_0007
+L0036  ldr      x8, [x22]
+L0037  mov      x21, x0
+L0038  ldr      w9, [x8, #0xe0]
+L0039  cbnz     w9, L0042
+L0040  mov      x0, x8
+L0041  bl       ext_0006
+L0042  mov      w0, w20
+L0043  mov      x1, x19
+L0044  mov      x2, x21
+L0045  mov      x3, xzr
+L0046  bl       DodUtil::CheckHaveError@M2462
+L0047  tbnz     w0, #0, L0063
+L0048  cbz      x19, L0067
+L0049  ldr      x8, [x19, #0x18]
+L0050  cbz      x8, L0067
+L0051  ldr      x19, [x8, #0x1e20]
+L0052  cbz      x19, L0063
+L0053  adrp     x8, ext_0003
+L0054  ldr      x8, [x8, #0x518]
+L0055  ldr      x0, [x8]
+L0056  bl       ext_0008
+L0057  cbz      x0, L0067
+L0058  mov      x1, x19
+L0059  ldp      x19, x30, [sp, #0x20]
+L0060  ldp      x21, x20, [sp, #0x10]
+L0061  ldp      x23, x22, [sp], #0x30
+L0062  b        SevenDaySignInDataMgr::UpdateSevenDaySignInData@M10660
+L0063  ldp      x19, x30, [sp, #0x20]
+L0064  ldp      x21, x20, [sp, #0x10]
+L0065  ldp      x23, x22, [sp], #0x30
+L0066  ret
+L0067  bl       ext_0009
+
+; 10672  C4Game.SevenDaySignInNetMgr::SevenDaySignInGetBootyReq
+L0000  stp      x23, x22, [sp, #-0x30]!
+L0001  stp      x21, x20, [sp, #0x10]
+L0002  stp      x19, x30, [sp, #0x20]
+L0003  adrp     x22, ext_0000
+L0004  adrp     x23, ext_0001
+L0005  ldrb     w8, [x22, #7]
+L0006  ldr      x23, [x23, #0xe28]
+L0007  mov      w20, w2
+L0008  mov      w21, w1
+L0009  mov      x19, x0
+L0010  tbnz     w8, #0, L0025
+L0011  adrp     x0, ext_0001
+L0012  ldr      x0, [x0, #0xed0]
+L0013  bl       ext_0002
+L0014  adrp     x0, ext_0001
+L0015  ldr      x0, [x0, #0xe28]
+L0016  bl       ext_0002
+L0017  adrp     x0, ext_0003
+L0018  ldr      x0, [x0, #0x468]
+L0019  bl       ext_0002
+L0020  adrp     x0, ext_0001
+L0021  ldr      x0, [x0, #0xe38]
+L0022  bl       ext_0002
+L0023  mov      w8, #1
+L0024  strb     w8, [x22, #7]
+L0025  ldr      x0, [x23]
+L0026  ldr      w8, [x0, #0xe0]
+L0027  cbnz     w8, L0029
+L0028  bl       ext_0004
+L0029  mov      w0, #0x28ca
+L0030  mov      x1, xzr
+L0031  bl       ProtoUtil::BuildCSMsg@M19366
+L0032  cbz      x0, L0067
+L0033  ldr      x8, [x0, #0x18]
+L0034  mov      x22, x0
+L0035  cbz      x8, L0067
+L0036  ldr      x8, [x8, #0x1e28]
+L0037  cbz      x8, L0067
+L0038  adrp     x9, ext_0001
+L0039  ldr      x9, [x9, #0xe38]
+L0040  stp      w21, w20, [x8, #0x10]
+L0041  adrp     x20, ext_0001
+L0042  adrp     x21, ext_0003
+L0043  ldr      x0, [x9]
+L0044  ldr      x20, [x20, #0xed0]
+L0045  ldr      x21, [x21, #0x468]
+L0046  bl       ext_0005
+L0047  ldr      x8, [x20]
+L0048  mov      x20, x0
+L0049  mov      x0, x8
+L0050  bl       ext_0006
+L0051  ldr      x2, [x21]
+L0052  mov      x1, x19
+L0053  mov      x3, xzr
+L0054  mov      x21, x0
+L0055  bl       CSMsgDelegate::.ctor@M19291
+L0056  cbz      x20, L0067
+L0057  mov      x0, x20
+L0058  mov      x3, x21
+L0059  ldp      x19, x30, [sp, #0x20]
+L0060  ldp      x21, x20, [sp, #0x10]
+L0061  mov      w2, #0x28cb
+L0062  mov      w4, #1
+L0063  mov      x1, x22
+L0064  mov      x5, xzr
+L0065  ldp      x23, x22, [sp], #0x30
+L0066  b        GameClient::SendCSMsg@M19309
+L0067  bl       ext_0007
+
+; 10673  C4Game.SevenDaySignInNetMgr::SevenDaySignInGetBootyRes
+L0000  stp      x23, x22, [sp, #-0x30]!
+L0001  stp      x21, x20, [sp, #0x10]
+L0002  stp      x19, x30, [sp, #0x20]
+L0003  adrp     x23, ext_0000
+L0004  adrp     x21, ext_0001
+L0005  adrp     x22, ext_0002
+L0006  ldrb     w8, [x23, #8]
+L0007  ldr      x21, [x21, #0x470]
+L0008  ldr      x22, [x22, #0xe08]
+L0009  mov      x19, x2
+L0010  mov      w20, w1
+L0011  tbnz     w8, #0, L0032
+L0012  adrp     x0, ext_0001
+L0013  ldr      x0, [x0, #0x470]
+L0014  bl       ext_0003
+L0015  adrp     x0, ext_0004
+L0016  ldr      x0, [x0, #0x998]
+L0017  bl       ext_0003
+L0018  adrp     x0, ext_0004
+L0019  ldr      x0, [x0, #0x9d0]
+L0020  bl       ext_0003
+L0021  adrp     x0, ext_0004
+L0022  ldr      x0, [x0, #0x5e0]
+L0023  bl       ext_0003
+L0024  adrp     x0, ext_0004
+L0025  ldr      x0, [x0, #0x9d8]
+L0026  bl       ext_0003
+L0027  adrp     x0, ext_0002
+L0028  ldr      x0, [x0, #0xe08]
+L0029  bl       ext_0003
+L0030  mov      w8, #1
+L0031  strb     w8, [x23, #8]
+L0032  ldr      x0, [x22]
+L0033  adrp     x22, ext_0004
+L0034  ldr      x21, [x21]
+L0035  ldr      w8, [x0, #0xe0]
+L0036  ldr      x22, [x22, #0x998]
+L0037  cbnz     w8, L0039
+L0038  bl       ext_0005
+L0039  mov      x0, x21
+L0040  mov      x1, xzr
+L0041  bl       ext_0006
+L0042  ldr      x8, [x22]
+L0043  mov      x21, x0
+L0044  ldr      w9, [x8, #0xe0]
+L0045  cbnz     w9, L0048
+L0046  mov      x0, x8
+L0047  bl       ext_0005
+L0048  mov      w0, w20
+L0049  mov      x1, x19
+L0050  mov      x2, x21
+L0051  mov      x3, xzr
+L0052  bl       DodUtil::CheckHaveError@M2462
+L0053  tbz      w0, #0, L0058
+L0054  ldp      x19, x30, [sp, #0x20]
+L0055  ldp      x21, x20, [sp, #0x10]
+L0056  ldp      x23, x22, [sp], #0x30
+L0057  ret
+L0058  cbz      x19, L0121
+L0059  ldr      x8, [x19, #0x18]
+L0060  cbz      x8, L0121
+L0061  ldr      x20, [x8, #0x1e30]
+L0062  cbz      x20, L0121
+L0063  ldr      x8, [x20, #0x10]
+L0064  cbz      x8, L0121
+L0065  ldr      w8, [x8, #0x10]
+L0066  cbz      w8, L0076
+L0067  mov      x0, xzr
+L0068  bl       UISys::get_Mgr@M26000
+L0069  cbz      x0, L0121
+L0070  ldr      x1, [x20, #0x10]
+L0071  ldp      x19, x30, [sp, #0x20]
+L0072  ldp      x21, x20, [sp, #0x10]
+L0073  mov      x2, xzr
+L0074  ldp      x23, x22, [sp], #0x30
+L0075  b        UIManager::ShowTipMsg@M305
+L0076  adrp     x8, ext_0004
+L0077  ldr      x8, [x8, #0x5e0]
+L0078  adrp     x19, ext_0004
+L0079  ldr      x0, [x8]
+L0080  ldr      w8, [x0, #0xe0]
+L0081  ldr      x19, [x19, #0x9d0]
+L0082  cbnz     w8, L0084
+L0083  bl       ext_0005
+L0084  ldr      x0, [x19]
+L0085  bl       ext_0007
+L0086  cbz      x0, L0121
+L0087  adrp     x10, ext_0004
+L0088  ldr      x8, [x0]
+L0089  ldr      x10, [x10, #0x9d8]
+L0090  ldr      x20, [x20, #0x18]
+L0091  mov      x19, x0
+L0092  ldrh     w9, [x8, #0x12e]
+L0093  ldr      x1, [x10]
+L0094  cbz      x9, L0103
+L0095  ldr      x10, [x8, #0xb0]
+L0096  add      x10, x10, #8
+L0097  ldur     x11, [x10, #-8]
+L0098  cmp      x11, x1
+L0099  b.eq     L0107
+L0100  subs     x9, x9, #1
+L0101  add      x10, x10, #0x10
+L0102  b.ne     L0097
+L0103  mov      w2, #0xe
+L0104  mov      x0, x19
+L0105  bl       ext_0008
+L0106  b        L0111
+L0107  ldr      w9, [x10]
+L0108  add      w9, w9, #0xe
+L0109  add      x8, x8, w9, sxtw #4
+L0110  add      x0, x8, #0x138
+L0111  ldp      x6, x5, [x0]
+L0112  mov      x0, x19
+L0113  mov      x1, x20
+L0114  ldp      x19, x30, [sp, #0x20]
+L0115  ldp      x21, x20, [sp, #0x10]
+L0116  mov      w3, #1
+L0117  mov      w4, #1
+L0118  mov      w2, wzr
+L0119  ldp      x23, x22, [sp], #0x30
+L0120  br       x6
+L0121  bl       ext_0009
+
+; 10674  C4Game.SevenDaySignInNetMgr::NoviceSevenDaySignInGetBootyReq
+L0000  str      x22, [sp, #-0x30]!
+L0001  stp      x21, x20, [sp, #0x10]
+L0002  stp      x19, x30, [sp, #0x20]
+L0003  adrp     x21, ext_0000
+L0004  adrp     x22, ext_0001
+L0005  ldrb     w8, [x21, #9]
+L0006  ldr      x22, [x22, #0xe28]
+L0007  mov      w20, w1
+L0008  mov      x19, x0
+L0009  tbnz     w8, #0, L0024
+L0010  adrp     x0, ext_0001
+L0011  ldr      x0, [x0, #0xed0]
+L0012  bl       ext_0002
+L0013  adrp     x0, ext_0001
+L0014  ldr      x0, [x0, #0xe28]
+L0015  bl       ext_0002
+L0016  adrp     x0, ext_0003
+L0017  ldr      x0, [x0, #0x478]
+L0018  bl       ext_0002
+L0019  adrp     x0, ext_0001
+L0020  ldr      x0, [x0, #0xe38]
+L0021  bl       ext_0002
+L0022  mov      w8, #1
+L0023  strb     w8, [x21, #9]
+L0024  ldr      x0, [x22]
+L0025  ldr      w8, [x0, #0xe0]
+L0026  cbnz     w8, L0028
+L0027  bl       ext_0004
+L0028  mov      w0, #0x28d4
+L0029  mov      x1, xzr
+L0030  bl       ProtoUtil::BuildCSMsg@M19366
+L0031  cbz      x0, L0066
+L0032  ldr      x8, [x0, #0x18]
+L0033  mov      x21, x0
+L0034  cbz      x8, L0066
+L0035  ldr      x8, [x8, #0x9a8]
+L0036  cbz      x8, L0066
+L0037  adrp     x9, ext_0001
+L0038  ldr      x9, [x9, #0xe38]
+L0039  str      w20, [x8, #0x10]
+L0040  adrp     x20, ext_0001
+L0041  adrp     x22, ext_0003
+L0042  ldr      x0, [x9]
+L0043  ldr      x20, [x20, #0xed0]
+L0044  ldr      x22, [x22, #0x478]
+L0045  bl       ext_0005
+L0046  ldr      x8, [x20]
+L0047  mov      x20, x0
+L0048  mov      x0, x8
+L0049  bl       ext_0006
+L0050  ldr      x2, [x22]
+L0051  mov      x1, x19
+L0052  mov      x3, xzr
+L0053  mov      x22, x0
+L0054  bl       CSMsgDelegate::.ctor@M19291
+L0055  cbz      x20, L0066
+L0056  mov      x0, x20
+L0057  mov      x1, x21
+L0058  ldp      x19, x30, [sp, #0x20]
+L0059  ldp      x21, x20, [sp, #0x10]
+L0060  mov      w2, #0x28d5
+L0061  mov      w4, #1
+L0062  mov      x3, x22
+L0063  mov      x5, xzr
+L0064  ldr      x22, [sp], #0x30
+L0065  b        GameClient::SendCSMsg@M19309
+L0066  bl       ext_0007
+
+; 10675  C4Game.SevenDaySignInNetMgr::NoviceSevenDaySignInGetBootyRes
+L0000  stp      x23, x22, [sp, #-0x30]!
+L0001  stp      x21, x20, [sp, #0x10]
+L0002  stp      x19, x30, [sp, #0x20]
+L0003  adrp     x23, ext_0000
+L0004  adrp     x21, ext_0001
+L0005  adrp     x22, ext_0002
+L0006  ldrb     w8, [x23, #0xa]
+L0007  ldr      x21, [x21, #0x480]
+L0008  ldr      x22, [x22, #0xe08]
+L0009  mov      x19, x2
+L0010  mov      w20, w1
+L0011  tbnz     w8, #0, L0032
+L0012  adrp     x0, ext_0001
+L0013  ldr      x0, [x0, #0x480]
+L0014  bl       ext_0003
+L0015  adrp     x0, ext_0004
+L0016  ldr      x0, [x0, #0x998]
+L0017  bl       ext_0003
+L0018  adrp     x0, ext_0004
+L0019  ldr      x0, [x0, #0x9d0]
+L0020  bl       ext_0003
+L0021  adrp     x0, ext_0004
+L0022  ldr      x0, [x0, #0x5e0]
+L0023  bl       ext_0003
+L0024  adrp     x0, ext_0004
+L0025  ldr      x0, [x0, #0x9d8]
+L0026  bl       ext_0003
+L0027  adrp     x0, ext_0002
+L0028  ldr      x0, [x0, #0xe08]
+L0029  bl       ext_0003
+L0030  mov      w8, #1
+L0031  strb     w8, [x23, #0xa]
+L0032  ldr      x0, [x22]
+L0033  adrp     x22, ext_0004
+L0034  ldr      x21, [x21]
+L0035  ldr      w8, [x0, #0xe0]
+L0036  ldr      x22, [x22, #0x998]
+L0037  cbnz     w8, L0039
+L0038  bl       ext_0005
+L0039  mov      x0, x21
+L0040  mov      x1, xzr
+L0041  bl       ext_0006
+L0042  ldr      x8, [x22]
+L0043  mov      x21, x0
+L0044  ldr      w9, [x8, #0xe0]
+L0045  cbnz     w9, L0048
+L0046  mov      x0, x8
+L0047  bl       ext_0005
+L0048  mov      w0, w20
+L0049  mov      x1, x19
+L0050  mov      x2, x21
+L0051  mov      x3, xzr
+L0052  bl       DodUtil::CheckHaveError@M2462
+L0053  tbz      w0, #0, L0058
+L0054  ldp      x19, x30, [sp, #0x20]
+L0055  ldp      x21, x20, [sp, #0x10]
+L0056  ldp      x23, x22, [sp], #0x30
+L0057  ret
+L0058  cbz      x19, L0121
+L0059  ldr      x8, [x19, #0x18]
+L0060  cbz      x8, L0121
+L0061  ldr      x20, [x8, #0x9b0]
+L0062  cbz      x20, L0121
+L0063  ldr      x8, [x20, #0x18]
+L0064  cbz      x8, L0121
+L0065  ldr      w8, [x8, #0x10]
+L0066  cbz      w8, L0076
+L0067  mov      x0, xzr
+L0068  bl       UISys::get_Mgr@M26000
+L0069  cbz      x0, L0121
+L0070  ldr      x1, [x20, #0x18]
+L0071  ldp      x19, x30, [sp, #0x20]
+L0072  ldp      x21, x20, [sp, #0x10]
+L0073  mov      x2, xzr
+L0074  ldp      x23, x22, [sp], #0x30
+L0075  b        UIManager::ShowTipMsg@M305
+L0076  adrp     x8, ext_0004
+L0077  ldr      x8, [x8, #0x5e0]
+L0078  adrp     x19, ext_0004
+L0079  ldr      x0, [x8]
+L0080  ldr      w8, [x0, #0xe0]
+L0081  ldr      x19, [x19, #0x9d0]
+L0082  cbnz     w8, L0084
+L0083  bl       ext_0005
+L0084  ldr      x0, [x19]
+L0085  bl       ext_0007
+L0086  cbz      x0, L0121
+L0087  adrp     x10, ext_0004
+L0088  ldr      x8, [x0]
+L0089  ldr      x10, [x10, #0x9d8]
+L0090  ldr      x20, [x20, #0x20]
+L0091  mov      x19, x0
+L0092  ldrh     w9, [x8, #0x12e]
+L0093  ldr      x1, [x10]
+L0094  cbz      x9, L0103
+L0095  ldr      x10, [x8, #0xb0]
+L0096  add      x10, x10, #8
+L0097  ldur     x11, [x10, #-8]
+L0098  cmp      x11, x1
+L0099  b.eq     L0107
+L0100  subs     x9, x9, #1
+L0101  add      x10, x10, #0x10
+L0102  b.ne     L0097
+L0103  mov      w2, #0xe
+L0104  mov      x0, x19
+L0105  bl       ext_0008
+L0106  b        L0111
+L0107  ldr      w9, [x10]
+L0108  add      w9, w9, #0xe
+L0109  add      x8, x8, w9, sxtw #4
+L0110  add      x0, x8, #0x138
+L0111  ldp      x6, x5, [x0]
+L0112  mov      x0, x19
+L0113  mov      x1, x20
+L0114  ldp      x19, x30, [sp, #0x20]
+L0115  ldp      x21, x20, [sp, #0x10]
+L0116  mov      w3, #1
+L0117  mov      w4, #1
+L0118  mov      w2, wzr
+L0119  ldp      x23, x22, [sp], #0x30
+L0120  br       x6
+L0121  bl       ext_0009

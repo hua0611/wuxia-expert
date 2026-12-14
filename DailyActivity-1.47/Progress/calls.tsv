@@ -1,0 +1,13 @@
+MethodID	TypeID	FullName	Slot	Signature
+305	42	UIManager	-	public void ShowTipMsg(net.ProtoResult result)
+2462	313	C4Game.DodUtil	-	public static bool CheckHaveError(DodGame.CSMsgResult result, net.CSPkg msg, System.Type type)
+4755	553	C4Game.BootyConfigMgr	-	public System.Collections.Generic.List<ResDef.BootyConfig> GetBootyConfigByBootyID(int bootyID)
+5707	662	C4Game.DYShareDataMgr	-	public net.CSDailyMissionEntry GetDailyShareTaskEntry()
+5708	662	C4Game.DYShareDataMgr	-	public net.ActivityTaskCfgEntry GetDailyShareTaskRealCfg()
+5714	663	C4Game.DYShareNetMgr	-	public void SendGetDYShareAwardReq(int activityID, uint taskID, uint maxProgress, byte getAward)
+16686	1544	C4Game.ICommUI	14	public abstract void ShowGetRewardUI(net.CSBootyAwardList awardList, bool bShowExp, bool bShowHeroGetRewardUI, bool bShowGetRewardUI)
+17435	1640	C4Game.IMissionUI	1	public abstract void RefreshMissionPage()
+17443	1640	C4Game.IMissionUI	9	public abstract void RefreshWeeklyMissionPage()
+18490	1812	C4Game.FuncOpenMgr	-	public bool CheckFuncOpen(ResDef.FuncType funcType, bool showTips)
+19375	1923	C4Game.ProtoUtil	-	public static net.CSBootyAwardItem GetAwardItemByIdx(net.CSBootyAwardList awardList, int idx, bool createWhenNull)
+19515	1942	C4Game.RedNoteMgr	-	public void SetNotifyValue(C4Game.RedNoteNotify notify, bool note)

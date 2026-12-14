@@ -1,0 +1,17 @@
+ParentID	Parent	ChildID	Child	ValueLabel	RegisterLabel
+40	RedTask	41	RedMissionPage	L2190	L2295
+40	RedTask	45	RedWeeklyMissionPage	L2215	L2295
+40	RedTask	42	MissionOfferRewardPage	L2240	L2295
+40	RedTask	43	MissionChallengePage	L2265	L2295
+40	RedTask	44	MissionAchievePage	L2287	L2295
+152	RedSuperWelfare	28	RedYueKa	L3676	L3931
+152	RedSuperWelfare	29	RedSevenDaySignIn	L3701	L3931
+152	RedSuperWelfare	153	RedVIP	L3726	L3931
+152	RedSuperWelfare	31	RedCollectHeroAct	L3751	L3931
+152	RedSuperWelfare	32	RedCollectCheatAct	L3776	L3931
+152	RedSuperWelfare	33	RedCollectRecastAct	L3801	L3931
+152	RedSuperWelfare	188	RedWXShare	L3826	L3931
+152	RedSuperWelfare	202	RedNewLianXuCharge	L3851	L3931
+152	RedSuperWelfare	268	RedBurgerTicketAct	L3876	L3931
+152	RedSuperWelfare	286	RedCycleCharge	L3901	L3931
+152	RedSuperWelfare	508	RedComingBackInvite	L3923	L3931

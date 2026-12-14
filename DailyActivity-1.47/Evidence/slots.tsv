@@ -1,0 +1,4 @@
+MethodID	TypeID	Type	Slot	Signature
+16686	1544	C4Game.ICommUI	14	public abstract void ShowGetRewardUI(net.CSBootyAwardList awardList, bool bShowExp, bool bShowHeroGetRewardUI, bool bShowGetRewardUI)
+17435	1640	C4Game.IMissionUI	1	public abstract void RefreshMissionPage()
+17443	1640	C4Game.IMissionUI	9	public abstract void RefreshWeeklyMissionPage()

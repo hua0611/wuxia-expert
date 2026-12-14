@@ -1,0 +1,15 @@
+FieldID	TypeID	Signature	OffsetHex
+2313	345	public static System.DateTime InitTime	0x0
+2314	345	public static long ServerTime	0x8
+2315	345	public static int ServerTimeGreenwich	0x10
+2316	345	public static float lastUpdateSeverTime	0x14
+2319	345	public static int ServerTimeZone	0x24
+5417	909	private System.Collections.Generic.List<net.CSDailyMissionEntry> m_dailyMissionList	0x10
+5418	909	private uint m_dailyMissionActiceDegree	0x18
+5419	909	public System.Collections.Generic.List<net.CSDailyMissionActiveEntry> m_dailyMissionActiveBoxList	0x20
+5423	909	private System.Collections.Generic.Dictionary<uint, net.CSWeekMissionEntry> m_weeklyMissionDict	0x38
+5424	909	private System.Collections.Generic.HashSet<int> m_weeklyMissionLivenessBoxRecordSet	0x40
+5425	909	private uint m_weeklyMissionActiceDegree	0x48
+78628	9688	public uint SvrTime	0x10
+78629	9688	public int tz_minuteswest	0x14
+78630	9688	public uint tz_dsttime	0x18

@@ -1,0 +1,10 @@
+Caller	From	Label	Op	Callee	To
+5423	C4Game.ConvoyDataMgr::RefreshTaskRedNote	L0176	bl	2728	C4Game.ActivityDataMgr::GetActTaskGroupCfgByActId
+19893	C4Game.AssociationConvoyTaskUI::OnCreate	L0071	bl	2728	C4Game.ActivityDataMgr::GetActTaskGroupCfgByActId
+41513	C4Game.MainLvPageAncientTreasureActOperBtn::CheckFuncOpen	L0082	b	2717	C4Game.ActivityDataMgr::RefreshPreviewRedNote
+41589	C4Game.MainLvPageEnChouLuOperBtn::CheckFuncOpen	L0092	b	2717	C4Game.ActivityDataMgr::RefreshPreviewRedNote
+41839	C4Game.MainLvPageSpCheatsBtn::CheckFuncOpen	L0092	b	2717	C4Game.ActivityDataMgr::RefreshPreviewRedNote
+51315	C4Game.BladesOfTheGuardiansActMainUI::OnClickGetAwardBtn	L0022	b	14693	C4Game.WelfareNetMgr::ActivityPreviewGetAwardReq
+53103	C4Game.MuShenJiActMainUI::OnClickGetAwardBtn	L0024	b	14693	C4Game.WelfareNetMgr::ActivityPreviewGetAwardReq
+53756	C4Game.TopInWorldActMainUI::OnClickGetAwardBtn	L0022	b	14693	C4Game.WelfareNetMgr::ActivityPreviewGetAwardReq
+55204	C4Game.WindCloudActMainUI::OnClickGetAwardBtn	L0022	b	14693	C4Game.WelfareNetMgr::ActivityPreviewGetAwardReq

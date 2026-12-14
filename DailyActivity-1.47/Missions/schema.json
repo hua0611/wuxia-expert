@@ -1,0 +1,177 @@
+{
+  "MissionConfig": {
+    "TypeID": 6981,
+    "CtorID": 57045,
+    "SHA256": "da026360df791a5352e47ec213e17c543d730b44cb3179f78a1df6c2f6a42d15",
+    "Rows": 20,
+    "Layout": {
+      "MissionID": "I",
+      "MissionType": "B",
+      "MissionDesc": "s",
+      "Behavior.ID": "i",
+      "Behavior.Type": "i",
+      "Behavior.Param.0": "i",
+      "Behavior.Param.1": "i",
+      "Behavior.Param.2": "i",
+      "MaxProgress": "I",
+      "RewardID": "I",
+      "ActiveDegree": "I",
+      "FuncID": "I",
+      "JumpID": "I"
+    }
+  },
+  "MissionActiveDangWeiConfig": {
+    "TypeID": 6982,
+    "CtorID": 57050,
+    "SHA256": "172bf0a8c0f8666c3771f1fd7aae87131719c9145fe5812e9417f93455fee858",
+    "Rows": 22,
+    "Layout": {
+      "DangWei": "I",
+      "MinLevel": "I",
+      "MaxLevel": "I"
+    }
+  },
+  "WeeklyMissionActiveAwardConfig": {
+    "TypeID": 6983,
+    "CtorID": 57053,
+    "SHA256": "72e092298723c4f806c1a2d1d1e6f8a92ae99a2a42fdf97ea06c8637be3af18c",
+    "Rows": 110,
+    "Layout": {
+      "DangWei": "I",
+      "ActiveDegree": "I",
+      "BootyID": "I",
+      "ActiveRatio": "f"
+    }
+  },
+  "BootyConfig": {
+    "TypeID": 6665,
+    "CtorID": 56181,
+    "SHA256": "117d1d0cc1ce82874b610937977b5f4b1489aa872e4c32626c9f6aa859bb1841",
+    "Rows": 55363,
+    "Layout": {
+      "BootyID": "I",
+      "BootyType": "B",
+      "AwardCnt": "i",
+      "RandParam": "H",
+      "MinLevel": "H",
+      "MaxLevel": "H",
+      "ItemType": "B",
+      "ItemID": "i",
+      "ItemCnt": "i",
+      "ItemParam.0": "i",
+      "ItemParam.1": "i",
+      "ItemParam.2": "i",
+      "BootyQuality": "B"
+    }
+  },
+  "GoodsConfig": {
+    "TypeID": 6936,
+    "CtorID": 56925,
+    "SHA256": "ec2cfeef6efd3bee82307b971d6d04f274aaa3cb3811c7ebef649f978b2f00d7",
+    "Rows": 2017,
+    "Layout": {
+      "ItemID": "I",
+      "Name": "s",
+      "IconName_Man": "s",
+      "IconName_Women": "s",
+      "Quality": "B",
+      "ItemType": "B",
+      "ItemSort": "I",
+      "CanSelectBox": "B",
+      "CanSell": "B",
+      "CanCompose": "B",
+      "SellGold": "I",
+      "UseLevel": "I",
+      "GetAudioID": "I",
+      "UseAudioID": "I",
+      "MaxStack": "I",
+      "IsUseMax": "B",
+      "ValidType": "B",
+      "ValidTime": "I",
+      "ItemTypeName": "s",
+      "FuncDesc": "s",
+      "Desc": "s",
+      "ComposeDesc": "s",
+      "CanotUseTip": "s",
+      "Func.FuncValue": "B",
+      "Func.ArrFuncParam.0": "i",
+      "Func.ArrFuncParam.1": "i",
+      "Func.ArrFuncParam.2": "i",
+      "DecomposeMoneyType": "I",
+      "DecomposeMoneyCnt": "I",
+      "DecomposeItemID": "I",
+      "DecomposeItemCnt": "I",
+      "UseComposeNeedCnt": "I",
+      "GetDesc": "s",
+      "AutoUse": "B",
+      "ActiveFashionID": "I",
+      "GetWayID.0": "I",
+      "GetWayID.1": "I",
+      "GetWayID.2": "I",
+      "GetWayID.3": "I",
+      "RightTagType": "B",
+      "MaxBagNum": "I"
+    }
+  },
+  "GetGoodsWayConfig": {
+    "TypeID": 6940,
+    "CtorID": 56937,
+    "SHA256": "a120f4573f4ebb8edb7493e9fdca33608f0ab14a3d941f2e3e7c73d01d1f8877",
+    "Rows": 146,
+    "Layout": {
+      "WayId": "I",
+      "FuncID": "I",
+      "WayName": "s",
+      "EventType": "B",
+      "ParameterList.0": "I",
+      "ParameterList.1": "I",
+      "ParameterList.2": "I"
+    }
+  },
+  "CurrencyTypeConfig": {
+    "TypeID": 6939,
+    "CtorID": 56936,
+    "SHA256": "68aa1d244e3a2e4bd280364e515b0c45ea822cd5dc97a347b4eab35ed2bc4d64",
+    "Rows": 109,
+    "Layout": {
+      "CurrencyType": "I",
+      "BootyType": "I",
+      "ItemId": "I",
+      "ExceededItemId": "I",
+      "CurrencyName": "s",
+      "Icon": "s",
+      "Quality": "B",
+      "NotEnoughTip": "s",
+      "Desc": "s",
+      "Explanation": "s"
+    }
+  },
+  "FuncOpenConfig": {
+    "TypeID": 6784,
+    "CtorID": 56510,
+    "SHA256": "02c5d2aeb9fd9d6d8a36c9d716b81942c1e7723e0c97a3582bba8d55dfb22d62",
+    "Rows": 334,
+    "Layout": {
+      "FuncID": "I",
+      "FuncName": "s",
+      "FuncIcon": "s",
+      "FuncOpenIcon": "s",
+      "OpenLevel": "I",
+      "OpenSvrDayCnt": "I",
+      "OpenHuYouLevel": "I",
+      "HeroCount": "I",
+      "OpenDifficult": "I",
+      "OpenLevelID": "I",
+      "ParentFuncID": "I",
+      "UseOpenHint": "B",
+      "OpenTipsDesc": "s",
+      "NotOpenTipsDesc": "s",
+      "IsYugao": "B",
+      "IsBuild": "B",
+      "YugaoSort": "I",
+      "YugaoBootyID": "I",
+      "YugaoDesc": "s",
+      "EntryType": "I"
+    }
+  }
+}

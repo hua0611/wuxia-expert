@@ -1,0 +1,4 @@
+ActID	GameType	LevelID	LevelName	BladeScore	UnlockLevel	UnlockScore	UnlockDay	TargetGroupID	OpenText	GameTime	BladeSpeed	ObstacleGroupID
+173001	1	1	初窺劍道	100	0	0	0	2		60	1600	1
+173001	2	2	劍歸四境	100	1	200	3	1		60	1900	0
+173001	3	3	師出無名	100	2	200	5	3		60	1600	0

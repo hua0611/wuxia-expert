@@ -1,0 +1,4 @@
+Param	Name	ResDefField	BattleCoreField	Value	FixedRaw
+101	DayResetTime	63887	102831	18000	77309411328000
+102	WeekResetWDay	63888	102832	0	0
+103	WeekResetTimeOffset	63889	102833	18000	77309411328000
