@@ -1,0 +1,14 @@
+FuncID	Name	FuncVal
+1	FriendCntLimit	100
+2	ApplyCntLimit	100
+3	BlackCntLimit	50
+4	NearPlayerLevel	10
+5	RecommendNum	30
+6	DayApplyLimit	20
+7	SendOnePlayerTiLiLimit	1
+8	DailyTiLiMaxCnt	20
+9	RecvFriendValOnce	20
+10	DailyTiLiCntLimit	20
+11	SelfAddFriendValOnSend	0
+12	MaxTeamLevelHelpCnt	5
+13	MaxOneKeyDeleteCnt	10

@@ -1,0 +1,12 @@
+MethodID	Label	TargetID	Signature
+97732	L0026	120447	public static bool op_GreaterThanOrEqual(BattleCore.FP x, BattleCore.FP y)
+97740	L0032	120445	public static bool op_GreaterThan(BattleCore.FP x, BattleCore.FP y)
+97740	L0045	120447	public static bool op_GreaterThanOrEqual(BattleCore.FP x, BattleCore.FP y)
+97748	L0040	120434	public static BattleCore.FP op_Addition(BattleCore.FP x, BattleCore.FP y)
+102145	L0072	120435	public static BattleCore.FP op_Subtraction(BattleCore.FP x, BattleCore.FP y)
+102145	L0131	120462	public static BattleCore.FP op_Implicit(int value)
+102148	L0039	120445	public static bool op_GreaterThan(BattleCore.FP x, BattleCore.FP y)
+102148	L0097	120464	public int AsInt()
+102150	L0033	120462	public static BattleCore.FP op_Implicit(int value)
+102150	L0037	120445	public static bool op_GreaterThan(BattleCore.FP x, BattleCore.FP y)
+102154	L0038	120464	public int AsInt()

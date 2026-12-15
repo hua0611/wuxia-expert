@@ -1,0 +1,16 @@
+Table	Prefix	BootyIDs	ItemRows	AllFieldsMatchGAT	ItemIDs
+bootyconfig	311	22	44	1	99002,99008
+bootyconfig	312	22	44	1	99002,99008
+bootyconfig	313	22	44	1	99003,99008
+bootyconfig	314	22	44	1	32001,99002
+bootyconfig	315	22	61	1	32002,36001,99003
+fp_bootyconfig	311	22	44	1	99002,99008
+fp_bootyconfig	312	22	44	1	99002,99008
+fp_bootyconfig	313	22	44	1	99003,99008
+fp_bootyconfig	314	22	44	1	32001,99002
+fp_bootyconfig	315	22	61	1	32002,36001,99003
+gat_bootyconfig	311	22	44	1	99002,99008
+gat_bootyconfig	312	22	44	1	99002,99008
+gat_bootyconfig	313	22	44	1	99003,99008
+gat_bootyconfig	314	22	44	1	32001,99002
+gat_bootyconfig	315	22	61	1	32002,36001,99003

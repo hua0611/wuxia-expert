@@ -1,0 +1,20 @@
+TypeID	Type	FieldID	Signature	OffsetHex
+7925	net.CSDailyMissionActiveEntry	73094	public uint ActiveDegree	0x10
+7925	net.CSDailyMissionActiveEntry	73095	public uint CompleteTime	0x14
+7925	net.CSDailyMissionActiveEntry	73096	public byte HaveDrawn	0x18
+7925	net.CSDailyMissionActiveEntry	73097	public net.CSBootyAwardList BootyAwardList	0x20
+7925	net.CSDailyMissionActiveEntry	73098	public uint Exp	0x28
+7926	net.CSDailyMissionActiveDataNotify	73099	public uint ActiveDegree	0x10
+7926	net.CSDailyMissionActiveDataNotify	73100	public uint ActiveAwardNum	0x14
+7926	net.CSDailyMissionActiveDataNotify	73101	public net.CSDailyMissionActiveEntry[] ActiveAwardList	0x18
+8788	net.CSNewPlayerSignActCfgEntry	75441	public uint Days	0x10
+8788	net.CSNewPlayerSignActCfgEntry	75442	public net.CSBootyAwardList BootyAwardList	0x18
+8789	net.CSNotifyNewPlayerSignActCfg	75443	public int ConfigCnt	0x10
+8789	net.CSNotifyNewPlayerSignActCfg	75444	public net.CSNewPlayerSignActCfgEntry[] ConfigList	0x18
+8790	net.CSNotifyNewPlayerSignActData	75445	public int SignDayCnt	0x10
+8790	net.CSNotifyNewPlayerSignActData	75446	public int[] SignTimeList	0x18
+9036	net.CSNotifySevenSignActCfg	76236	public int DayCnt	0x10
+9036	net.CSNotifySevenSignActCfg	76237	public net.CSBootyAwardList[] ArrBootyList	0x18
+9037	net.CSNotifySevenSignActData	76238	public int CurrSignRound	0x10
+9037	net.CSNotifySevenSignActData	76239	public int CurrSignDayIdx	0x14
+9037	net.CSNotifySevenSignActData	76240	public byte IsTodaySign	0x18

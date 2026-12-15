@@ -1,0 +1,302 @@
+MethodID	Topic	TypeID	Type	Signature	Listing	StartLine	Instructions
+10	Travel	3	ActorHelper	public static bool CheckCurrencyEnough(ResDef.CurrencyType currencyType, uint need, bool showTip, System.Action OnBuySuccessRes)	asm/T3.asm	1	39
+2151	Travel	262	C4Game.LevelCfgMgr	public System.Collections.Generic.List<ResDef.LevelBaseConfig> GetAllLevelCfgs()	asm/T262.asm	1	49
+2152	Travel	262	C4Game.LevelCfgMgr	public ResDef.LevelBaseConfig GetLevelBaseCfg(uint levelId)	asm/T262.asm	52	31
+2229	Social	272	C4Game.ChatConfigMgr	public string GetChannelName(net.CS_CHAT_TYPE channel)	asm/T272.asm	1	82
+2230	Social	272	C4Game.ChatConfigMgr	public int GetChatParam(int id)	asm/T272.asm	85	40
+2279	Social	287	C4Game.ChatSys	public virtual bool OnInit()	asm/T287.asm	1	187
+2282	Social	287	C4Game.ChatSys	public System.Collections.Generic.List<net.CS_CHAT_TYPE> GetChatTypeList()	asm/T287.asm	190	184
+2286	Social	287	C4Game.ChatSys	private void HandleChatNotifySpeak(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T287.asm	376	499
+2287	Social	287	C4Game.ChatSys	private bool IsDuplicateChatData(C4Game.ChatData data)	asm/T287.asm	877	113
+2289	Social	287	C4Game.ChatSys	private void AddChatData(C4Game.ChatData data)	asm/T287.asm	992	47
+2324	Social	287	C4Game.ChatSys	private void HandleChatMsgRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T287.asm	1041	192
+2333	Social	287	C4Game.ChatSys	private void RefreshIntervalTime()	asm/T287.asm	1235	68
+2335	Social	287	C4Game.ChatSys	public void SetLocalWorldShowIntervalTime()	asm/T287.asm	1305	90
+2337	Social	287	C4Game.ChatSys	public void .ctor()	asm/T287.asm	1397	321
+4014	Arena	442	C4Game.ChallengeDataMgr	public net.CSChallengeActivityEntry GetChallengeActivityEntryByChapterType(ResDef.ChapterType chapterType)	asm/T442.asm	1	40
+4018	Arena	442	C4Game.ChallengeDataMgr	public net.CSNotifyChallengeActTimeEntry GetChallengeTimeDataByID(int ChallengeID)	asm/T442.asm	43	26
+4874	Books	576	C4Game.FaBaoNewConfigMgr	public System.Collections.Generic.List<ResDef.FaBaoJueLVUpFragmentConfig> GetJueUpFragmentConfigs()	asm/T576.asm	1	20
+4892	Books	576	C4Game.FaBaoNewConfigMgr	public ResDef.GamePlayGongFaCfg GetGongFaConfigByFaBaoId(uint fabaoID)	asm/T576.asm	23	30
+4898	Books	576	C4Game.FaBaoNewConfigMgr	public ResDef.FaBaoNewBaseConfig GetFaBaoBaseConfig(uint id)	asm/T576.asm	55	31
+4900	Books	576	C4Game.FaBaoNewConfigMgr	public System.Collections.Generic.List<ResDef.FaBaoNewBaseConfig> SortFaBao(System.Collections.Generic.List<ResDef.FaBaoNewBaseConfig> faBaoCfgList)	asm/T576.asm	88	369
+4903	Books	576	C4Game.FaBaoNewConfigMgr	public System.Collections.Generic.List<ResDef.FaBaoNewBaseConfig> GetFaBaoBaseConfigListByProfession(byte profession, byte levelType)	asm/T576.asm	459	163
+4904	Books	576	C4Game.FaBaoNewConfigMgr	public System.Collections.Generic.List<ResDef.FaBaoNewUpQualityConfig> GetFaBaoUpgradeConfigs(uint faBaoLevel, uint faBaoId)	asm/T576.asm	624	119
+4905	Books	576	C4Game.FaBaoNewConfigMgr	public ResDef.FaBaoNewUpQualityConfig GetFaBaoUpgradeConfig(uint faBaoLevel, uint faBaoId, uint level)	asm/T576.asm	745	122
+4917	Books	576	C4Game.FaBaoNewConfigMgr	public int GetMaxLevel(uint faBaoId)	asm/T576.asm	869	27
+5125	Routes	595	C4Game.ItemConfigMgr	public ResDef.GetGoodsWayConfig GetGetGoodsWayConfig(uint wayId)	asm/T595.asm	1	38
+5163	Travel	599	C4Game.LadderPriceCfgMgr	public ResDef.LadderPriceConfig GetLadderPriceCfg(int id, int num)	asm/T599.asm	1	50
+5216	Travel	608	C4Game.ParamConfigMgr	public int GetIntParam(ResDef.FuncIdDef paramID)	asm/T608.asm	1	10
+5217	Travel	608	C4Game.ParamConfigMgr	public float GetFloatParam(ResDef.FuncIdDef paramID)	asm/T608.asm	13	28
+5220	Travel	610	C4Game.PlayerExpConfigMgr	public ResDef.PlayerExpConfig GetPlayerExpConfig(uint level)	asm/T610.asm	1	38
+5222	Travel	610	C4Game.PlayerExpConfigMgr	public bool IsHeroStmaMax()	asm/T610.asm	41	59
+5624	Books	652	C4Game.DrawCardConfigMgr	public ResDef.BootyPoolConfig GetBootyPoolConfig(uint poolID)	asm/T652.asm	1	31
+5639	Books	655	C4Game.DrawCardDataMgr	public void UpdateChouKaBootyPoolCfg(net.CSCmdChouKaConfigNotify notify)	asm/T655.asm	1	207
+5641	Books	655	C4Game.DrawCardDataMgr	public void UpdateChouKaBootyPool(net.CSCmdChouKaDataNotify nofity)	asm/T655.asm	210	297
+5643	Books	655	C4Game.DrawCardDataMgr	public void UpdataChoukaCntBootyNotify(net.CSCmdChouKaCntConfigNotify notify)	asm/T655.asm	509	160
+5647	Books	655	C4Game.DrawCardDataMgr	public bool IsBootyPoolFree(uint poolID)	asm/T655.asm	671	62
+5648	Books	655	C4Game.DrawCardDataMgr	public net.CSChouKaBootyPoolEntry GetBootyPoolData(uint poolID)	asm/T655.asm	735	30
+5650	Books	655	C4Game.DrawCardDataMgr	public System.Collections.Generic.List<ResDef.BootyPoolConfig> GetCurOpenBootyPoolConfigList(C4Game.DrawCardType type, uint showPosition)	asm/T655.asm	767	178
+5662	Books	661	C4Game.DrawCardNetMgr	private void NotifyChouKaPreviewCfg(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T661.asm	1	67
+5664	Books	661	C4Game.DrawCardNetMgr	private void NotifyChouKaData(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T661.asm	70	67
+5665	Books	661	C4Game.DrawCardNetMgr	private void NotifyChouKaCntBootyData(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T661.asm	139	67
+5666	Books	661	C4Game.DrawCardNetMgr	public void DrawCardReq(uint poolID, int cnt)	asm/T661.asm	208	75
+5667	Books	661	C4Game.DrawCardNetMgr	public void OnDrawCardRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T661.asm	285	295
+5672	Books	661	C4Game.DrawCardNetMgr	private void ProcessDrawCardFaBao(net.CSCmdChouKaRes data)	asm/T661.asm	582	369
+5673	Books	661	C4Game.DrawCardNetMgr	private void ProcessDrawCardHero(net.CSCmdChouKaRes data)	asm/T661.asm	953	404
+6781	Books	771	C4Game.FaBaoNewDataMgr	public void UpdateFaBaoData(net.CSNotifyFaBaoNewData svrData)	asm/T771.asm	1	343
+6794	Books	771	C4Game.FaBaoNewDataMgr	private void UpdateFaBaoNewList(net.CSNotifyFaBaoNewData svrData)	asm/T771.asm	346	247
+6802	Books	771	C4Game.FaBaoNewDataMgr	public net.CSFaBaoNewEntry GetFaBaoNewData(uint faBaoId)	asm/T771.asm	595	30
+6813	Books	771	C4Game.FaBaoNewDataMgr	public bool IsLevelMax(uint faBaoId)	asm/T771.asm	627	61
+6817	Books	771	C4Game.FaBaoNewDataMgr	public bool CanLvUp(uint faBaoId)	asm/T771.asm	690	122
+6832	Books	771	C4Game.FaBaoNewDataMgr	public System.Collections.Generic.Dictionary<uint, System.Collections.Generic.List<uint>> get_SelectCostIDDict()	asm/T771.asm	814	32
+6834	Books	771	C4Game.FaBaoNewDataMgr	public int GetCostSum(uint fabaoID)	asm/T771.asm	848	58
+6837	Books	771	C4Game.FaBaoNewDataMgr	public int GetAllChipCount()	asm/T771.asm	908	75
+6845	Books	775	C4Game.FaBaoNewNetMgr	private void NotifyFaBaoData(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T775.asm	1	68
+6850	Books	775	C4Game.FaBaoNewNetMgr	public void FaBaoNewLvUpReq(uint faBaoId, int jueNeed)	asm/T775.asm	71	391
+6851	Books	775	C4Game.FaBaoNewNetMgr	private void FaBaoNewLvUpRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T775.asm	464	68
+7039	Social	787	C4Game.FriendCfgMgr	public ResDef.FriendParamConfig GetFriendConfig(ResDef.FriendFuncIdDef def)	asm/T787.asm	1	31
+7040	Social	787	C4Game.FriendCfgMgr	public uint GetSendMaxCnt()	asm/T787.asm	34	11
+7041	Social	787	C4Game.FriendCfgMgr	public uint GetFriendMaxLimitCnt()	asm/T787.asm	47	11
+7043	Social	787	C4Game.FriendCfgMgr	public uint GetMaxSendTiLiCnt()	asm/T787.asm	60	11
+7044	Social	787	C4Game.FriendCfgMgr	public uint GetMaxGetTiLi()	asm/T787.asm	73	11
+7045	Social	787	C4Game.FriendCfgMgr	public uint GetSendTiLiVal()	asm/T787.asm	86	11
+7070	Social	795	C4Game.FriendMgr	public void OnLoginData()	asm/T795.asm	1	51
+7073	Social	795	C4Game.FriendMgr	public void UpdateFriendData(net.CSFriendDataRes res)	asm/T795.asm	54	210
+7079	Social	795	C4Game.FriendMgr	private void UpdateFriendData(net.CSOneFriendData data)	asm/T795.asm	266	132
+7080	Social	795	C4Game.FriendMgr	public void UpdateFriendTiLiList(net.CSFriendTiLiListRes res)	asm/T795.asm	400	189
+7081	Social	795	C4Game.FriendMgr	private void UpdateFriendData(System.Collections.Generic.List<C4Game.ContactsData> list, C4Game.ContactsData data)	asm/T795.asm	591	127
+7082	Social	795	C4Game.FriendMgr	private void CopyData(C4Game.ContactsData source, C4Game.ContactsData newData)	asm/T795.asm	720	29
+7085	Social	795	C4Game.FriendMgr	public bool CheckAllRedNote(bool bSendMsg)	asm/T795.asm	751	74
+7090	Social	795	C4Game.FriendMgr	public bool CheckTiLiRedNode()	asm/T795.asm	827	47
+7092	Social	795	C4Game.FriendMgr	public C4Game.ContactsData GetFriendTiLiDataByRoleId(ulong roleId)	asm/T795.asm	876	40
+7093	Social	795	C4Game.FriendMgr	public int CanSendTiLiCnt()	asm/T795.asm	918	58
+7094	Social	795	C4Game.FriendMgr	public uint CanReceiveTiLiCnt()	asm/T795.asm	978	47
+7111	Social	796	C4Game.ContactsData	public void .ctor(net.CSOneFriendData data)	asm/T796.asm	1	47
+7113	Social	796	C4Game.ContactsData	public void .ctor(net.CSFriendTiLiData data)	asm/T796.asm	50	45
+7131	Social	798	C4Game.FriendNetMsgMgr	public void HandleFriendDataRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T798.asm	1	67
+7141	Social	798	C4Game.FriendNetMsgMgr	public void HandleFriendSendTiliRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T798.asm	70	76
+7143	Social	798	C4Game.FriendNetMsgMgr	private void HandleFriendGetTiliRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T798.asm	148	76
+7146	Social	798	C4Game.FriendNetMsgMgr	private void HandleFriendTiliListRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T798.asm	226	67
+7147	Social	798	C4Game.FriendNetMsgMgr	private void HandleFriendSendTiLiNotifyRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T798.asm	295	53
+8790	Routes	909	C4Game.MissionDataMgr	public void UpdateMissionData(net.CSDailyMissionNotify resData)	asm/T909.asm	1	227
+8793	Routes	909	C4Game.MissionDataMgr	public void UpdateMissionActiveData(net.CSDailyMissionActiveDataNotify res)	asm/T909.asm	230	160
+8825	Routes	909	C4Game.MissionDataMgr	public void UpdateWeeklyMissionData(net.CSNotifyWeekMissionData resData)	asm/T909.asm	392	199
+8837	Routes	910	C4Game.MissionNetMgr	private void HandleDailyMissionCfg(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T910.asm	1	68
+8838	Routes	910	C4Game.MissionNetMgr	private void HandleDailyMissionActiveData(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T910.asm	71	68
+8859	Routes	910	C4Game.MissionNetMgr	private void WeaklyMissionDataNotify(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T910.asm	141	68
+9164	Rewards	939	C4Game.RetriveConfigMgr	public ResDef.RetrieveConfig GetNarrativeCfgByID(uint sysOpenId)	asm/T939.asm	1	53
+9169	Rewards	940	C4Game.RetriveInfo	public bool get_IsRetrive()	asm/T940.asm	1	8
+9172	Rewards	941	C4Game.RetrivePageDataMgr	public void UpdataRetriveData(net.CSRetrieveDataNotify data)	asm/T941.asm	1	191
+9180	Rewards	942	C4Game.RetrivePageNetMgr	private void NotifyRetriveData(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T942.asm	1	67
+9450	Travel	948	C4Game.PlayerData	public void UpdateRoleBaseData(net.CSRoleBaseData roleBaseData, bool isDirty)	asm/T948.asm	1	900
+9474	Travel	948	C4Game.PlayerData	public uint GetMoney(ResDef.CurrencyType currencyType)	asm/T948.asm	903	199
+9476	Travel	948	C4Game.PlayerData	public int GetCurUnlockLevelID(ResDef.LevelDifficultType difficult, ResDef.ChapterType type)	asm/T948.asm	1104	9
+9477	Travel	948	C4Game.PlayerData	public uint GetMaxClearanceLevelID(ResDef.LevelDifficultType difficult, ResDef.ChapterType type)	asm/T948.asm	1115	55
+9483	Travel	948	C4Game.PlayerData	public bool CheckCurrencyEnough(ResDef.CurrencyType currencyType, uint need, bool showTip, System.Action OnBuySuccessRes)	asm/T948.asm	1172	250
+9531	Travel	952	C4Game.PrivilegeDataMgr	public uint GetPrivilegeUIntVal(ResDef.PrivilegeType pType)	asm/T952.asm	1	10
+9606	Timed	961	C4Game.AreaPvpDataMgr	public uint get_SeasonID()	asm/T961.asm	1	6
+9607	Timed	961	C4Game.AreaPvpDataMgr	public uint get_SeasonStartTime()	asm/T961.asm	9	6
+9608	Timed	961	C4Game.AreaPvpDataMgr	public uint get_SeasonEndTime()	asm/T961.asm	17	6
+9609	Timed	961	C4Game.AreaPvpDataMgr	public uint get_TimeAxisID()	asm/T961.asm	25	6
+9610	Timed	961	C4Game.AreaPvpDataMgr	public void UpdateActivityData(net.CSAreaPvpActivityNotify data)	asm/T961.asm	33	81
+9613	Timed	961	C4Game.AreaPvpDataMgr	public void UpdateGuessShopConfig(net.CSAreaPvpGuessShopConfigNotify data)	asm/T961.asm	116	127
+9618	Timed	962	C4Game.AreaPvpNetMgr	private void AreaPvpActivityNotify(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T962.asm	1	66
+9621	Timed	962	C4Game.AreaPvpNetMgr	private void AreaPvpGuessShopConfigNotify(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T962.asm	69	66
+9812	Arena	973	C4Game.PVPConfigMgr	public float GetPVPParam(ResDef.PVPParamID pvpParamID, ResDef.PvpBattleType pvpBattleType)	asm/T973.asm	1	59
+9814	Arena	973	C4Game.PVPConfigMgr	public int GetGongFaSlotUnlockCnt()	asm/T973.asm	62	92
+9818	Arena	973	C4Game.PVPConfigMgr	public int GetHeroSlotUnlockCnt(ResDef.PvpBattleType pvpBattleType)	asm/T973.asm	156	98
+9820	Arena	973	C4Game.PVPConfigMgr	public ResDef.PvpScoreConfig GetPvpScoreConfig(int type, uint fightCnt, BattleCore.Int128 scoreDiff, ResDef.PvpBattleType battleType)	asm/T973.asm	256	148
+9827	Arena	972	C4Game.PVPConfigMgr.<>c	internal ulong <.ctor>b__6_3(ResDef.PvpScoreConfig t)	asm/T972.asm	1	27
+9852	Arena	976	C4Game.PVPDataMgr	internal void UpdatePvpActStatus(net.CSNotifyRolePvpActStatus notify)	asm/T976.asm	1	93
+9854	Arena	976	C4Game.PVPDataMgr	internal void UpdateRecommendData(net.CSNotifyPvpRecommendData notify)	asm/T976.asm	96	167
+9855	Arena	976	C4Game.PVPDataMgr	public static int CalcAddScore(net.CSPlayerRankData rankData, ResDef.PvpBattleType pvpBattleType)	asm/T976.asm	265	239
+9856	Arena	976	C4Game.PVPDataMgr	internal void UpdateRolePVPData(net.CSNotifyRolePvpData notify)	asm/T976.asm	506	81
+9857	Arena	976	C4Game.PVPDataMgr	internal void CheckPVPChallengeRedPoint(ResDef.PvpBattleType pvpBattleType)	asm/T976.asm	589	119
+9863	Arena	976	C4Game.PVPDataMgr	public bool CheckCanStartPVP(bool needTipsMsg, ResDef.PvpBattleType battleType)	asm/T976.asm	710	192
+9865	Arena	976	C4Game.PVPDataMgr	public static bool CheckPVPSet(bool needTipsMsg)	asm/T976.asm	904	153
+9884	Arena	978	C4Game.PVPNetMgr	private void NotifyRolePvpActStatus(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T978.asm	1	67
+9885	Arena	978	C4Game.PVPNetMgr	private void NotifyRolePVPData(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T978.asm	70	67
+9886	Arena	978	C4Game.PVPNetMgr	private void NotifyPvpRecommendData(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T978.asm	139	67
+9896	Arena	978	C4Game.PVPNetMgr	public void StartPvpReq(ulong targetRoleID, bool isPractice, ResDef.PvpBattleType pvpBattleType)	asm/T978.asm	208	98
+9897	Arena	978	C4Game.PVPNetMgr	public void StartPvpRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T978.asm	308	68
+9898	Arena	978	C4Game.PVPNetMgr	public void PvpRecommendReq(ResDef.PvpBattleType battleType)	asm/T978.asm	378	67
+9899	Arena	978	C4Game.PVPNetMgr	public void PvpRecommendRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T978.asm	447	68
+9904	Arena	978	C4Game.PVPNetMgr	public void PvpSaoDangReq(ulong targetRoleID, ResDef.PvpBattleType battleType)	asm/T978.asm	517	69
+9905	Arena	978	C4Game.PVPNetMgr	public void PvpSaoDangRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T978.asm	588	144
+10657	Rewards	1025	C4Game.SevenDaySignInDataMgr	public void UpdateNoviceSevenDaySignInCfg(net.CSNotifyNewPlayerSignActCfg cfg)	asm/T1025.asm	1	117
+10658	Rewards	1025	C4Game.SevenDaySignInDataMgr	public void UpdateNoviceSevenDaySignInData(net.CSNotifyNewPlayerSignActData data)	asm/T1025.asm	120	113
+10659	Rewards	1025	C4Game.SevenDaySignInDataMgr	public void UpdateSevenDaySignInCfg(net.CSNotifySevenSignActCfg cfg)	asm/T1025.asm	235	72
+10660	Rewards	1025	C4Game.SevenDaySignInDataMgr	public void UpdateSevenDaySignInData(net.CSNotifySevenSignActData data)	asm/T1025.asm	309	67
+10668	Rewards	1026	C4Game.SevenDaySignInNetMgr	private void NotifyNoviceSevenDaySignInActCfg(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1026.asm	1	68
+10669	Rewards	1026	C4Game.SevenDaySignInNetMgr	private void NotifyNoviceSevenDaySignInActData(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1026.asm	71	68
+10670	Rewards	1026	C4Game.SevenDaySignInNetMgr	private void NotifySevenDaySignInActCfg(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1026.asm	141	68
+10671	Rewards	1026	C4Game.SevenDaySignInNetMgr	private void NotifySevenDaySignInActData(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1026.asm	211	68
+10737	Checkout	1035	C4Game.ShopDataMgr	public void UpdateChargeData(net.CSChargeDataRes srvChargeData)	asm/T1035.asm	1	79
+10745	Checkout	1035	C4Game.ShopDataMgr	public net.CSChargeDataEntry GetChargeDataEntry(int goodId)	asm/T1035.asm	82	26
+10746	Checkout	1035	C4Game.ShopDataMgr	public bool IsFirstBuy(int goodId)	asm/T1035.asm	110	10
+10747	Checkout	1035	C4Game.ShopDataMgr	public bool CheckIsYHaveCharge(uint goodsId)	asm/T1035.asm	122	29
+10800	Travel	1046	C4Game.ShopNetMgr	public void BuyStmaReq()	asm/T1046.asm	1	67
+10801	Travel	1046	C4Game.ShopNetMgr	public void BuyStmaReq(byte isLost, byte times)	asm/T1046.asm	70	70
+10802	Travel	1046	C4Game.ShopNetMgr	private void BuyStmaRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1046.asm	142	233
+11867	Travel	1115	C4Game.TourDataMgr	public void RefreshTourData(net.CSNotifyTourData res)	asm/T1115.asm	1	103
+11869	Travel	1115	C4Game.TourDataMgr	private void RefreshRedNode()	asm/T1115.asm	106	82
+11872	Travel	1115	C4Game.TourDataMgr	public bool IsShowFastTourRedDot()	asm/T1115.asm	190	106
+11873	Travel	1115	C4Game.TourDataMgr	private bool IsEnoughFastTourTili()	asm/T1115.asm	298	28
+11875	Travel	1115	C4Game.TourDataMgr	private int GetFastTourTiliCount()	asm/T1115.asm	328	2
+11878	Travel	1116	C4Game.TourNetMgr	public void CSNotifyTourData(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1116.asm	1	68
+11879	Travel	1116	C4Game.TourNetMgr	public void DrawQuickTourBootyReq()	asm/T1116.asm	71	67
+11880	Travel	1116	C4Game.TourNetMgr	private void DrawQuickTourBootyRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1116.asm	140	239
+11881	Travel	1116	C4Game.TourNetMgr	public void DrawHangTourBootyReq()	asm/T1116.asm	381	63
+11994	Routes	1136	C4Game.UIJumpMgr	public void .ctor()	asm/T1136.asm	1	4694
+11996	Books,Routes,Social	1136	C4Game.UIJumpMgr	public bool JumpUI(uint jumpID)	asm/T1136.asm	4697	60
+11999	Books,Routes,Social	1136	C4Game.UIJumpMgr	private bool CheckFuncValid(ResDef.GetGoodsWayConfig config)	asm/T1136.asm	4759	31
+12011	Routes,Social	1125	C4Game.UIJumpMgr.<>c	internal void <.ctor>b__3_6(uint[] arrJumParams)	asm/T1125.asm	1	56
+12012	Routes	1125	C4Game.UIJumpMgr.<>c	internal void <.ctor>b__3_7(uint[] arrJumParams)	asm/T1125.asm	59	21
+12018	Books	1125	C4Game.UIJumpMgr.<>c	internal void <.ctor>b__3_11(uint[] arrJumParams)	asm/T1125.asm	82	83
+12019	Books	1125	C4Game.UIJumpMgr.<>c	internal void <.ctor>b__3_133(C4Game.DrawCardMainUI mainui)	asm/T1125.asm	167	1
+12020	Books,Routes	1125	C4Game.UIJumpMgr.<>c	internal void <.ctor>b__3_12(uint[] arrJumParams)	asm/T1125.asm	170	83
+12021	Books,Routes	1125	C4Game.UIJumpMgr.<>c	internal void <.ctor>b__3_134(C4Game.FaBaoMainUI mainui)	asm/T1125.asm	255	7
+12029	Routes,Social	1125	C4Game.UIJumpMgr.<>c	internal void <.ctor>b__3_19(uint[] jumpParams)	asm/T1125.asm	264	68
+12030	Routes,Social	1125	C4Game.UIJumpMgr.<>c	internal void <.ctor>b__3_137(C4Game.ChatUI chat)	asm/T1125.asm	334	30
+12031	Routes	1125	C4Game.UIJumpMgr.<>c	internal void <.ctor>b__3_20(uint[] arrJumParams)	asm/T1125.asm	366	66
+12032	Routes	1125	C4Game.UIJumpMgr.<>c	internal void <.ctor>b__3_21(uint[] arrJumParams)	asm/T1125.asm	434	156
+12038	Routes	1125	C4Game.UIJumpMgr.<>c	internal void <.ctor>b__3_26(uint[] arrJumParams)	asm/T1125.asm	592	57
+12044	Books,Routes	1125	C4Game.UIJumpMgr.<>c	internal void <.ctor>b__3_31(uint[] arrJumParams)	asm/T1125.asm	651	108
+12186	Routes	1128	C4Game.UIJumpMgr.<>c__DisplayClass3_2	internal void <.ctor>b__138(C4Game.DailyActCenterUI ui)	asm/T1128.asm	1	16
+12188	Books,Routes	1129	C4Game.UIJumpMgr.<>c__DisplayClass3_3	internal void <.ctor>b__141(C4Game.FaBaoMiJiUI ui)	asm/T1129.asm	1	15
+12326	Travel	1144	C4Game.VIPDataMgr	public int GetVIPIntAddition(C4Game.VIPPrivType type)	asm/T1144.asm	1	6
+14031	Timed	1230	C4Game.SevenDayHappyDataMgr	public void UpdateTaskData(net.CSCarnivalEntry notifyData, byte FullList)	asm/T1230.asm	1	273
+14033	Timed	1230	C4Game.SevenDayHappyDataMgr	public void UpdateSubTaskCfg(net.CSNotifyCarnivalSubTaskCfg notifyData)	asm/T1230.asm	276	140
+14034	Timed	1230	C4Game.SevenDayHappyDataMgr	public void UpdateTaskCfg(net.CSNotifyCarnivalTaskCfg svrCfg)	asm/T1230.asm	418	229
+14036	Timed	1230	C4Game.SevenDayHappyDataMgr	public void UpdateTaskAwardCfg(net.CSNotifyCarnivalTaskCntAwardCfg svrCfg)	asm/T1230.asm	649	84
+14038	Timed	1230	C4Game.SevenDayHappyDataMgr	public System.Collections.Generic.List<int> GetTaskIDListByDay(int day)	asm/T1230.asm	735	46
+14042	Timed	1230	C4Game.SevenDayHappyDataMgr	public net.CSCarnivalTaskDataEntry GetTaskDataEntry(uint taskID, uint subTaskID)	asm/T1230.asm	783	65
+14043	Timed	1230	C4Game.SevenDayHappyDataMgr	public net.CSCarnivalSubTaskCfgEntry GetSubTaskCfgEntry(uint taskID, uint subTaskID)	asm/T1230.asm	850	65
+14044	Timed	1230	C4Game.SevenDayHappyDataMgr	public uint GetGiftBuyNum(uint giftID)	asm/T1230.asm	917	30
+14047	Timed	1230	C4Game.SevenDayHappyDataMgr	public bool CheckSubTaskHasRed(uint taskID, uint subTaskID)	asm/T1230.asm	949	59
+14048	Timed	1230	C4Game.SevenDayHappyDataMgr	public bool TaskCntAwardIsTaked(uint cnt)	asm/T1230.asm	1010	31
+14050	Timed	1230	C4Game.SevenDayHappyDataMgr	public uint GetLastTime()	asm/T1230.asm	1043	27
+14054	Timed	1230	C4Game.SevenDayHappyDataMgr	public void UpdateTaskDataSec(net.CSCarnivalEntry notifyData, byte FullList)	asm/T1230.asm	1072	273
+14056	Timed	1230	C4Game.SevenDayHappyDataMgr	public void UpdateSubTaskCfgSec(net.CSNotifyCarnivalSubTaskCfg notifyData)	asm/T1230.asm	1347	140
+14057	Timed	1230	C4Game.SevenDayHappyDataMgr	public void UpdateTaskCfgSec(net.CSNotifyCarnivalTaskCfg svrCfg)	asm/T1230.asm	1489	229
+14059	Timed	1230	C4Game.SevenDayHappyDataMgr	public void UpdateTaskAwardCfgSec(net.CSNotifyCarnivalTaskCntAwardCfg svrCfg)	asm/T1230.asm	1720	84
+14069	Timed	1230	C4Game.SevenDayHappyDataMgr	public bool CheckSubTaskHasRedSec(uint taskID, uint subTaskID)	asm/T1230.asm	1806	59
+14070	Timed	1230	C4Game.SevenDayHappyDataMgr	public bool TaskCntAwardIsTakedSec(uint cnt)	asm/T1230.asm	1867	31
+14072	Timed	1230	C4Game.SevenDayHappyDataMgr	public uint GetLastTimeSec()	asm/T1230.asm	1900	27
+14216	Checkout	1242	C4Game.WelfareDataMgr	public bool CheckLevelLimitRedPoint(net.CSLevelLimitGiftCfgEntry entry)	asm/T1242.asm	1	24
+14221	Checkout	1242	C4Game.WelfareDataMgr	private net.CSLevelLimitGiftCfgEntry GetLimitGiftCfgEntry(uint giftType, uint dangwei)	asm/T1242.asm	27	48
+14222	Checkout	1242	C4Game.WelfareDataMgr	public uint GetBuyCntByGoodsID(uint goodID)	asm/T1242.asm	77	28
+14225	Checkout	1242	C4Game.WelfareDataMgr	private C4Game.LevelLimitGiftType GetGiftTypeByActivityType(ResDef.ActivityType activityType)	asm/T1242.asm	107	12
+14226	Checkout	1242	C4Game.WelfareDataMgr	public ResDef.ActivityType GetActivityTypeByGiftType(C4Game.LevelLimitGiftType giftType)	asm/T1242.asm	121	9
+14578	Timed	1246	C4Game.WelfareNetMgr	private void NotifyCarnivalTaskData(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1246.asm	1	176
+14580	Timed	1246	C4Game.WelfareNetMgr	private void NotifyCarnivalSubTaskCfg(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1246.asm	179	149
+14581	Timed	1246	C4Game.WelfareNetMgr	private void NotifyCarnivalTaskCfg(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1246.asm	330	149
+14582	Timed	1246	C4Game.WelfareNetMgr	private void NotifyCarnivalTaskCntAwardCfg(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1246.asm	481	149
+14587	Timed	1246	C4Game.WelfareNetMgr	private void ResDrawnCarnivalTaskAward(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1246.asm	632	122
+14589	Timed	1246	C4Game.WelfareNetMgr	private void ResDrawnCarnivalTaskCntAward(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1246.asm	756	122
+15335	Rewards	1315	C4Game.XingYiAssistantDataMgr.Task_SevenDaySignInReceive	public virtual void OnRefreshCanOpen()	asm/T1315.asm	1	47
+15336	Rewards	1315	C4Game.XingYiAssistantDataMgr.Task_SevenDaySignInReceive	protected virtual bool TaskIsCompleted()	asm/T1315.asm	50	20
+15338	Rewards	1315	C4Game.XingYiAssistantDataMgr.Task_SevenDaySignInReceive	public void OnSevenDaySignInGetBootyRes(DodGame.CSMsgResult result, net.CSPkg msg)	asm/T1315.asm	72	119
+15697	Social	1386	C4Game.XingYiAssistantNetMgr.Net_SpeakInWorldChannel	public bool Request(string str)	asm/T1386.asm	1	50
+19375	Rewards	1923	C4Game.ProtoUtil	public static net.CSBootyAwardItem GetAwardItemByIdx(net.CSBootyAwardList awardList, int idx, bool createWhenNull)	asm/T1923.asm	1	63
+22361	Rewards	2337	C4Game.UICommonCfg	public static float GetSliderProgressValue(int curOwnVal, System.Collections.Generic.List<int> actValList)	asm/T2337.asm	1	64
+28261	Arena	2961	C4Game.BattleResultUI	private void CreateFrame(net.CSNotifyFinChapter finData)	asm/T2961.asm	1	621
+28534	Arena	3004	C4Game.CommResultWinRewardCom	public void Init(net.CSNotifyFinChapter finData, C4Game.BattleResultUI parentUI)	asm/T3004.asm	1	220
+28684	Arena	3029	C4Game.PVPLoseResultPage	public void Init(net.CSNotifyFinChapter finData, C4Game.BattleResultUI parentUI)	asm/T3029.asm	1	76
+28689	Arena	3030	C4Game.PVPWinResultPage	public void Init(net.CSNotifyFinChapter finData, C4Game.BattleResultUI parentUI)	asm/T3030.asm	1	74
+29432	Social	3130	C4Game.ChatInputWidget	public void SetChannel(net.CS_CHAT_TYPE channel, ulong roleId)	asm/T3130.asm	1	3
+29435	Social	3130	C4Game.ChatInputWidget	public void SetSendIntervalTime(int intervalTime)	asm/T3130.asm	6	137
+29438	Social	3130	C4Game.ChatInputWidget	private void OnClickSendBtn()	asm/T3130.asm	145	115
+29595	Social	3155	C4Game.ChatUI	private void set_CurChannel(net.CS_CHAT_TYPE value)	asm/T3155.asm	1	76
+29596	Social	3155	C4Game.ChatUI	public void Init(ulong roleID, string name, net.CS_CHAT_TYPE chanelType)	asm/T3155.asm	79	153
+29602	Social	3155	C4Game.ChatUI	private void ChangeChatChannel(C4Game.ChatShowData data)	asm/T3155.asm	234	44
+29606	Social	3155	C4Game.ChatUI	public void SetInputWidgetSendIntervalTime(int intervalTime)	asm/T3155.asm	280	5
+29674	Social	3168	C4Game.HomeChatInfoBlock	private void OnClick()	asm/T3168.asm	1	1
+29675	Social	3168	C4Game.HomeChatInfoBlock	public void ShowChatUI()	asm/T3168.asm	4	46
+29686	Social	3168	C4Game.HomeChatInfoBlock	private void <ShowChatUI>b__17_0(C4Game.ChatUI chat)	asm/T3168.asm	52	48
+30390	Travel	3262	C4Game.PowerDisplayData	private uint GetMaxStma()	asm/T3262.asm	1	56
+30391	Travel	3262	C4Game.PowerDisplayData	public virtual string GetNumStr()	asm/T3262.asm	59	73
+30392	Travel	3262	C4Game.PowerDisplayData	public virtual int GetRecoverTime()	asm/T3262.asm	134	63
+30394	Travel	3262	C4Game.PowerDisplayData	public virtual void DoItemClick()	asm/T3262.asm	199	21
+31576	Checkout	3458	C4Game.ActCenterGiftPage	public void ShowTabInfo(C4Game.LevelLimitGiftType giftType)	asm/T3458.asm	1	67
+31581	Checkout	3458	C4Game.ActCenterGiftPage	private bool CheckPageOpen(ResDef.FuncType funcType, ResDef.ActivityType activityType)	asm/T3458.asm	70	67
+31587	Checkout	3462	C4Game.GiftCommodityCardItem	protected virtual void OnClickClickBtn()	asm/T3462.asm	1	336
+31591	Checkout	3462	C4Game.GiftCommodityCardItem	public void SetValue(net.CSLevelLimitGiftCfgEntry data, C4Game.LevelLimitGiftType giftType, int index)	asm/T3462.asm	339	186
+31592	Checkout	3462	C4Game.GiftCommodityCardItem	protected virtual ResDef.ActivityType GetActivityTypeByGiftType(C4Game.LevelLimitGiftType giftType)	asm/T3462.asm	527	22
+31593	Checkout	3462	C4Game.GiftCommodityCardItem	protected virtual uint GetGiftBuyCount(net.CSLevelLimitGiftCfgEntry data, C4Game.LevelLimitGiftType giftType)	asm/T3462.asm	551	23
+31598	Checkout	3462	C4Game.GiftCommodityCardItem	private bool FillData(net.CSLevelLimitGiftCfgEntry data, uint buyCount)	asm/T3462.asm	576	737
+31599	Checkout	3462	C4Game.GiftCommodityCardItem	protected void SetGoodsSaleStatus(uint buyCount, net.CSLevelLimitGiftCfgEntry data)	asm/T3462.asm	1315	56
+31764	Checkout	3485	C4Game.DailyActCenterUI	public void ShowDayGift(C4Game.LevelLimitGiftType giftType)	asm/T3485.asm	1	27
+34393	Books	3835	C4Game.FaBaoDrawCardPage	private void OnClickChangeDrawCountBtn()	asm/T3835.asm	1	75
+34404	Books	3835	C4Game.FaBaoDrawCardPage	private void OnClickTenDrawBtn()	asm/T3835.asm	78	11
+34405	Books	3835	C4Game.FaBaoDrawCardPage	private void OnClickSingleDrawBtn()	asm/T3835.asm	91	10
+34423	Books	3835	C4Game.FaBaoDrawCardPage	private void SetMustGetTips()	asm/T3835.asm	103	188
+34581	Books	3855	C4Game.FaBaoMainUI	public void ChangeType(C4Game.FaBaoSubPageType type)	asm/T3855.asm	1	10
+34677	Books	3870	C4Game.FaBaoMiJiUI	public void ShowPage(C4Game.FaBaoMiJiUISubPageType pageType)	asm/T3870.asm	1	42
+34684	Books	3870	C4Game.FaBaoMiJiUI	public void Init(uint fabaoId, bool isAll, bool isOtherPlayer)	asm/T3870.asm	45	182
+34690	Books	3871	C4Game.FaBaoMiJiUpLvPage	private void OnClickUpLevelBtn()	asm/T3871.asm	1	139
+34697	Books	3871	C4Game.FaBaoMiJiUpLvPage	private void RefreshPageByUIParams()	asm/T3871.asm	142	60
+34698	Books	3871	C4Game.FaBaoMiJiUpLvPage	private void RefreshPage()	asm/T3871.asm	204	79
+34700	Books	3871	C4Game.FaBaoMiJiUpLvPage	private void RefreshLevelUpArea()	asm/T3871.asm	285	85
+34701	Books	3871	C4Game.FaBaoMiJiUpLvPage	private void RefreshCostCoin()	asm/T3871.asm	372	88
+34702	Books	3871	C4Game.FaBaoMiJiUpLvPage	private void RefreshCostMaterial()	asm/T3871.asm	462	99
+35517	Social	3984	C4Game.FriendListPage	private void OnClickOneKeyGiveBtn()	asm/T3984.asm	1	57
+35523	Social	3984	C4Game.FriendListPage	private void RefreshPage()	asm/T3984.asm	60	389
+35524	Social	3984	C4Game.FriendListPage	private void RefreshFriendVal()	asm/T3984.asm	451	82
+35525	Social	3984	C4Game.FriendListPage	private void RefreshFriendTiLiData()	asm/T3984.asm	535	67
+35531	Social	3986	C4Game.FriendListItem	private void OnClickTiLiBtn()	asm/T3986.asm	1	30
+35542	Social	3986	C4Game.FriendListItem	public void RefreshTiLiBtnState()	asm/T3986.asm	33	249
+35579	Social	3994	C4Game.FriendUIController	private void ShowFriendUI(C4Game.FriendUITabType tabType)	asm/T3994.asm	1	58
+35911	Arena	4023	C4Game.GameMainUIController	public static bool CheckActivityIsOpen(ResDef.ChapterType chapterType, bool showTips)	asm/T4023.asm	1	99
+35912	Arena	4023	C4Game.GameMainUIController	private void OnShowChallenge(ResDef.ChapterType chapterType)	asm/T4023.asm	102	326
+35959	Travel	4029	C4Game.MainLevelPage	private void OnClickYouLiBtn()	asm/T4029.asm	1	39
+41625	Social	4762	C4Game.MainLvPageFriendBtn	protected virtual void OnClick(C4Game.MainLevelPageBtnBase self)	asm/T4762.asm	1	56
+41628	Social	4762	C4Game.MainLvPageFriendBtn	protected virtual void OnCreate()	asm/T4762.asm	59	5
+41629	Social	4762	C4Game.MainLvPageFriendBtn	public virtual void CheckFuncOpen()	asm/T4762.asm	66	65
+42560	Rewards	4884	C4Game.MissionPage	private void Refresh()	asm/T4884.asm	1	242
+42561	Rewards	4884	C4Game.MissionPage	private void UpdateSliderProgress(System.Collections.Generic.List<int> actValList)	asm/T4884.asm	245	50
+42566	Books,Routes	4886	C4Game.MissionPageUIItem	private void OnClickCantGetBtn()	asm/T4886.asm	1	152
+42592	Rewards	4889	C4Game.MissionPageBoxItem	public void SetValue(net.CSDailyMissionActiveEntry entry, int index, C4Game.DailyMissionUIBoxTip boxTips)	asm/T4889.asm	1	160
+42621	Books,Routes	4894	C4Game.WeeklyMissionItem	private void OnClickCantGetBtn()	asm/T4894.asm	1	51
+43455	Rewards	5012	C4Game.OneKeyRetrivePage.<>c	internal void <OnClickRuleBtn>b__9_0(C4Game.CommonRuleUI ui)	asm/T5012.asm	1	71
+43460	Rewards	5014	C4Game.RetriveItem	public void Init(C4Game.RetriveInfo data, int index)	asm/T5014.asm	1	297
+43464	Rewards	5014	C4Game.RetriveItem	private void <OnClickPerfectBtn>b__12_0()	asm/T5014.asm	300	84
+44190	Arena	5103	C4Game.PVPChooseOpponentUI	private void OnClickRefreshBtn()	asm/T5103.asm	1	127
+44194	Arena	5103	C4Game.PVPChooseOpponentUI	public void Init(ResDef.PvpBattleType pvpBattleType)	asm/T5103.asm	130	222
+44198	Arena	5103	C4Game.PVPChooseOpponentUI	private void UpdateOpponent()	asm/T5103.asm	354	188
+44203	Arena	5106	C4Game.OpponentItem	private void OnClickSaoDangBtn()	asm/T5106.asm	1	50
+44204	Arena	5106	C4Game.OpponentItem	private void OnClickFightBtn()	asm/T5106.asm	53	76
+44207	Arena	5106	C4Game.OpponentItem	public void Init(net.CSPlayerRankData rankData, int index, ResDef.PvpBattleType pvpBattleType)	asm/T5106.asm	131	323
+44356	Arena	5126	C4Game.PVPMainUI	private void OnClickChallengeBtn()	asm/T5126.asm	1	85
+44374	Arena	5126	C4Game.PVPMainUI	private void RefreshFreeTimes()	asm/T5126.asm	88	160
+44381	Arena	5122	C4Game.PVPMainUI.<>c	internal void <OnClickChallengeBtn>b__28_0(C4Game.PVPChooseOpponentUI ui)	asm/T5122.asm	1	7
+46354	Travel	5375	C4Game.BuyPowerDetialUI	private void RefreshDiamond()	asm/T5375.asm	1	212
+46355	Travel	5375	C4Game.BuyPowerDetialUI	private void OnClickDiamondBuyBtn()	asm/T5375.asm	215	55
+46438	Books	5386	C4Game.DrawCardHelper	public static bool DrawCardReq(uint poolID, bool m_isMultDraw, System.Action notEnoughAction, bool isHundred)	asm/T5386.asm	1	36
+46439	Books	5386	C4Game.DrawCardHelper	private static void DoDrawCard(ResDef.BootyPoolConfig cfg, bool m_isMultDraw, System.Action notEnoughAction, bool isHundred)	asm/T5386.asm	39	696
+46441	Books	5384	C4Game.DrawCardHelper.<>c__DisplayClass2_0	internal void <DoDrawCard>b__0()	asm/T5384.asm	1	57
+46678	Checkout	5416	C4Game.ShopDiamondUIItem	private void Refresh()	asm/T5416.asm	1	197
+46711	Checkout	5420	C4Game.ShopGroupCommonUIItem	public void SetFirstExtra(string val, ResDef.CurrencyType type, string desc)	asm/T5420.asm	1	68
+48030	Rewards	5605	C4Game.SevenDaySignInPage	private void RefreshSevenDaySignIn()	asm/T5605.asm	1	348
+49149	Travel	5738	C4Game.MainTourUI	private void OnClickAdBtn()	asm/T5738.asm	1	80
+49151	Travel	5738	C4Game.MainTourUI	private void OnClickTourBtn()	asm/T5738.asm	83	141
+49152	Travel	5738	C4Game.MainTourUI	private void OnClickReceiveBtn()	asm/T5738.asm	226	42
+49158	Travel	5738	C4Game.MainTourUI	protected virtual void OnCreate()	asm/T5738.asm	270	521
+49163	Travel	5738	C4Game.MainTourUI	private void RefreshQuickTourCnt()	asm/T5738.asm	793	218
+49164	Travel	5738	C4Game.MainTourUI	private void RefreshTourInfo()	asm/T5738.asm	1013	266
+49568	Travel	5787	C4Game.BuyPowerPage	private void OnClickBuyLostPowerBtn()	asm/T5787.asm	1	21
+49569	Travel	5787	C4Game.BuyPowerPage	private void OnClickDiamondBuyBtn()	asm/T5787.asm	24	52
+49570	Travel	5787	C4Game.BuyPowerPage	private void OnClickADBuyBtn()	asm/T5787.asm	78	83
+49580	Travel	5787	C4Game.BuyPowerPage	private void RefreshDiamond()	asm/T5787.asm	163	302
+97732	Arena	14505	PVPLevelLogic	protected virtual bool IsTimeOver()	asm/T14505.asm	1	28
+97733	Arena	14505	PVPLevelLogic	protected virtual bool OnStart()	asm/T14505.asm	31	164
+97734	Arena	14505	PVPLevelLogic	public virtual void OnGameStart()	asm/T14505.asm	197	83
+97740	Arena	14505	PVPLevelLogic	protected virtual void OnUpdate()	asm/T14505.asm	282	116
+97741	Arena	14505	PVPLevelLogic	internal virtual void BattleFinish(bool isReVive)	asm/T14505.asm	400	8
+97748	Arena	14505	PVPLevelLogic	private void CreateBattleFinishDelayTime()	asm/T14505.asm	410	46
+100844	Arena	14964	BattleCore.PVPConfigMgr	public BattleCore.FP GetPVPParam(BattleCore.PVPParamID pvpParamID, BattleCore.ChapterType chapterType)	asm/T14964.asm	1	55
+102145	Arena	15161	BattleCore.PVPLevelMgr	public void Init(BattleCore.ChapterType chapterType, bool immediatelyStart)	asm/T15161.asm	1	157
+102146	Arena	15161	BattleCore.PVPLevelMgr	private void Update()	asm/T15161.asm	160	6
+102148	Arena	15161	BattleCore.PVPLevelMgr	private void TryEnterBerserkMode()	asm/T15161.asm	168	127
+102150	Arena	15161	BattleCore.PVPLevelMgr	private void GongFaBattleByTime()	asm/T15161.asm	297	95
+102154	Arena	15161	BattleCore.PVPLevelMgr	private void UpdateLearnGongFaTime()	asm/T15161.asm	394	93

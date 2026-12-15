@@ -1,0 +1,5 @@
+Table	ID	ResetType	SortID	SysOpenID	SystemName	Type0	MoneyType0	Cost0	Rate0	Type1	MoneyType1	Cost1	Rate1	BootyID
+retrieveconfig	1	1	1	301	日常任务	1	0	0	0.75	2	3	50	1.0	0
+retrieveconfig	8	1	6	107	四时演武	0	0	0	0.0	2	3	50	1.0	15108
+gat_retrieveconfig	1	1	1	301	日常任務	1	0	0	0.75	2	3	50	1.0	0
+gat_retrieveconfig	8	1	6	107	四時演武	0	0	0	0.0	2	3	50	1.0	15108

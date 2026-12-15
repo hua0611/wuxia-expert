@@ -1,0 +1,15 @@
+TypeID	Type	FieldID	Signature	OffsetHex
+6940	ResDef.GetGoodsWayConfig	65404	public uint WayId	0x10
+6940	ResDef.GetGoodsWayConfig	65405	public uint FuncID	0x14
+6940	ResDef.GetGoodsWayConfig	65406	public string WayName	0x18
+6940	ResDef.GetGoodsWayConfig	65407	public byte EventType	0x20
+6940	ResDef.GetGoodsWayConfig	65408	public uint[] ParameterList	0x28
+6981	ResDef.MissionConfig	65727	public uint MissionID	0x10
+6981	ResDef.MissionConfig	65728	public byte MissionType	0x14
+6981	ResDef.MissionConfig	65729	public string MissionDesc	0x18
+6981	ResDef.MissionConfig	65730	public ResDef.ResBehaviorRule Behavior	0x20
+6981	ResDef.MissionConfig	65731	public uint MaxProgress	0x28
+6981	ResDef.MissionConfig	65732	public uint RewardID	0x2c
+6981	ResDef.MissionConfig	65733	public uint ActiveDegree	0x30
+6981	ResDef.MissionConfig	65734	public uint FuncID	0x34
+6981	ResDef.MissionConfig	65735	public uint JumpID	0x38

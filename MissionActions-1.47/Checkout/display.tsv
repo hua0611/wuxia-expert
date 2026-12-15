@@ -1,0 +1,14 @@
+Caller	From	Label	Op	Callee	To
+4034	C4Game.ChargeMgr::OnNotifyChargeSucc	L0087	bl	2462	C4Game.DodUtil::CheckHaveError
+4034	C4Game.ChargeMgr::OnNotifyChargeSucc	L0105	bl	309	UIManager::ShowTipMsg
+4034	C4Game.ChargeMgr::OnNotifyChargeSucc	L0128	bl	10742	C4Game.ShopDataMgr::GetGoodInfo
+4034	C4Game.ChargeMgr::OnNotifyChargeSucc	L0227	bl	10747	C4Game.ShopDataMgr::CheckIsYHaveCharge
+10781	C4Game.ShopNetMgr::OnChargeDataRes	L0066	bl	2462	C4Game.DodUtil::CheckHaveError
+10781	C4Game.ShopNetMgr::OnChargeDataRes	L0078	bl	10737	C4Game.ShopDataMgr::UpdateChargeData
+14157	C4Game.WelfareDataMgr::OnChargeSucc	L0071	bl	10784	C4Game.ShopNetMgr::GetGoodsHasDiamond
+14591	C4Game.WelfareNetMgr::NotifyLevelLimitGiftCfg	L0051	bl	2462	C4Game.DodUtil::CheckHaveError
+14591	C4Game.WelfareNetMgr::NotifyLevelLimitGiftCfg	L0077	bl	14210	C4Game.WelfareDataMgr::UpdataLevelLimitGiftRes
+14592	C4Game.WelfareNetMgr::NotifyLevelLimitGiftData	L0046	bl	2462	C4Game.DodUtil::CheckHaveError
+14592	C4Game.WelfareNetMgr::NotifyLevelLimitGiftData	L0063	b	14212	C4Game.WelfareDataMgr::HandLevelLimitGiftData
+14595	C4Game.WelfareNetMgr::HandLevelLimitGiftBuyRes	L0055	bl	2462	C4Game.DodUtil::CheckHaveError
+14595	C4Game.WelfareNetMgr::HandLevelLimitGiftBuyRes	L0078	b	305	UIManager::ShowTipMsg

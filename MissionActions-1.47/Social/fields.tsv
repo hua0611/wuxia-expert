@@ -1,0 +1,36 @@
+FieldID	TypeID	Signature	OffsetHex
+2044	287	private System.Action m_sendChatMsgCallback	0x50
+2045	287	private net.CS_CHAT_TYPE m_curChatChannel	0x58
+2050	287	private int m_showLocalWorldSendResidueIntervalTime	0x78
+2051	287	private int m_totalLocalWorldSendIntervalTime	0x7c
+2061	287	private System.Collections.Generic.List<net.CS_CHAT_TYPE> chatTypeList	0xc0
+4759	795	private uint <todaySendCount>k__BackingField	0x40
+4760	795	private uint <todayGetLitiVal>k__BackingField	0x44
+4783	796	public ushort sendCnt	0x52
+4784	796	public ushort RecvCnt	0x54
+4785	796	public ushort GetCnt	0x56
+5600	948	private uint <FriendVal>k__BackingField	0x4c
+6696	1125	public static C4Game.UIJumpMgr.ActionJump <>9__3_6	0x40
+6714	1125	public static System.Action<C4Game.ChatUI> <>9__3_137	0xd0
+6715	1125	public static C4Game.UIJumpMgr.ActionJump <>9__3_19	0xd8
+27745	3130	private UnityEngine.UI.Button m_btnSend	0xc8
+27751	3130	private net.CS_CHAT_TYPE m_curChannel	0xf8
+34880	3986	private C4Game.ContactsData m_data	0x118
+34884	3986	private string m_tiliBrightImg	0x138
+34885	3986	private string m_tiliDarkImg	0x140
+34907	3986	private UnityEngine.UI.Text m_textTiLiText	0x1f0
+34908	3986	private UnityEngine.GameObject m_goTiLiImage	0x1f8
+72156	7709	public byte ChatType	0x10
+72158	7709	public net.ProtoResult Result	0x18
+72159	7709	public int WorldChatNum	0x20
+78961	9798	public byte IsAll	0x10
+78962	9798	public ushort SendTotalCnt	0x12
+78963	9798	public ushort GetTiLiVal	0x14
+78964	9798	public ushort FriendCnt	0x16
+78968	9800	public net.ProtoResult Result	0x10
+78993	9812	public ushort RecvCnt	0x1a
+78994	9812	public ushort GetCnt	0x1c
+78995	9813	public byte IsAll	0x10
+78996	9813	public byte PlayerCnt	0x11
+78998	9814	public byte HaveTiLi	0x10
+81285	10500	public ushort SendCnt	0x1a
