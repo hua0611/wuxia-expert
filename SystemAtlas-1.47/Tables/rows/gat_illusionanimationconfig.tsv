@@ -1,0 +1,9 @@
+Row	IllusionId	OpenAnimationModelID	OpenAnimationName	OpenAnimationBGMID	OpenAnimationAudioID	OpenAnimationEffectID.0	OpenAnimationEffectID.1	OpenAnimationEffectID.2	OpenAnimationTime	CloseAnimationModelID	CloseAnimationName	CloseAnimationAudioID	CloseAnimationEffectID.0	CloseAnimationEffectID.1	CloseAnimationEffectID.2	CloseAnimationTime	CloseAnimationKeepUI	PermanentAnimationModelID	PermanentAnimationBGMID	PermanentAnimationName	PermanentAnimationEffectID.0	PermanentAnimationEffectID.1	PermanentAnimationEffectID.2	PermanentAnimationUIEffectID.0	PermanentAnimationUIEffectID.1	PermanentAnimationUIEffectID.2	PermanentAnimationTime
+1	1001	0		48	771	965	966	967	4	0		772	0	968	0	3	0	1000265	49		973	974	975	991	992	993	30
+2	1002	0		0	0	0	0	0	0	0		0	0	0	0	0	0	1000271	0		0	0	0	997	998	999	0
+3	1003	0		0	0	0	0	0	0	0		0	0	0	0	0	0	1000274	0		0	0	0	0	0	0	0
+4	1004	1000289	1	56	785	1061	0	0	3.70000005	1000289	2	784	1063	0	0	1.20000005	1	1000287	57		1078	0	0	1062	0	0	0
+5	1005	0		64	0	1092	0	0	3	1000291		66	1113	0	0	2.79999995	0	1000291	65		0	0	0	1112	0	0	30
+6	1006	1000301	1	67	0	1116	0	0	4.80000019	1000301	2	795	0	0	0	3.0999999	0	1000302	68		0	0	0	1117	0	0	0
+7	1007	1000366	1	88	0	0	0	0	4	1000366	2	825	0	0	0	3.29999995	0	1000365	87		0	0	0	0	0	0	0
+8	1008	1000355	1	85	0	0	0	0	5.5999999	1000355	2	818	0	0	0	5.5999999	0	1000356	84		0	0	0	0	0	0	0

@@ -1,0 +1,15 @@
+Row	ShopType	ShopName	FuncID	AutoRefreshItemCnt	AutoRefreshType	AutoRefreshParams.0	AutoRefreshParams.1	RefreshLadderID	DailyRefreshCnt	DailyFreeRefreshCnt	LoginAutoRefreshTime	FreeRefreshInterval	IsUnlimitedBuy	IsLoginRefreshCheckLimit
+1	1	集市	340	8	1	0	0	601	3	3	0	10800	0	1
+2	2	银霜楼	602	24	3	0	0	601	1	0	1765933200	0	0	0
+3	3	金霞坊	603	40	4	0	0	601	1	0	1762826400	0	0	0
+4	4	霓裳阁	705	2	0	0	0	0	0	0	0	0	0	1
+5	5	天宝阁	709	36	4	0	0	601	1	0	1734407400	0	0	0
+6	6	勇武阁	727	41	4	0	0	601	1	0	1783393200	0	0	0
+7	7	聚宝阁	728	8	1	0	0	601	1	0	0	0	0	1
+8	8	玄奇阁	915	19	3	0	0	0	0	0	1750132800	0	0	0
+9	10	楼兰阁	748	9	3	0	0	0	0	0	0	0	0	1
+10	11	鸣金楼阁	768	12	4	0	0	601	1	0	1776124800	0	0	0
+11	12	璇玑斋	795	18	3	0	0	0	0	0	1760929200	0	0	0
+12	13	八荒武库	796	14	3	0	0	0	0	0	1776124800	0	0	1
+13	14	天武枢	804	53	3	0	0	0	0	0	1783393200	0	0	1
+14	16	云缕坊	934	10	3	0	0	0	0	0	0	0	0	1

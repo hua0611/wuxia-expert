@@ -1,0 +1,12 @@
+FuncID	FuncName	OpenLevel	OpenSvrDayCnt	OpenHuYouLevel	HeroCount	OpenDifficult	OpenLevelID	ParentFuncID
+108	首領入侵	16	4	0	0	0	0	713
+109	鳴沙戰場	11	7	0	0	0	0	0
+110	幫會運鏢	11	8	0	0	0	0	713
+304	好友	8	0	0	0	0	0	3
+309	排行榜	7	0	0	0	0	0	3
+310	信件	1	0	0	0	0	0	3
+701	聊天	8	0	0	0	0	0	0
+713	幫會	11	0	0	0	0	0	0
+716	戰區排行榜	10	7	0	0	0	0	0
+738	組隊討伐	15	3	0	0	0	100501	0
+952	古墓迷蹤	45	41	0	0	0	0	0

@@ -1,0 +1,9 @@
+Row	Stage	StageName	LimitTypeList.0	LimitTypeList.1	LimitTypeList.2	LimitTypeList.3	LimitTypeList.4	LimitTypeList.5	LimitTypeList.6	LimitTypeList.7	LimitTypeList.8
+1	1	報名期	0	0	0	0	0	0	0	0	0
+2	2	匹配期	4	0	0	0	0	0	0	0	0
+3	3	備戰期	1	4	0	0	0	0	0	0	0
+4	4	調整期	2	4	0	0	0	0	0	0	0
+5	5	等待期	3	4	0	0	0	0	0	0	0
+6	6	作戰期	3	4	0	0	0	0	0	0	0
+7	7	結算期	4	0	0	0	0	0	0	0	0
+8	8	休戰期	0	0	0	0	0	0	0	0	0

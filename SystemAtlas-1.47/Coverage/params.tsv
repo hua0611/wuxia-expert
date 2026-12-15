@@ -1,0 +1,325 @@
+ParamID	ResDef	BattleCore	GatFloat	FixedRaw	FixedDiv2Pow32	EqualAsNumber	LiteralSites	MethodIDs
+4			1	4294967296	1	1	0	
+5	SelectSvrGroupSpan	SelectSvrGroupSpan	10	42949672960	10	1	2	19417|41275
+6	QuickBuyGoldExchangeRate	QuickBuyGoldExchangeRate	10	42949672960	10	1	0	
+7	DropItemRangeMin	DropItemRangeMin	0.100000001	429496729	0.099999999860301614	0	0	
+8	DropItemRangeMax	DropItemRangeMax	1.5	6442450944	1.5	1	0	
+9	DropGoldObjScale	DropGoldObjScale	0.899999976	3865470566	0.89999999990686774	0	0	
+10	DamageMiniCheckRate	DamageMiniCheckRate	0.0500000007	214748364	0.049999999813735485	0	0	
+11	RoleNameMaxLen	RoleNameMaxLen	18	77309411328	18	1	1	41196
+12	ShowLvUpSelectSkillDelay	ShowLvUpSelectSkillDelay	1	4294967296	1	1	0	
+13	GuildReviewLv	GuildReviewLv	10	42949672960	10	1	0	
+14	MonsterWarningTime	MonsterWarningTime	2	8589934592	2	1	0	
+15	CheckMonsterColliderDurTime	CheckMonsterColliderDurTime	0.400000006	1717986918	0.39999999990686774	0	0	
+16	PlayerMinImpactDurTime	PlayerMinImpactDurTime	0.400000006	1717986918	0.39999999990686774	0	0	
+18	RankListMostCount	RankListMostCount	1	4294967296	1	1	0	
+19	BattleEmjioCD	BattleEmjioCD	3	12884901888	3	1	0	
+20	BattleEmjioShowTime	BattleEmjioShowTime	3	12884901888	3	1	0	
+21	ShowPingMinVal	ShowPingMinVal	1	4294967296	1	1	0	
+22	EquipReforgeQiHunBackRate	EquipReforgeQiHunBackRate	0.699999988	3006477107	0.69999999995343387	0	0	
+23	EquipDecomposeUIShowTipTime	EquipDecomposeUIShowTipTime	0.5	2147483648	0.5	1	0	
+24	BagFullSysMailNO	BagFullSysMailNO	10	42949672960	10	1	0	
+25	RefreshOnlineNum	RefreshOnlineNum	10	42949672960	10	1	0	
+26	CritSpeedScale	CritSpeedScale	1	4294967296	1	1	0	
+27	CritFontScale	CritFontScale	1.20000005	5153960755	1.1999999999534339	0	0	
+28	AttackStepID	AttackStepID	16	68719476736	16	1	0	
+32	BlackedCheckPlayerNum	BlackedCheckPlayerNum	5	21474836480	5	1	0	
+33	BlackedForbidenTime	BlackedForbidenTime	1800	7730941132800	1800	1	0	
+36	DefaultBattleSkinID	DefaultBattleSkinID	1	4294967296	1	1	0	
+37	TeamInviteRespondTime	TeamInviteRespondTime	60	257698037760	60	1	0	
+38	QueryBootyListTime	QueryBootyListTime	600	2576980377600	600	1	0	
+39	EquipEmojiCnt	EquipEmojiCnt	6	25769803776	6	1	1	15949
+40	OfflineBattleDefaultBootyID	OfflineBattleDefaultBootyID	650010	2791771692072960	650010	1	0	
+41	OpenBoxDropSpeed	OpenBoxDropSpeed	0.5	2147483648	0.5	1	0	
+42	OpenBoxOpenSpeed	OpenBoxOpenSpeed	1	4294967296	1	1	0	
+43	OpenBoxPopCardDelay	OpenBoxPopCardDelay	1.20000005	5153960755	1.1999999999534339	0	0	
+44	OpenBoxShowCardDuration	OpenBoxShowCardDuration	2	8589934592	2	1	0	
+45	OpenBoxItemWidth	OpenBoxItemWidth	100	429496729600	100	1	0	
+46	OpenBoxItemDelayTime	OpenBoxItemDelayTime	1	4294967296	1	1	0	
+48	BattleEmojiPlayFrame	BattleEmojiPlayFrame	0.0399999991	171798691	0.039999999804422259	0	0	
+49	BattleEmojiShowTime	BattleEmojiShowTime	2	8589934592	2	1	0	
+50	BattleResultDontCloseTime	BattleResultDontCloseTime	0.5	2147483648	0.5	1	0	
+51	BuyBoxReduceFreeTime	BuyBoxReduceFreeTime	7200	30923764531200	7200	1	0	
+55	TopBattleMinCumuWinNum	TopBattleMinCumuWinNum	3	12884901888	3	1	0	
+56	BattleVisitSpeedUpVal1	BattleVisitSpeedUpVal1	2	8589934592	2	1	0	
+57	BattleVisitSpeedUpVal2	BattleVisitSpeedUpVal2	4	17179869184	4	1	0	
+58	TopBattleWatchNumInterval	TopBattleWatchNumInterval	10	42949672960	10	1	0	
+59	SelectBossDelayShowTime	SelectBossDelayShowTime	0.5	2147483648	0.5	1	0	
+60	SelectBossDelayDisapearTime	SelectBossDelayDisapearTime	1	4294967296	1	1	0	
+61	CommonSkillParamOne	CommonSkillParamOne	2999991	12884863233294336	2999991	1	0	
+62	CommonSkillParamTwo	CommonSkillParamTwo	2999999	12884897593032704	2999999	1	0	
+66	ADReqInterval	ADReqInterval	5	21474836480	5	1	0	
+67			10	42949672960	10	1	0	
+68	FinBattleLoadAnimTime	FinBattleLoadAnimTime	2	8589934592	2	1	0	
+71	OpenYueKaBuy	OpenYueKaBuy	1	4294967296	1	1	2	48954|49045
+72	AllHeroShowQuality	AllHeroShowQuality	4	17179869184	4	1	0	
+73			12	51539607552	12	1	0	
+78	BattleSkinCommBgOffset_Y	BattleSkinCommBgOffset_Y	-10	-42949672960	-10	1	0	
+79	CommEmojiSpeed	CommEmojiSpeed	0.150000006	644245094	0.14999999990686774	0	0	
+80	EmojiBagSpeed	EmojiBagSpeed	0.0500000007	214748364	0.049999999813735485	0	0	
+81	FeedBackCoolTime	FeedBackCoolTime	60	257698037760	60	1	0	
+82	DailyJingXuanFightPlanHeroCount	DailyJingXuanFightPlanHeroCount	2	8589934592	2	1	0	
+84	DailyTeQuanTotalNum	DailyTeQuanTotalNum	999	4290672328704	999	1	0	
+85	FirstGuideLevelID	FirstGuideLevelID	100101	429930521296896	100101	1	1	5622
+86	ChannelGiftRoleLimitCnt	ChannelGiftRoleLimitCnt	100	429496729600	100	1	0	
+87			9999	42945377992704	9999	1	0	
+101	DayResetTime	DayResetTime	18000	77309411328000	18000	1	13	4416|9579|10015|10521|21502|21717|30389|30400|41834|41956|46684|49574|49614
+102	WeekResetWDay	WeekResetWDay	0	0	0	1	0	
+103	WeekResetTimeOffset	WeekResetTimeOffset	18000	77309411328000	18000	1	0	
+104	PlayerInitBooty	PlayerInitBooty	10002	42958262894592	10002	1	0	
+105	BaseBagSize	BaseBagSize	1024	4398046511104	1024	1	0	
+106	StmaRecoveryInterval	StmaRecoveryInterval	1200	5153960755200	1200	1	1	30392
+107	DailyBuyStmaNum	DailyBuyStmaNum	3	12884901888	3	1	4	9483|15385|49151|49580
+108	BuyStmaNum	BuyStmaNum	15	64424509440	15	1	2	46354|49580
+109	BuyStmaLadderPrice	BuyStmaLadderPrice	1	4294967296	1	1	5	15382|15383|46355|49569|49580
+110	GuaJiMaxTime	GuaJiMaxTime	54000	231928233984000	54000	1	1	49158
+111	GuaJiBaseAwardInterval	GuaJiBaseAwardInterval	600	2576980377600	600	1	0	
+112	GuaJiAwardInterval	GuaJiAwardInterval	5400	23192823398400	5400	1	0	
+113	StageStartNum	StageStartNum	1	4294967296	1	1	0	
+114	FightStageCameraScale	FightStageCameraScale	1.36000001	5841155522	1.3599999998696148	0	1	2187
+115	NewFillItemDis	NewFillItemDis	1.05999994	4552665333	1.0599999998230487	0	1	1022
+116	ConfirmHeroLongPressTime	ConfirmHeroLongPressTime	0.5	2147483648	0.5	1	0	
+117	LongPressHowLongHeroDisappears	LongPressHowLongHeroDisappears	1	4294967296	1	1	0	
+118	HeroOutlineShowsDuration	HeroOutlineShowsDuration	3	12884901888	3	1	0	
+119	DragMoreSizeOfRemove	DragMoreSizeOfRemove	50	214748364800	50	1	0	
+120	HowFarHaveDragIt	HowFarHaveDragIt	0.264999986	1138166333	0.26499999989755452	0	0	
+121	MaximumDragRange	MaximumDragRange	1.05999994	4552665333	1.0599999998230487	0	0	
+122	ReliveLadderPrice	ReliveLadderPrice	9	38654705664	9	1	0	
+123	ReliveMaxCdTime	ReliveMaxCdTime	10	42949672960	10	1	0	
+124	SignLimitLevel	SignLimitLevel	3	12884901888	3	1	0	
+125	ReliveUIDelayShow	ReliveUIDelayShow	1	4294967296	1	1	0	
+126	StartBattleShowsTime	StartBattleShowsTime	3	12884901888	3	1	1	28064
+127	DragDisNotToResetPos	DragDisNotToResetPos	0.0500000007	214748364	0.049999999813735485	0	0	
+128	ChangeInfoMoney	ChangeInfoMoney	500	2147483648000	500	1	2	29163|29170
+129	ChangeInfoMoneyType	ChangeInfoMoneyType	3	12884901888	3	1	2	29163|29170
+130	ChangeInfoItemID	ChangeInfoItemID	0	0	0	1	1	29170
+131	ChangeInfoDailyUseNum	ChangeInfoDailyUseNum	1	4294967296	1	1	1	12
+132	FuncOpenTipsTime	FuncOpenTipsTime	2.5	10737418240	2.5	1	1	35622
+133	FuncOpenFlyTime	FuncOpenFlyTime	0.400000006	1717986918	0.39999999990686774	0	1	35623
+134	FuncOpenFlyScale	FuncOpenFlyScale	0.300000012	1288490188	0.29999999981373549	0	1	35623
+135	BattleSkillTipsShowTime	BattleSkillTipsShowTime	1	4294967296	1	1	0	
+136	BattleSkillTipsFadeTime	BattleSkillTipsFadeTime	0.5	2147483648	0.5	1	0	
+137	StepShowDelayedTime	StepShowDelayedTime	0.400000006	1717986918	0.39999999990686774	0	0	
+138	StepMoveOffSetY	StepMoveOffSetY	30	128849018880	30	1	0	
+139	StepMoveTime	StepMoveTime	0.800000012	3435973836	0.79999999981373549	0	0	
+140	CutSceneTime	CutSceneTime	1.85000002	7945689497	1.8499999998603016	0	1	28560
+141	BattleDoubleSpeed	BattleDoubleSpeed	1.29999995	5583457484	1.2999999998137355	0	2	1810|2020
+142	BattleTripleSpeed	BattleTripleSpeed	1.79999995	7730941132	1.7999999998137355	0	2	1810|2020
+143	BattleFinCameraMoveHomeTime	BattleFinCameraMoveHomeTime	1	4294967296	1	1	1	1930
+144	BattleFinCameraMoveHomePosy	BattleFinCameraMoveHomePosy	-3	-12884901888	-3	1	0	
+145	BattleFinHomeBoomTime	BattleFinHomeBoomTime	1.5	6442450944	1.5	1	0	
+146	Match3ZoomInTime	Match3ZoomInTime	0.5	2147483648	0.5	1	1	1022
+147	Match3ZoomOutTime	Match3ZoomOutTime	0.100000001	429496729	0.099999999860301614	0	0	
+148	LevelMonsterTipsDelayTime	LevelMonsterTipsDelayTime	3	12884901888	3	1	1	28064
+149	LevelMonsterTipsDestoryTime	LevelMonsterTipsDestoryTime	4	17179869184	4	1	1	28064
+150	DurationShockMainCity	DurationShockMainCity	200	858993459200	200	1	0	
+151	SatisfyRandomSkillCnt	SatisfyRandomSkillCnt	10	42949672960	10	1	0	
+152	LevelTransitionSpeed	LevelTransitionSpeed	0.5	2147483648	0.5	1	1	22012
+153	ReliveUIWaitToShowCloseTime	ReliveUIWaitToShowCloseTime	2	8589934592	2	1	0	
+154	KeepSkillRange	KeepSkillRange	0.600000024	2576980377	0.59999999986030161	0	0	
+155	KeepSkillScaleSpeed	KeepSkillScaleSpeed	12	51539607552	12	1	0	
+156	BattleGridSortLayerNum	BattleGridSortLayerNum	100	429496729600	100	1	0	
+157	OfflineFinChapterMailID	OfflineFinChapterMailID	2	8589934592	2	1	0	
+158	WorldbossDisconnectsEmail	WorldbossDisconnectsEmail	6	25769803776	6	1	0	
+159	DaysIndicatesProgressTime	DaysIndicatesProgressTime	5	21474836480	5	1	0	
+160	WaitGoldMoveBeforeResult	WaitGoldMoveBeforeResult	1.5	6442450944	1.5	1	0	
+161	WorldBossBroadTimeInterval	WorldBossBroadTimeInterval	2	8589934592	2	1	0	
+162	WorldTipMsgSpeed	WorldTipMsgSpeed	100	429496729600	100	1	1	36176
+163	WorldTipMsgLoopCount	WorldTipMsgLoopCount	1	4294967296	1	1	2	36176|36178
+164	WorldTipTextSize	WorldTipTextSize	22	94489280512	22	1	1	36176
+165	WorldBossBoradTime	WorldBossBoradTime	2	8589934592	2	1	0	
+166	LianJiEffectFadeTime	LianJiEffectFadeTime	0.5	2147483648	0.5	1	0	
+167	LianJiEffectStartFadeTime	LianJiEffectStartFadeTime	0.75	3221225472	0.75	1	0	
+168	BasicsCritRate	BasicsCritRate	0.400000006	1717986918	0.39999999990686774	0	0	
+169	BattleHPBarFadeAwayDelay	BattleHPBarFadeAwayDelay	2	8589934592	2	1	0	
+170	EliteMonsterBoxOpenDelay	EliteMonsterBoxOpenDelay	1	4294967296	1	1	0	
+171	HeroStarShowNum	HeroStarShowNum	5	21474836480	5	1	1	19
+172	HeroQuickUpgradeGear	HeroQuickUpgradeGear	5	21474836480	5	1	0	
+173	HeroBagInitMaxValue	HeroBagInitMaxValue	300	1288490188800	300	1	0	
+174	HeroBagAddValue	HeroBagAddValue	10	42949672960	10	1	1	37774
+175	HeroBagAddCostID	HeroBagAddCostID	801	3440268804096	801	1	1	37774
+176	EquipmentGridNum	EquipmentGridNum	6	25769803776	6	1	0	
+177	OpenEquipmentGridNum	OpenEquipmentGridNum	4	17179869184	4	1	0	
+178	EquipExpCostCurrencyConversionRate	EquipExpCostCurrencyConversionRate	50	214748364800	50	1	0	
+179	EquipExpCostcurrencyType	EquipExpCostcurrencyType	2	8589934592	2	1	0	
+180			10	42949672960	10	1	0	
+181	EquipExpOverflowRetItemID	EquipExpOverflowRetItemID	10201	43812961386496	10201	1	0	
+182	EquipUnLockNeedHeroLv	EquipUnLockNeedHeroLv	5	21474836480	5	1	0	
+183	DrawCardAnimDuration1	DrawCardAnimDuration1	5.0999999	21904333209	5.0999999998603016	0	0	
+184	DrawCardDecomposeEffDelay	DrawCardDecomposeEffDelay	1	4294967296	1	1	0	
+185	DrawCardAnimFadeDelay	DrawCardAnimFadeDelay	4	17179869184	4	1	0	
+186	DrawCardAnimFadeDuration	DrawCardAnimFadeDuration	1.39999998	6012954214	1.3999999999068677	0	0	
+188	DailyChallengeDownTime	DailyChallengeDownTime	604800	2597596220620800	604800	1	0	
+189	DailyChallengeDownDifficultLimit	DailyChallengeDownDifficultLimit	10	42949672960	10	1	1	32103
+190	HeroRebirthFreeNum	HeroRebirthFreeNum	99999	429492434632704	99999	1	0	
+191	HeroRebirthLevel	HeroRebirthLevel	2	8589934592	2	1	0	
+192	HeroRebirthAddCostID	HeroRebirthAddCostID	1101	4728758992896	1101	1	0	
+193	OneKeyHeroStarUpMax	OneKeyHeroStarUpMax	5	21474836480	5	1	0	
+194	LevelUpClickSeveralTimes	LevelUpClickSeveralTimes	2	8589934592	2	1	2	26567|36986
+195	HowManyTimeClicks	HowManyTimeClicks	5	21474836480	5	1	2	26567|36986
+196	HowManyTimeHoldButton	HowManyTimeHoldButton	0.5	2147483648	0.5	1	3	26567|36986|40894
+197	LevelUpIntervalSeconds	LevelUpIntervalSeconds	0.200000003	858993459	0.19999999995343387	0	2	26567|36986
+198	LogReportInterval	LogReportInterval	0	0	0	1	0	
+199	MonthResetWDay	MonthResetWDay	1	4294967296	1	1	0	
+200	MonthResetTimeOffset	MonthResetTimeOffset	0	0	0	1	0	
+201	UpPoolJumpDrawCardPoolID	UpPoolJumpDrawCardPoolID	301	1292785156096	301	1	0	
+202	CumuChargeShowMinLimit	CumuChargeShowMinLimit	500	2147483648000	500	1	0	
+203	CumuChargeHideDangWei	CumuChargeHideDangWei	1500	6442450944000	1500	1	0	
+204	VipScoreChangeRate	VipScoreChangeRate	10	42949672960	10	1	0	
+205	DefaultMaleModelID	DefaultMaleModelID	3000	12884901888000	3000	1	0	
+206	DefaultFemaleModelID	DefaultFemaleModelID	3001	12889196855296	3001	1	0	
+207			6	25769803776	6	1	0	
+208			0.5	2147483648	0.5	1	0	
+209	WorldBossBoardMinRank	WorldBossBoardMinRank	50	214748364800	50	1	0	
+210	ChapterFightPro	ChapterFightPro	0.850000024	3650722201	0.84999999986030161	0	0	
+211	WXShareDelayTime	WXShareDelayTime	2	8589934592	2	1	0	
+212	GuaJiShowTipInterval	GuaJiShowTipInterval	10	42949672960	10	1	1	18525
+213	HeroRollbackCostCurrencyType	HeroRollbackCostCurrencyType	3	12884901888	3	1	0	
+214	HeroRollbackCostCurrencyCnt	HeroRollbackCostCurrencyCnt	100	429496729600	100	1	0	
+215	DefaultClothFashionID	DefaultClothFashionID	100100	429926226329600	100100	1	1	11257
+216	LeftStmaMaxCnt	LeftStmaMaxCnt	30	128849018880	30	1	2	46354|46357
+217	BuyLeftStmaPrice	BuyLeftStmaPrice	60	257698037760	60	1	2	46354
+222			100101	429930521296896	100101	1	0	
+223	HeroMaxDiffLv	HeroMaxDiffLv	10	42949672960	10	1	3	19041|36975|36998
+224	MaxShieldProportion	MaxShieldProportion	0.300000012	1288490188	0.29999999981373549	0	0	
+225	AttackAndDefenseRatio	AttackAndDefenseRatio	2	8589934592	2	1	0	
+226	DefenseRatio	DefenseRatio	10000	42949672960000	10000	1	0	
+227	ParamCritAtkRatio	ParamCritAtkRatio	25000	107374182400000	25000	1	0	
+228	InitialCritAtkRatio	InitialCritAtkRatio	0.5	2147483648	0.5	1	2	22034|22035
+229	GoldDropConversionCnt	GoldDropConversionCnt	6000	25769803776000	6000	1	0	
+230	BattleGoldAnimTime	BattleGoldAnimTime	0.699999988	3006477107	0.69999999995343387	0	0	
+231			702047	3015268905254912	702047	1	0	
+232	GuaJiQuickBootyTime	GuaJiQuickBootyTime	14400	61847529062400	14400	1	0	
+233	GuaJiFirstBootyTime	GuaJiFirstBootyTime	3600	15461882265600	3600	1	0	
+234	GuaJiQuickDailyMaxCnt	GuaJiQuickDailyMaxCnt	3	12884901888	3	1	2	15303|49163
+235	GongMingNeedMinLv	GongMingNeedMinLv	30	128849018880	30	1	2	19041|36975
+236	ActivateAllMonthCardBootyID	ActivateAllMonthCardBootyID	900001	3865474861367296	900001	1	0	
+237	NewRoleMailID	NewRoleMailID	1	4294967296	1	1	0	
+238	HeroMaxLevel	HeroMaxLevel	5	21474836480	5	1	1	5067
+239	PayDrawCardPoolID	PayDrawCardPoolID	400	1717986918400	400	1	6	5629|5645|46506|46508|46550
+240	ShieldHeroEnterSoundGuideID	ShieldHeroEnterSoundGuideID	2	8589934592	2	1	1	1340
+241	BossDropItemDelayShowTime	BossDropItemDelayShowTime	0.5	2147483648	0.5	1	0	
+242	PickUpDropItemDelayTime	PickUpDropItemDelayTime	1	4294967296	1	1	1	19127
+243	BossEnterClearAllMonsterDelayTime	BossEnterClearAllMonsterDelayTime	0.699999988	3006477107	0.69999999995343387	0	0	
+244	BossEnterClearAllMonsterAddBuffId	BossEnterClearAllMonsterAddBuffId	1032	4432406249472	1032	1	0	
+245	DailyReportChatCnt	DailyReportChatCnt	999	4290672328704	999	1	0	
+246	StopReplenishMonsterCnt	StopReplenishMonsterCnt	200	858993459200	200	1	0	
+247	HeroScoreExchangeNeed	HeroScoreExchangeNeed	100	429496729600	100	1	1	46505
+248	HeroReliveDelayPlayAnim	HeroReliveDelayPlayAnim	0.5	2147483648	0.5	1	1	1205
+249	DropGoldWaitFlyTime	DropGoldWaitFlyTime	1.29999995	5583457484	1.2999999998137355	0	1	19119
+250	DropGoldNumStandard	DropGoldNumStandard	4	17179869184	4	1	1	19119
+251	AudioLv2_1	AudioLv2_1	0.439999998	1889785610	0.43999999994412065	0	0	
+252	AudioLv3_1	AudioLv3_1	0.419999987	1803886264	0.41999999992549419	0	0	
+253	AudioLv3_2	AudioLv3_2	0.600000024	2576980377	0.59999999986030161	0	0	
+254	AudioLv4_1	AudioLv4_1	0.400000006	1717986918	0.39999999990686774	0	0	
+255	AudioLv4_2	AudioLv4_2	0.550000012	2362232012	0.54999999981373549	0	0	
+256	AudioLv4_3	AudioLv4_3	0.800000012	3435973836	0.79999999981373549	0	1	1707
+257	AudioLv4_bgm	AudioLv4_bgm	0.5	2147483648	0.5	1	1	1707
+258	ClimbTowerFightPressingMul	ClimbTowerFightPressingMul	1.5	6442450944	1.5	1	1	4417
+259			0	0	0	1	0	
+260	ReportChatCoolDownCD	ReportChatCoolDownCD	30	128849018880	30	1	1	2278
+262	HeroDecomposeRedNeedNum	HeroDecomposeRedNeedNum	20	85899345920	20	1	1	18874
+263	FaBaoPayDrawCardPoolID	FaBaoPayDrawCardPoolID	1200	5153960755200	1200	1	5	5628|6787|34397|34446|34448
+264	PVPBattleDoubleSpeed	PVPBattleDoubleSpeed	1.29999995	5583457484	1.2999999998137355	0	1	2020
+265	PVPBattleTripleSpeed	PVPBattleTripleSpeed	1.79999995	7730941132	1.7999999998137355	0	1	2020
+266	PVPBattleSingleSpeed	PVPBattleSingleSpeed	0.899999976	3865470566	0.89999999990686774	0	1	2020
+267	MonopolyActMainUIModelID	MonopolyActMainUIModelID	1000007	4294997360771072	1000007	1	1	52575
+268	MonopolyActMainUIExtraOneModelID	MonopolyActMainUIExtraOneModelID	1000009	4295005950705664	1000009	1	1	52575
+269	MonopolyActMainUIExtraTwoModelID	MonopolyActMainUIExtraTwoModelID	1000010	4295010245672960	1000010	1	1	52575
+270	HeroBiographyBookModelID	HeroBiographyBookModelID	1000012	4295018835607552	1000012	1	1	36787
+271			106	455266533376	106	1	0	
+272	SportsReachStandardRechargeActJumpID	SportsReachStandardRechargeActJumpID	210	901943132160	210	1	1	54770
+273	MiniGameAudioRate	MiniGameAudioRate	1.29999995	5583457484	1.2999999998137355	0	1	1735
+274	BattleTeamEmojiPlayTimes	BattleTeamEmojiPlayTimes	3	12884901888	3	1	1	28362
+275	ActivityTipsCurBindType	ActivityTipsCurBindType	163	700079669248	163	1	0	
+276	HeroMinStartAddHuYouStart	HeroMinStartAddHuYouStart	16	68719476736	16	1	3	5075|18939|37434
+277	HeroHuYouEffectMinStar	HeroHuYouEffectMinStar	21	90194313216	21	1	9	5072|5073|18939|19035|19036|31425|37434|38297|44140
+278	VnAccumulativeGameTips	VnAccumulativeGameTips	0	0	0	1	1	5608
+279	VnFinishTurorialLevelID	VnFinishTurorialLevelID	100101	429930521296896	100101	1	1	2099
+280	NoWarSoulEquipJumpID	NoWarSoulEquipJumpID	26600	114246130073600	26600	1	1	50135
+281	ThaRoleNameMaxLen	ThaRoleNameMaxLen	60	257698037760	60	1	0	
+282	FaBaoPayDrawCardSuperPoolID	FaBaoPayDrawCardSuperPoolID	1300	5583457484800	1300	1	2	6788|34398
+283	GuideAutoSkipCheckTime	GuideAutoSkipCheckTime	5	21474836480	5	1	0	
+284	WeaponSoulDrawAtlasModelID	WeaponSoulDrawAtlasModelID	1000086	4295336663187456	1000086	1	1	37182
+285			0	0	0	1	0	
+286			0	0	0	1	0	
+287	CollectionRoomMainPageModelID	CollectionRoomMainPageModelID	1000220	4295912188805120	1000220	1	1	30081
+288	ZongShiBootyID	ZongShiBootyID	20006	85925115723776	20006	1	0	
+289	HeroFullStar	HeroFullStar	21	90194313216	21	1	0	
+290	FlyBackDamageTipsSpeedRate	FlyBackDamageTipsSpeedRate	6	25769803776	6	1	1	28623
+291	ChineseHorrorLimtLevelID	ChineseHorrorLimtLevelID	100303	430798104690688	100303	1	1	41139
+292	HeroHuYouKingFireShowNeedNum	HeroHuYouKingFireShowNeedNum	90	386547056640	90	1	2	18924|37457
+293	BattleChangeHeroSpeed	BattleChangeHeroSpeed	0.300000012	1288490188	0.29999999981373549	0	1	27888
+294	TeamPerinstallMaxPendantNum	TeamPerinstallMaxPendantNum	15	64424509440	15	1	1	44137
+295	LineEffectBulletNum	LineEffectBulletNum	40	171798691840	40	1	1	143
+296	VipScoreOverflowConvertItemID	VipScoreOverflowConvertItemID	99092	425596899295232	99092	1	0	
+297	FaBaoPayDrawCardJuePoolID	FaBaoPayDrawCardJuePoolID	1500	6442450944000	1500	1	4	6789|34399|34446|34448
+298	FisrtRechargeHideTime	FisrtRechargeHideTime	2592000	11132555231232000	2592000	1	1	41969
+299	AutoSelectNewWorldIdTime	AutoSelectNewWorldIdTime	180	773094113280	180	1	1	19433
+500	BattleVersion	BattleVersion	179	768799145984	179	1	1	1865
+501	BattleRetryNetPkgTimeout	BattleRetryNetPkgTimeout	3	12884901888	3	1	1	2028
+502	GameClientHeatBeatDurTime	GameClientHeatBeatDurTime	5	21474836480	5	1	0	
+503	GameClientHeatBeatRetryCount	GameClientHeatBeatRetryCount	2	8589934592	2	1	0	
+504	GameClientAutoReconnectCount	GameClientAutoReconnectCount	2	8589934592	2	1	1	19281
+505	GameClientMsgTimeout	GameClientMsgTimeout	5	21474836480	5	1	1	19282
+506	BattleMaxTime	BattleMaxTime	2400	10307921510400	2400	1	0	
+507	BattleFinRetryCount	BattleFinRetryCount	3	12884901888	3	1	1	2029
+508	BattleClientHeatBeatDurTime	BattleClientHeatBeatDurTime	3	12884901888	3	1	0	
+509	BattleMonsterMinSpeed	BattleMonsterMinSpeed	0.5	2147483648	0.5	1	0	
+510	BulletMaxFlyHeight	BulletMaxFlyHeight	20	85899345920	20	1	0	
+511	FightStageCameraChgTime	FightStageCameraChgTime	2	8589934592	2	1	3	2187|2213|28064
+512	SwitchItemDurTime	SwitchItemDurTime	0.150000006	644245094	0.14999999990686774	0	1	975
+513	Match3DurTime	Match3DurTime	0.400000006	1717986918	0.39999999990686774	0	0	
+514	FillAndFallDurTime	FillAndFallDurTime	0.25	1073741824	0.25	1	1	1022
+515	GPSafeSkillGroupId	GPSafeSkillGroupId	10	42949672960	10	1	0	
+516	RandomSkillCntLimit	RandomSkillCntLimit	1	4294967296	1	1	0	
+517	RandomSkillConsumption	RandomSkillConsumption	10	42949672960	10	1	0	
+518	DelayCreateMonster	DelayCreateMonster	0.200000003	858993459	0.19999999995343387	0	0	
+519	DelayCreateMonsterScale	DelayCreateMonsterScale	0.300000012	1288490188	0.29999999981373549	0	0	
+520	OpenBoxDurTime	OpenBoxDurTime	0.5	2147483648	0.5	1	0	
+521	SkillCreateHeroDurTime	SkillCreateHeroDurTime	0.400000006	1717986918	0.39999999990686774	0	0	
+522	DelayShowNormalReulstUITime	DelayShowNormalReulstUITime	0.800000012	3435973836	0.79999999981373549	0	0	
+523	BossFinishDelayTime	BossFinishDelayTime	3	12884901888	3	1	0	
+524	MoveToBackStateSpeed	MoveToBackStateSpeed	1	4294967296	1	1	0	
+525	FinishBossDelayLearnSkill	FinishBossDelayLearnSkill	1	4294967296	1	1	0	
+526	ChangeRowStageShowTime	ChangeRowStageShowTime	1.5	6442450944	1.5	1	0	
+527	WaitLearnSaveSkillTime	WaitLearnSaveSkillTime	1	4294967296	1	1	0	
+528	RandomSkillAutoPlayBattle	RandomSkillAutoPlayBattle	60	257698037760	60	1	0	
+529	StartLevelPlayEffectTime	StartLevelPlayEffectTime	1.29999995	5583457484	1.2999999998137355	0	0	
+530	HeroFrostBuffID	HeroFrostBuffID	810101	3479357301456896	810101	1	0	
+531	HeroDamageFontID	HeroDamageFontID	1001	4299262263296	1001	1	0	
+532	HeroDotFontID	HeroDotFontID	1101	4728758992896	1101	1	0	
+533	HeroMissFontID	HeroMissFontID	1201	5158255722496	1201	1	0	
+534	BattleFrameRate	BattleFrameRate	60	257698037760	60	1	1	2075
+535	OutBattleFrameRate	OutBattleFrameRate	30	128849018880	30	1	3	2078|28247|43797
+536	H5OrMiniFrameRate	H5OrMiniFrameRate	30	128849018880	30	1	1	2076
+537	OutH5OrMiniFrameRate	OutH5OrMiniFrameRate	30	128849018880	30	1	1	2077
+538	IntraOfficeStepConversion	IntraOfficeStepConversion	250	1073741824000	250	1	0	
+539	WaitLearnGamePlaykillTime	WaitLearnGamePlaykillTime	3	12884901888	3	1	0	
+540	WaitCommonSkillTime	WaitCommonSkillTime	1	4294967296	1	1	0	
+541	CaptainBuff	CaptainBuff	100	429496729600	100	1	0	
+542	SelectHeroInterval	SelectHeroInterval	0	0	0	1	0	
+543	OneFrameMaxCreateNum	OneFrameMaxCreateNum	100	429496729600	100	1	0	
+544	UpgradeHeroInterval	UpgradeHeroInterval	0	0	0	1	0	
+545			100	429496729600	100	1	0	
+546			100	429496729600	100	1	0	
+547	PaintedEggshellDropItemID	PaintedEggshellDropItemID	3001	12889196855296	3001	1	0	
+548	FeatherDropItemID	FeatherDropItemID	3002	12893491822592	3002	1	0	
+549	ExtraFeatherDropItemID	ExtraFeatherDropItemID	3003	12897786789888	3003	1	0	
+550	ReliveGoodsId	ReliveGoodsId	31002	133152576110592	31002	1	2	27823|35998
+551	DailyChallengeSkillGroupID	DailyChallengeSkillGroupID	10001	42953967927296	10001	1	0	
+552	DailyBattleOfflineCnt	DailyBattleOfflineCnt	5	21474836480	5	1	0	
+553			9999	42945377992704	9999	1	0	
+554	GeDangLimit	GeDangLimit	0.699999988	3006477107	0.69999999995343387	0	0	
+555	AddDamageMaxLimit	AddDamageMaxLimit	1.5	6442450944	1.5	1	0	
+556	AddDamageMinLimit	AddDamageMinLimit	0.5	2147483648	0.5	1	0	
+557	AddDamageK	AddDamageK	1	4294967296	1	1	0	
+558	SlaveTeamChangeBaseTime	SlaveTeamChangeBaseTime	60	257698037760	60	1	0	
+559	ProfoundMeaningLv2JumpId	ProfoundMeaningLv2JumpId	8	34359738368	8	1	1	28621
+560	ProfoundMeaningLv3JumpId	ProfoundMeaningLv3JumpId	9	38654705664	9	1	0	
+561	PvpJueFaBaoShowTime	PvpJueFaBaoShowTime	2	8589934592	2	1	0	
+562	ProfoundMeaningLv1JumpId	ProfoundMeaningLv1JumpId	10	42949672960	10	1	0	
+563	BossDisplayMaxHpCount	BossDisplayMaxHpCount	20	85899345920	20	1	0	
+564	Attr94MinValue	Attr94MinValue	-0.899999976	-3865470566	-0.89999999990686774	0	0	
+565	Attr95MinValue	Attr95MinValue	-0.899999976	-3865470566	-0.89999999990686774	0	0	
+566	DoorDelayTime	DoorDelayTime	1	4294967296	1	1	0	

@@ -1,0 +1,5 @@
+Row	ProfessionID	Name	SeasonAttrID	SeasonAttrList.0.DataType	SeasonAttrList.0.AddType	SeasonAttrList.0.Value	SeasonAttrList.1.DataType	SeasonAttrList.1.AddType	SeasonAttrList.1.Value	SeasonProfAttrList.0.SeasonProf	SeasonProfAttrList.0.DataType	SeasonProfAttrList.0.AddType	SeasonProfAttrList.0.Value	SeasonProfAttrList.1.SeasonProf	SeasonProfAttrList.1.DataType	SeasonProfAttrList.1.AddType	SeasonProfAttrList.1.Value	SeasonProfAttrList.2.SeasonProf	SeasonProfAttrList.2.DataType	SeasonProfAttrList.2.AddType	SeasonProfAttrList.2.Value	SeasonProfAttrList.3.SeasonProf	SeasonProfAttrList.3.DataType	SeasonProfAttrList.3.AddType	SeasonProfAttrList.3.Value
+1	1	青龍	63	1067	1	0.0500000007	0	0	0	2	9	1	0.5	2	10	1	0.5	0	0	0	0	0	0	0	0
+2	2	白虎	64	1068	1	0.0500000007	0	0	0	3	9	1	0.5	3	10	1	0.5	0	0	0	0	0	0	0	0
+3	3	朱雀	65	1069	1	0.0500000007	0	0	0	4	9	1	0.5	4	10	1	0.5	0	0	0	0	0	0	0	0
+4	4	玄武	66	1070	1	0.0500000007	0	0	0	1	9	1	0.5	1	10	1	0.5	0	0	0	0	0	0	0	0

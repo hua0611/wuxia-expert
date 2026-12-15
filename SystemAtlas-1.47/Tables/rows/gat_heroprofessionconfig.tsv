@@ -1,0 +1,6 @@
+Row	ProfessionID	ProfessionName	SingleUpStarItemId	AllUpStarItemId	ProfessionAttr.0.DataType	ProfessionAttr.0.AddType	ProfessionAttr.0.Value	ProfessionAttr.1.DataType	ProfessionAttr.1.AddType	ProfessionAttr.1.Value	ProfessionAttr.2.DataType	ProfessionAttr.2.AddType	ProfessionAttr.2.Value	SeasonAttrList.0.DataType	SeasonAttrList.0.AddType	SeasonAttrList.0.Value	SeasonAttrList.1.DataType	SeasonAttrList.1.AddType	SeasonAttrList.1.Value	SeasonAttrList.2.DataType	SeasonAttrList.2.AddType	SeasonAttrList.2.Value
+1	1	力	21002	21057	2	3	0.5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+2	2	氣	21013	21057	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+3	3	醫	21035	21057	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+4	4	劍	21046	21057	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+5	5	技	21024	21057	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0

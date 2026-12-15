@@ -1,0 +1,9 @@
+Row	TargetGroupID	TargetID	BladeNum	RotateType	RotateSpeed	RotateAccIntervalTime	RotateAcc
+1	1	1	0	3	95	0	0
+2	1	2	0	3	95	0	0
+3	1	3	0	3	95	0	0
+4	1	4	0	3	95	0	0
+5	1	5	0	3	95	0	0
+6	1	6	0	3	95	0	0
+7	2	7	3	3	90	0	0
+8	3	9	3	3	120	0	0

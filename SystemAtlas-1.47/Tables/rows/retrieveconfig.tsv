@@ -1,0 +1,14 @@
+Row	ID	ResetType	SortID	SysOpenID	SystemName	CostCfgList.0.Type	CostCfgList.0.MoneyType	CostCfgList.0.CostNum	CostCfgList.0.Rate	CostCfgList.1.Type	CostCfgList.1.MoneyType	CostCfgList.1.CostNum	CostCfgList.1.Rate	BootyID
+1	1	1	1	301	日常任务	1	0	0	0.75	2	3	50	1	0
+2	2	1	2	104	镖局请令	1	0	0	0.75	2	3	50	1	0
+3	3	1	3	105	云天福地	1	0	0	0.75	2	3	50	1	0
+4	4	1	4	122	试刀大会	1	0	0	0.75	2	3	50	1	0
+5	5	1	5	101	冠绝一战	1	0	0	0.75	2	3	50	1	0
+6	6	1	11	108	首领入侵	0	0	0	0	2	3	50	1	15106
+7	7	1	9	738		0	0	0	0	2	3	50	1	15107
+8	8	1	6	107	四时演武	0	0	0	0	2	3	50	1	15108
+9	9	1	10	738		0	0	0	0	2	3	50	1	15109
+10	10	1	7	793	剑荡八荒	0	0	0	0	2	3	50	1	15110
+11	11	1	8	804	天下会武	0	0	0	0	2	3	50	1	15111
+12	12	1	12	900	赛季奇遇	0	0	0	0	2	3	50	1	15112
+13	13	3	13	943	古宝	0	0	0	0	2	3	50	1	15113

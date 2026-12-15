@@ -1,0 +1,4 @@
+Row	SoulFormationID	SoulFormationName	ModelID	ModelScale	PosX	PosY	SmallIconCount	ShowType	MaxStar	FragmentID	Quality	LevelEffectID	StarEffectID	GetJumpID
+1	10001	猙	1000375	2.79999995	2	17	29	1	5	180005	4	0	0	335
+2	10002	奎牛	1000376	2.20000005	12	4	30	1	5	180006	5	0	0	0
+3	10003	青龍	1000377	1.89999998	-1.89999998	26	30	1	5	180007	6	0	0	0

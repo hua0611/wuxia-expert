@@ -1,0 +1,30 @@
+System	LevelOrHeroID	Quality	Star	CurrencyType	CurrencyName	Amount
+Equip	1	2	1	17	寒鐵石	3
+Equip	2	2	2	17	寒鐵石	4
+Equip	3	3	1	17	寒鐵石	8
+Equip	4	3	2	17	寒鐵石	9
+Equip	5	3	3	17	寒鐵石	11
+Equip	6	4	1	17	寒鐵石	12
+Equip	7	4	2	17	寒鐵石	13
+Equip	8	4	3	17	寒鐵石	14
+Equip	9	4	4	17	寒鐵石	16
+Equip	10	5	1	17	寒鐵石	31
+Equip	11	5	2	17	寒鐵石	35
+Equip	12	5	3	17	寒鐵石	38
+Equip	13	5	4	17	寒鐵石	42
+Equip	14	5	5	17	寒鐵石	46
+Equip	15	6	1	17	寒鐵石	76
+Equip	16	6	2	17	寒鐵石	81
+Equip	17	6	3	17	寒鐵石	87
+Equip	18	6	4	17	寒鐵石	92
+Equip	19	6	5	17	寒鐵石	98
+Equip	20	7	1	17	寒鐵石	104
+Equip	21	7	2	17	寒鐵石	109
+Equip	22	7	3	17	寒鐵石	115
+Equip	23	7	4	17	寒鐵石	120
+Equip	24	7	5	17	寒鐵石	126
+Hero	1001		3	11	武道執念	15
+Hero	2001		3	11	武道執念	15
+Hero	3001		3	11	武道執念	15
+Hero	4001		3	11	武道執念	15
+Hero	5001		3	11	武道執念	15

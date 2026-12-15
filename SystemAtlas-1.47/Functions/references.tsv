@@ -1,0 +1,1392 @@
+Source	SourceRow	ID	Title	Field	JumpID	WayName	Key	HandlerID	Status
+AchieveBaseConfig	1	40101	累計登入天數達1天	JumpID	0				無跳轉
+AchieveBaseConfig	2	40102	累計登入天數達2天	JumpID	0				無跳轉
+AchieveBaseConfig	3	40103	累計登入天數達3天	JumpID	0				無跳轉
+AchieveBaseConfig	4	40104	累計登入天數達4天	JumpID	0				無跳轉
+AchieveBaseConfig	5	40105	累計登入天數達5天	JumpID	0				無跳轉
+AchieveBaseConfig	6	40106	累計登入天數達6天	JumpID	0				無跳轉
+AchieveBaseConfig	7	40107	累計登入天數達7天	JumpID	0				無跳轉
+AchieveBaseConfig	8	40108	累計登入天數達8天	JumpID	0				無跳轉
+AchieveBaseConfig	9	40109	累計登入天數達10天	JumpID	0				無跳轉
+AchieveBaseConfig	10	40110	累計登入天數達12天	JumpID	0				無跳轉
+AchieveBaseConfig	11	40111	累計登入天數達15天	JumpID	0				無跳轉
+AchieveBaseConfig	12	40112	累計登入天數達20天	JumpID	0				無跳轉
+AchieveBaseConfig	13	40113	累計登入天數達25天	JumpID	0				無跳轉
+AchieveBaseConfig	14	40114	累計登入天數達30天	JumpID	0				無跳轉
+AchieveBaseConfig	15	40115	累計登入天數達40天	JumpID	0				無跳轉
+AchieveBaseConfig	16	40116	累計登入天數達50天	JumpID	0				無跳轉
+AchieveBaseConfig	17	40117	累計登入天數達60天	JumpID	0				無跳轉
+AchieveBaseConfig	18	40118	累計登入天數達80天	JumpID	0				無跳轉
+AchieveBaseConfig	19	40119	累計登入天數達100天	JumpID	0				無跳轉
+AchieveBaseConfig	20	40120	累計登入天數達130天	JumpID	0				無跳轉
+AchieveBaseConfig	21	40121	累計登入天數達160天	JumpID	0				無跳轉
+AchieveBaseConfig	22	40122	累計登入天數達200天	JumpID	0				無跳轉
+AchieveBaseConfig	23	40123	累計登入天數達250天	JumpID	0				無跳轉
+AchieveBaseConfig	24	40124	累計登入天數達300天	JumpID	0				無跳轉
+AchieveBaseConfig	25	40201	閱歷等級達到5級	JumpID	0				無跳轉
+AchieveBaseConfig	26	40202	閱歷等級達到10級	JumpID	0				無跳轉
+AchieveBaseConfig	27	40203	閱歷等級達到15級	JumpID	0				無跳轉
+AchieveBaseConfig	28	40204	閱歷等級達到20級	JumpID	0				無跳轉
+AchieveBaseConfig	29	40205	閱歷等級達到25級	JumpID	0				無跳轉
+AchieveBaseConfig	30	40206	閱歷等級達到30級	JumpID	0				無跳轉
+AchieveBaseConfig	31	40207	閱歷等級達到35級	JumpID	0				無跳轉
+AchieveBaseConfig	32	40208	閱歷等級達到40級	JumpID	0				無跳轉
+AchieveBaseConfig	33	40209	閱歷等級達到45級	JumpID	0				無跳轉
+AchieveBaseConfig	34	40210	閱歷等級達到50級	JumpID	0				無跳轉
+AchieveBaseConfig	35	40211	閱歷等級達到55級	JumpID	0				無跳轉
+AchieveBaseConfig	36	40212	閱歷等級達到60級	JumpID	0				無跳轉
+AchieveBaseConfig	37	40213	閱歷等級達到65級	JumpID	0				無跳轉
+AchieveBaseConfig	38	40214	閱歷等級達到70級	JumpID	0				無跳轉
+AchieveBaseConfig	39	40215	閱歷等級達到75級	JumpID	0				無跳轉
+AchieveBaseConfig	40	40216	閱歷等級達到80級	JumpID	0				無跳轉
+AchieveBaseConfig	41	40217	閱歷等級達到85級	JumpID	0				無跳轉
+AchieveBaseConfig	42	40218	閱歷等級達到90級	JumpID	0				無跳轉
+AchieveBaseConfig	43	40219	閱歷等級達到95級	JumpID	0				無跳轉
+AchieveBaseConfig	44	40220	閱歷等級達到100級	JumpID	0				無跳轉
+AchieveBaseConfig	45	40221	閱歷等級達到105級	JumpID	0				無跳轉
+AchieveBaseConfig	46	40222	閱歷等級達到110級	JumpID	0				無跳轉
+AchieveBaseConfig	47	40223	閱歷等級達到115級	JumpID	0				無跳轉
+AchieveBaseConfig	48	40224	閱歷等級達到120級	JumpID	0				無跳轉
+AchieveBaseConfig	49	40301	通關第1章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	50	40302	通關第2章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	51	40303	通關第3章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	52	40304	通關第4章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	53	40305	通關第5章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	54	40306	通關第6章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	55	40307	通關第7章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	56	40308	通關第8章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	57	40309	通關第9章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	58	40310	通關第10章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	59	40311	通關第11章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	60	40312	通關第12章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	61	40313	通關第13章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	62	40314	通關第14章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	63	40315	通關第15章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	64	40316	通關第16章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	65	40317	通關第17章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	66	40318	通關第18章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	67	40319	通關第19章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	68	40320	通關第20章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	69	40321	通關第21章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	70	40322	通關第22章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	71	40323	通關第23章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	72	40324	通關第24章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	73	40325	通關第25章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	74	40326	通關第26章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	75	40327	通關第27章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	76	40328	通關第28章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	77	40329	通關第29章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	78	40330	通關第30章節	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	79	40401	獲得1個卓品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	80	40402	獲得2個卓品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	81	40403	獲得3個卓品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	82	40404	獲得5個卓品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	83	40405	獲得7個卓品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	84	40406	獲得9個卓品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	85	40407	獲得1個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	86	40408	獲得2個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	87	40409	獲得3個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	88	40410	獲得5個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	89	40411	獲得7個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	90	40412	獲得9個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	91	40413	獲得12個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	92	40414	獲得15個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	93	40415	獲得20個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	94	40416	獲得25個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	95	40417	獲得30個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	96	40418	獲得35個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	97	40419	獲得40個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	98	40420	獲得45個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	99	40421	獲得50個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	100	40422	獲得60個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	101	40423	獲得70個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	102	40424	獲得80個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	103	40425	獲得90個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	104	40426	獲得100個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	105	40427	獲得120個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	106	40428	獲得140個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	107	40429	獲得160個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	108	40430	獲得180個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	109	40431	獲得200個極品俠客	JumpID	110	招募	110	12018	已對應
+AchieveBaseConfig	110	40501	啟動10個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	111	40502	啟動20個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	112	40503	啟動30個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	113	40504	啟動50個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	114	40505	啟動100個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	115	40506	啟動150個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	116	40507	啟動200個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	117	40508	啟動250個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	118	40509	啟動300個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	119	40510	啟動350個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	120	40511	啟動400個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	121	40512	啟動450個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	122	40513	啟動500個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	123	40514	啟動550個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	124	40515	啟動600個天賦	JumpID	80	天賦	64	12016	已對應
+AchieveBaseConfig	125	40601	累計購買1次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	126	40602	累計購買5次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	127	40603	累計購買10次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	128	40604	累計購買15次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	129	40605	累計購買20次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	130	40606	累計購買25次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	131	40607	累計購買30次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	132	40608	累計購買35次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	133	40609	累計購買40次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	134	40610	累計購買45次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	135	40611	累計購買50次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	136	40612	累計購買55次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	137	40613	累計購買60次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	138	40614	累計購買65次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	139	40615	累計購買70次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	140	40616	累計購買75次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	141	40617	累計購買80次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	142	40618	累計購買85次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	143	40619	累計購買90次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	144	40620	累計購買95次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	145	40621	累計購買100次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	146	40622	累計購買110次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	147	40623	累計購買120次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	148	40624	累計購買130次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	149	40625	累計購買140次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	150	40626	累計購買150次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	151	40627	累計購買160次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	152	40628	累計購買180次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	153	40629	累計購買200次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	154	40630	累計購買250次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	155	40631	累計購買300次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	156	40632	累計購買350次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	157	40633	累計購買400次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	158	40634	累計購買450次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	159	40635	累計購買500次包子	JumpID	70	助戰	1	12004	已對應
+AchieveBaseConfig	160	40701	遊歷累計獲得1000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	161	40702	遊歷累計獲得10000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	162	40703	遊歷累計獲得20000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	163	40704	遊歷累計獲得30000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	164	40705	遊歷累計獲得50000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	165	40706	遊歷累計獲得80000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	166	40707	遊歷累計獲得110000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	167	40708	遊歷累計獲得140000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	168	40709	遊歷累計獲得170000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	169	40710	遊歷累計獲得200000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	170	40711	遊歷累計獲得230000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	171	40712	遊歷累計獲得260000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	172	40713	遊歷累計獲得290000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	173	40714	遊歷累計獲得320000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	174	40715	遊歷累計獲得350000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	175	40716	遊歷累計獲得380000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	176	40717	遊歷累計獲得410000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	177	40718	遊歷累計獲得440000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	178	40719	遊歷累計獲得470000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	179	40720	遊歷累計獲得500000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	180	40721	遊歷累計獲得530000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	181	40722	遊歷累計獲得600000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	182	40723	遊歷累計獲得800000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	183	40724	遊歷累計獲得1000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	184	40725	遊歷累計獲得1500000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	185	40726	遊歷累計獲得2000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	186	40727	遊歷累計獲得3000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	187	40728	遊歷累計獲得5000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	188	40729	遊歷累計獲得7000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	189	40730	遊歷累計獲得10000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	190	40731	遊歷累計獲得20000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	191	40732	遊歷累計獲得30000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	192	40733	遊歷累計獲得40000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	193	40734	遊歷累計獲得50000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	194	40735	遊歷累計獲得60000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	195	40736	遊歷累計獲得70000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	196	40737	遊歷累計獲得80000000銅錢	JumpID	100	遊歷	100	12012	已對應
+AchieveBaseConfig	197	40801	累計消耗100金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	198	40802	累計消耗500金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	199	40803	累計消耗1000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	200	40804	累計消耗1500金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	201	40805	累計消耗2000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	202	40806	累計消耗2500金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	203	40807	累計消耗3000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	204	40808	累計消耗3500金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	205	40809	累計消耗4000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	206	40810	累計消耗4500金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	207	40811	累計消耗5000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	208	40812	累計消耗5500金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	209	40813	累計消耗6000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	210	40814	累計消耗6500金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	211	40815	累計消耗7000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	212	40816	累計消耗7500金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	213	40817	累計消耗8000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	214	40818	累計消耗8500金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	215	40819	累計消耗9000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	216	40820	累計消耗10000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	217	40821	累計消耗12000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	218	40822	累計消耗14000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	219	40823	累計消耗16000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	220	40824	累計消耗18000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	221	40825	累計消耗20000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	222	40826	累計消耗25000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	223	40827	累計消耗30000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	224	40828	累計消耗35000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	225	40829	累計消耗40000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	226	40830	累計消耗45000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	227	40831	累計消耗50000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	228	40832	累計消耗60000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	229	40833	累計消耗70000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	230	40834	累計消耗80000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	231	40835	累計消耗90000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	232	40836	累計消耗100000金綠玉	JumpID	50	集市	1	12004	已對應
+AchieveBaseConfig	233	42101	章節關卡累計挑戰5次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	234	42102	章節關卡累計挑戰10次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	235	42103	章節關卡累計挑戰20次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	236	42104	章節關卡累計挑戰40次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	237	42105	章節關卡累計挑戰60次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	238	42106	章節關卡累計挑戰80次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	239	42107	章節關卡累計挑戰100次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	240	42108	章節關卡累計挑戰120次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	241	42109	章節關卡累計挑戰140次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	242	42110	章節關卡累計挑戰160次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	243	42111	章節關卡累計挑戰180次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	244	42112	章節關卡累計挑戰200次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	245	42113	章節關卡累計挑戰220次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	246	42114	章節關卡累計挑戰240次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	247	42115	章節關卡累計挑戰260次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	248	42116	章節關卡累計挑戰280次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	249	42117	章節關卡累計挑戰300次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	250	42118	章節關卡累計挑戰320次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	251	42119	章節關卡累計挑戰340次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	252	42120	章節關卡累計挑戰360次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	253	42121	章節關卡累計挑戰380次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	254	42122	章節關卡累計挑戰400次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	255	42123	章節關卡累計挑戰450次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	256	42124	章節關卡累計挑戰500次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	257	42125	章節關卡累計挑戰550次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	258	42126	章節關卡累計挑戰600次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	259	42127	章節關卡累計挑戰650次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	260	42128	章節關卡累計挑戰700次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	261	42129	章節關卡累計挑戰750次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	262	42130	章節關卡累計挑戰800次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	263	42131	章節關卡累計挑戰850次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	264	42132	章節關卡累計挑戰900次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	265	42133	章節關卡累計挑戰950次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	266	42134	章節關卡累計挑戰1000次	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	267	42301	主線關卡中擊殺1個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	268	42302	主線關卡中擊殺5個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	269	42303	主線關卡中擊殺10個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	270	42304	主線關卡中擊殺20個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	271	42305	主線關卡中擊殺30個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	272	42306	主線關卡中擊殺50個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	273	42307	主線關卡中擊殺100個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	274	42308	主線關卡中擊殺150個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	275	42309	主線關卡中擊殺200個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	276	42310	主線關卡中擊殺250個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	277	42311	主線關卡中擊殺300個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	278	42312	主線關卡中擊殺350個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	279	42313	主線關卡中擊殺400個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	280	42314	主線關卡中擊殺450個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	281	42315	主線關卡中擊殺500個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	282	42316	主線關卡中擊殺550個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	283	42317	主線關卡中擊殺600個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	284	42318	主線關卡中擊殺650個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	285	42319	主線關卡中擊殺700個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	286	42320	主線關卡中擊殺750個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	287	42321	主線關卡中擊殺800個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	288	42322	主線關卡中擊殺850個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	289	42323	主線關卡中擊殺900個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	290	42324	主線關卡中擊殺950個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	291	42325	主線關卡中擊殺1000個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	292	42326	主線關卡中擊殺1100個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	293	42327	主線關卡中擊殺1200個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	294	42328	主線關卡中擊殺1300個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	295	42329	主線關卡中擊殺1400個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	296	42330	主線關卡中擊殺1500個首領	JumpID	2	主線挑戰	2	12005	已對應
+AchieveBaseConfig	297	43101	好友總數達到5個	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	298	43102	好友總數達到10個	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	299	43103	好友總數達到20個	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	300	43104	好友總數達到50個	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	301	43105	好友總數達到80個	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	302	43201	贈送好友1次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	303	43202	贈送好友5次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	304	43203	贈送好友10次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	305	43204	贈送好友20次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	306	43205	贈送好友50次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	307	43206	贈送好友100次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	308	43207	贈送好友150次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	309	43208	贈送好友200次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	310	43209	贈送好友300次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	311	43210	贈送好友500次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	312	43211	贈送好友700次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	313	43212	贈送好友900次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	314	43213	贈送好友1100次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	315	43214	贈送好友1300次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	316	43215	贈送好友1500次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	317	43216	贈送好友1750次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	318	43217	贈送好友2000次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	319	43218	贈送好友2250次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	320	43219	贈送好友2500次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	321	43301	累計領取1次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	322	43302	累計領取5次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	323	43303	累計領取10次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	324	43304	累計領取20次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	325	43305	累計領取50次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	326	43306	累計領取100次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	327	43307	累計領取150次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	328	43308	累計領取200次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	329	43309	累計領取300次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	330	43310	累計領取500次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	331	43311	累計領取700次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	332	43312	累計領取900次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	333	43313	累計領取1100次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	334	43314	累計領取1300次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	335	43315	累計領取1500次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	336	43316	累計領取1750次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	337	43317	累計領取2000次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	338	43318	累計領取2250次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	339	43319	累計領取2500次友情值	JumpID	90	好友	90	12011	已對應
+AchieveBaseConfig	340	43401	世界頻道發言1次	JumpID	154				找不到途徑
+AchieveBaseConfig	341	43402	世界頻道發言50次	JumpID	154				找不到途徑
+AchieveBaseConfig	342	43403	世界頻道發言100次	JumpID	154				找不到途徑
+AchieveBaseConfig	343	43404	世界頻道發言300次	JumpID	154				找不到途徑
+AchieveBaseConfig	344	43405	世界頻道發言500次	JumpID	154				找不到途徑
+AchieveBaseConfig	345	43406	世界頻道發言1000次	JumpID	154				找不到途徑
+StrengthenWaysConfig	1	1	俠客招募	JumpID	110	招募	110	12018	已對應
+StrengthenWaysConfig	2	2	俠客培養	JumpID	3	英雄介面	3	12006	已對應
+StrengthenWaysConfig	3	3	助戰培養	JumpID	70	助戰	1	12004	已對應
+StrengthenWaysConfig	4	1	賽季裝備	JumpID	353	賽季裝備	353	12097	已對應
+StrengthenWaysConfig	5	2	賽季閱歷	JumpID	356	賽季閱歷	356	12100	已對應
+ModTaskConfig	1	100011	漁夫等級達到4級	JumpID	0				無跳轉
+ModTaskConfig	2	100012	漁具總強化等級達到5級	JumpID	0				無跳轉
+ModTaskConfig	3	100013	購買魚餌400次	JumpID	0				無跳轉
+ModTaskConfig	4	100014	漁夫等級達到8級	JumpID	0				無跳轉
+ModTaskConfig	5	100015	漁具總強化等級達到15級	JumpID	0				無跳轉
+ModTaskConfig	6	100016	購買魚餌1200次	JumpID	0				無跳轉
+ModTaskConfig	7	100017	漁夫等級達到12級	JumpID	0				無跳轉
+ModTaskConfig	8	100018	漁具總強化等級達到24級	JumpID	0				無跳轉
+ModTaskConfig	9	100050	總分\n5000	JumpID	0				無跳轉
+ModTaskConfig	10	100051	總分\n1萬	JumpID	0				無跳轉
+ModTaskConfig	11	100052	總分\n2.5萬	JumpID	0				無跳轉
+ModTaskConfig	12	100053	總分\n3.8萬	JumpID	0				無跳轉
+ModTaskConfig	13	100054	總分\n5萬	JumpID	0				無跳轉
+ModTaskConfig	14	100055	總分\n10萬	JumpID	0				無跳轉
+ModTaskConfig	15	100056	總分\n15萬	JumpID	0				無跳轉
+ModTaskConfig	16	100057	總分\n20萬	JumpID	0				無跳轉
+ModTaskConfig	17	100058	總分\n25萬	JumpID	0				無跳轉
+ModTaskConfig	18	100059	總分\n30萬	JumpID	0				無跳轉
+ModTaskConfig	19	100060	總分\n35萬	JumpID	0				無跳轉
+ModTaskConfig	20	100061	總分\n40萬	JumpID	0				無跳轉
+ModTaskConfig	21	100062	總分\n45萬	JumpID	0				無跳轉
+ModTaskConfig	22	100063	總分\n50萬	JumpID	0				無跳轉
+ModTaskConfig	23	110001	漁歌碼頭購買1次魚餌	JumpID	0				無跳轉
+ModTaskConfig	24	110002	成功釣起10條魚	JumpID	0				無跳轉
+ModTaskConfig	25	110003	獲得5條中型魚	JumpID	0				無跳轉
+ModTaskConfig	26	110004	獲得1條卓品魚	JumpID	0				無跳轉
+ModTaskConfig	27	110005	獲得1條珍貴魚類	JumpID	0				無跳轉
+ModTaskConfig	28	110006	獲得一條長度為藍色的魚	JumpID	0				無跳轉
+ModTaskConfig	29	110007	獲得3條大型魚	JumpID	0				無跳轉
+ModTaskConfig	30	110008	獲得2條水中生物	JumpID	0				無跳轉
+ModTaskConfig	31	11001	每日參與1次劍蕩八荒	JumpID	0				無跳轉
+ModTaskConfig	32	11002	每日參與3次劍蕩八荒	JumpID	0				無跳轉
+ModTaskConfig	33	11003	每日參與5次劍蕩八荒	JumpID	0				無跳轉
+ModTaskConfig	34	12001	達到初露鋒芒段位	JumpID	0				無跳轉
+ModTaskConfig	35	12002	達到江湖新秀段位	JumpID	0				無跳轉
+ModTaskConfig	36	12003	達到武林高手段位	JumpID	0				無跳轉
+ModTaskConfig	37	12004	達到蓋世宗師段位	JumpID	0				無跳轉
+ModTaskConfig	38	2001	每日登錄	JumpID	0				無跳轉
+ModTaskConfig	39	2002	完成1次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	40	2003	完成3次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	41	2004	完成1次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	42	2005	完成100次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	43	2100	鐵砧等級達到2級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	44	2101	鐵砧等級達到3級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	45	2102	鐵砧等級達到4級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	46	2103	鐵砧等級達到5級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	47	2104	鐵砧等級達到6級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	48	2105	鐵砧等級達到7級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	49	2106	鐵砧等級達到8級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	50	2107	鐵砧等級達到9級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	51	2108	鐵砧等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	52	2109	鐵砧等級達到11級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	53	2110	鐵砧等級達到12級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	54	2111	鐵砧等級達到13級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	55	2112	鐵砧等級達到14級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	56	2113	鐵砧等級達到15級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	57	2200	鍛造等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	58	2201	鍛造等級達到20級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	59	2202	鍛造等級達到30級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	60	2203	鍛造等級達到40級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	61	2204	鍛造等級達到50級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	62	2205	鍛造等級達到60級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	63	2206	鍛造等級達到70級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	64	2207	鍛造等級達到80級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	65	2208	鍛造等級達到90級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	66	2209	鍛造等級達到100級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	67	2210	鍛造等級達到110級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	68	2211	鍛造等級達到120級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	69	2212	鍛造等級達到130級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	70	2213	鍛造等級達到140級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	71	2214	鍛造等級達到150級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	72	2215	鍛造等級達到160級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	73	2216	鍛造等級達到170級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	74	2217	鍛造等級達到180級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	75	2218	鍛造等級達到190級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	76	2219	鍛造等級達到200級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	77	2400	通關奇遇章節第3章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	78	2401	通關奇遇章節第6章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	79	2402	通關奇遇章節第9章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	80	2403	通關奇遇章節第12章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	81	2404	通關奇遇章節第15章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	82	2405	通關奇遇章節第18章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	83	2406	通關奇遇章節第21章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	84	2407	通關奇遇章節第24章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	85	2408	通關奇遇章節第27章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	86	2409	通關奇遇章節第30章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	87	5001	無名小輩Ⅱ	JumpID	0				無跳轉
+ModTaskConfig	88	5002	江湖遊俠Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	89	5003	武林豪傑Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	90	5004	武道宗師Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	91	5005	泰山北斗Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	92	5006	絕世至尊Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	93	12001	每日登錄	JumpID	0				無跳轉
+ModTaskConfig	94	12002	完成1次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	95	12003	完成3次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	96	12004	完成1次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	97	12005	完成100次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	98	12100	鐵砧等級達到2級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	99	12101	鐵砧等級達到3級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	100	12102	鐵砧等級達到4級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	101	12103	鐵砧等級達到5級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	102	12104	鐵砧等級達到6級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	103	12105	鐵砧等級達到7級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	104	12106	鐵砧等級達到8級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	105	12107	鐵砧等級達到9級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	106	12108	鐵砧等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	107	12109	鐵砧等級達到11級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	108	12110	鐵砧等級達到12級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	109	12111	鐵砧等級達到13級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	110	12112	鐵砧等級達到14級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	111	12113	鐵砧等級達到15級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	112	12200	鍛造等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	113	12201	鍛造等級達到20級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	114	12202	鍛造等級達到30級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	115	12203	鍛造等級達到40級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	116	12204	鍛造等級達到50級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	117	12205	鍛造等級達到60級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	118	12206	鍛造等級達到70級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	119	12207	鍛造等級達到80級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	120	12208	鍛造等級達到90級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	121	12209	鍛造等級達到100級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	122	12210	鍛造等級達到110級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	123	12211	鍛造等級達到120級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	124	12212	鍛造等級達到130級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	125	12213	鍛造等級達到140級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	126	12214	鍛造等級達到150級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	127	12215	鍛造等級達到160級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	128	12216	鍛造等級達到170級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	129	12217	鍛造等級達到180級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	130	12218	鍛造等級達到190級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	131	12219	鍛造等級達到200級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	132	12400	通關奇遇章節第3章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	133	12401	通關奇遇章節第6章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	134	12402	通關奇遇章節第9章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	135	12403	通關奇遇章節第12章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	136	12404	通關奇遇章節第15章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	137	12405	通關奇遇章節第18章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	138	12406	通關奇遇章節第21章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	139	12407	通關奇遇章節第24章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	140	12408	通關奇遇章節第27章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	141	12409	通關奇遇章節第30章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	142	15001	無名小輩Ⅱ	JumpID	0				無跳轉
+ModTaskConfig	143	15002	江湖遊俠Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	144	15003	武林豪傑Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	145	15004	武道宗師Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	146	15005	泰山北斗Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	147	15006	絕世至尊Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	148	22001	每日登錄	JumpID	0				無跳轉
+ModTaskConfig	149	22002	完成1次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	150	22003	完成3次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	151	22004	完成1次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	152	22005	完成100次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	153	22100	鐵砧等級達到2級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	154	22101	鐵砧等級達到3級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	155	22102	鐵砧等級達到4級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	156	22103	鐵砧等級達到5級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	157	22104	鐵砧等級達到6級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	158	22105	鐵砧等級達到7級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	159	22106	鐵砧等級達到8級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	160	22107	鐵砧等級達到9級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	161	22108	鐵砧等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	162	22109	鐵砧等級達到11級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	163	22110	鐵砧等級達到12級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	164	22111	鐵砧等級達到13級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	165	22112	鐵砧等級達到14級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	166	22113	鐵砧等級達到15級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	167	22200	鍛造等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	168	22201	鍛造等級達到20級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	169	22202	鍛造等級達到30級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	170	22203	鍛造等級達到40級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	171	22204	鍛造等級達到50級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	172	22205	鍛造等級達到60級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	173	22206	鍛造等級達到70級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	174	22207	鍛造等級達到80級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	175	22208	鍛造等級達到90級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	176	22209	鍛造等級達到100級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	177	22210	鍛造等級達到110級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	178	22211	鍛造等級達到120級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	179	22212	鍛造等級達到130級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	180	22213	鍛造等級達到140級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	181	22214	鍛造等級達到150級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	182	22215	鍛造等級達到160級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	183	22216	鍛造等級達到170級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	184	22217	鍛造等級達到180級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	185	22218	鍛造等級達到190級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	186	22219	鍛造等級達到200級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	187	22400	通關奇遇章節第3章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	188	22401	通關奇遇章節第6章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	189	22402	通關奇遇章節第9章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	190	22403	通關奇遇章節第12章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	191	22404	通關奇遇章節第15章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	192	22405	通關奇遇章節第18章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	193	22406	通關奇遇章節第21章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	194	22407	通關奇遇章節第24章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	195	22408	通關奇遇章節第27章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	196	22409	通關奇遇章節第30章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	197	25001	無名小輩Ⅱ	JumpID	0				無跳轉
+ModTaskConfig	198	25002	江湖遊俠Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	199	25003	武林豪傑Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	200	25004	武道宗師Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	201	25005	泰山北斗Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	202	25006	絕世至尊Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	203	32001	每日登錄	JumpID	0				無跳轉
+ModTaskConfig	204	32002	完成1次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	205	32003	完成3次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	206	32004	完成1次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	207	32005	完成100次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	208	32100	鐵砧等級達到2級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	209	32101	鐵砧等級達到3級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	210	32102	鐵砧等級達到4級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	211	32103	鐵砧等級達到5級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	212	32104	鐵砧等級達到6級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	213	32105	鐵砧等級達到7級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	214	32106	鐵砧等級達到8級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	215	32107	鐵砧等級達到9級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	216	32108	鐵砧等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	217	32109	鐵砧等級達到11級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	218	32110	鐵砧等級達到12級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	219	32111	鐵砧等級達到13級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	220	32112	鐵砧等級達到14級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	221	32113	鐵砧等級達到15級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	222	32200	鍛造等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	223	32201	鍛造等級達到20級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	224	32202	鍛造等級達到30級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	225	32203	鍛造等級達到40級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	226	32204	鍛造等級達到50級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	227	32205	鍛造等級達到60級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	228	32206	鍛造等級達到70級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	229	32207	鍛造等級達到80級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	230	32208	鍛造等級達到90級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	231	32209	鍛造等級達到100級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	232	32210	鍛造等級達到110級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	233	32211	鍛造等級達到120級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	234	32212	鍛造等級達到130級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	235	32213	鍛造等級達到140級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	236	32214	鍛造等級達到150級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	237	32215	鍛造等級達到160級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	238	32216	鍛造等級達到170級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	239	32217	鍛造等級達到180級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	240	32218	鍛造等級達到190級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	241	32219	鍛造等級達到200級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	242	32400	通關奇遇章節第3章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	243	32401	通關奇遇章節第6章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	244	32402	通關奇遇章節第9章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	245	32403	通關奇遇章節第12章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	246	32404	通關奇遇章節第14章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	247	32405	通關奇遇章節第16章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	248	32406	通關奇遇章節第18章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	249	32407	通關奇遇章節第20章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	250	32408	通關奇遇章節第22章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	251	32409	通關奇遇章節第24章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	252	35001	無名小輩Ⅱ	JumpID	0				無跳轉
+ModTaskConfig	253	35002	江湖遊俠Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	254	35003	武林豪傑Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	255	35004	武道宗師Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	256	35005	泰山北斗Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	257	35006	絕世至尊Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	258	42001	每日登錄	JumpID	0				無跳轉
+ModTaskConfig	259	42002	完成1次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	260	42003	完成3次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	261	42004	完成1次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	262	42005	完成100次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	263	42100	鐵砧等級達到2級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	264	42101	鐵砧等級達到3級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	265	42102	鐵砧等級達到4級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	266	42103	鐵砧等級達到5級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	267	42104	鐵砧等級達到6級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	268	42105	鐵砧等級達到7級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	269	42106	鐵砧等級達到8級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	270	42107	鐵砧等級達到9級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	271	42108	鐵砧等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	272	42109	鐵砧等級達到11級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	273	42110	鐵砧等級達到12級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	274	42111	鐵砧等級達到13級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	275	42112	鐵砧等級達到14級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	276	42113	鐵砧等級達到15級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	277	42200	鍛造等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	278	42201	鍛造等級達到20級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	279	42202	鍛造等級達到30級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	280	42203	鍛造等級達到40級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	281	42204	鍛造等級達到50級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	282	42205	鍛造等級達到60級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	283	42206	鍛造等級達到70級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	284	42207	鍛造等級達到80級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	285	42208	鍛造等級達到90級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	286	42209	鍛造等級達到100級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	287	42210	鍛造等級達到110級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	288	42211	鍛造等級達到120級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	289	42212	鍛造等級達到130級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	290	42213	鍛造等級達到140級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	291	42214	鍛造等級達到150級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	292	42215	鍛造等級達到160級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	293	42216	鍛造等級達到170級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	294	42217	鍛造等級達到180級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	295	42218	鍛造等級達到190級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	296	42219	鍛造等級達到200級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	297	42400	通關奇遇章節第3章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	298	42401	通關奇遇章節第6章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	299	42402	通關奇遇章節第9章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	300	42403	通關奇遇章節第12章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	301	42404	通關奇遇章節第14章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	302	42405	通關奇遇章節第16章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	303	42406	通關奇遇章節第18章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	304	42407	通關奇遇章節第20章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	305	42408	通關奇遇章節第22章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	306	42409	通關奇遇章節第24章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	307	45001	無名小輩Ⅱ	JumpID	0				無跳轉
+ModTaskConfig	308	45002	江湖遊俠Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	309	45003	武林豪傑Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	310	45004	武道宗師Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	311	45005	泰山北斗Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	312	45006	絕世至尊Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	313	52001	每日登錄	JumpID	0				無跳轉
+ModTaskConfig	314	52002	完成1次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	315	52003	完成3次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	316	52004	完成1次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	317	52005	完成100次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	318	52100	鐵砧等級達到2級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	319	52101	鐵砧等級達到3級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	320	52102	鐵砧等級達到4級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	321	52103	鐵砧等級達到5級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	322	52104	鐵砧等級達到6級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	323	52105	鐵砧等級達到7級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	324	52106	鐵砧等級達到8級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	325	52107	鐵砧等級達到9級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	326	52108	鐵砧等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	327	52109	鐵砧等級達到11級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	328	52110	鐵砧等級達到12級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	329	52111	鐵砧等級達到13級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	330	52112	鐵砧等級達到14級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	331	52113	鐵砧等級達到15級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	332	52200	鍛造等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	333	52201	鍛造等級達到20級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	334	52202	鍛造等級達到30級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	335	52203	鍛造等級達到40級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	336	52204	鍛造等級達到50級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	337	52205	鍛造等級達到60級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	338	52206	鍛造等級達到70級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	339	52207	鍛造等級達到80級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	340	52208	鍛造等級達到90級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	341	52209	鍛造等級達到100級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	342	52210	鍛造等級達到110級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	343	52211	鍛造等級達到120級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	344	52212	鍛造等級達到130級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	345	52213	鍛造等級達到140級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	346	52214	鍛造等級達到150級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	347	52215	鍛造等級達到160級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	348	52216	鍛造等級達到170級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	349	52217	鍛造等級達到180級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	350	52218	鍛造等級達到190級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	351	52219	鍛造等級達到200級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	352	52400	通關奇遇章節第3章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	353	52401	通關奇遇章節第6章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	354	52402	通關奇遇章節第9章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	355	52403	通關奇遇章節第12章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	356	52404	通關奇遇章節第14章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	357	52405	通關奇遇章節第16章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	358	52406	通關奇遇章節第18章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	359	52407	通關奇遇章節第20章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	360	52408	通關奇遇章節第22章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	361	52409	通關奇遇章節第24章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	362	55001	無名小輩Ⅱ	JumpID	0				無跳轉
+ModTaskConfig	363	55002	江湖遊俠Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	364	55003	武林豪傑Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	365	55004	武道宗師Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	366	55005	泰山北斗Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	367	55006	絕世至尊Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	368	62001	每日登錄	JumpID	0				無跳轉
+ModTaskConfig	369	62002	完成1次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	370	62003	完成3次奇遇挑戰	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	371	62004	完成1次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	372	62005	完成100次裝備鍛造	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	373	62100	鐵砧等級達到2級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	374	62101	鐵砧等級達到3級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	375	62102	鐵砧等級達到4級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	376	62103	鐵砧等級達到5級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	377	62104	鐵砧等級達到6級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	378	62105	鐵砧等級達到7級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	379	62106	鐵砧等級達到8級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	380	62107	鐵砧等級達到9級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	381	62108	鐵砧等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	382	62109	鐵砧等級達到11級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	383	62110	鐵砧等級達到12級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	384	62111	鐵砧等級達到13級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	385	62112	鐵砧等級達到14級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	386	62113	鐵砧等級達到15級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	387	62200	鍛造等級達到10級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	388	62201	鍛造等級達到20級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	389	62202	鍛造等級達到30級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	390	62203	鍛造等級達到40級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	391	62204	鍛造等級達到50級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	392	62205	鍛造等級達到60級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	393	62206	鍛造等級達到70級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	394	62207	鍛造等級達到80級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	395	62208	鍛造等級達到90級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	396	62209	鍛造等級達到100級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	397	62210	鍛造等級達到110級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	398	62211	鍛造等級達到120級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	399	62212	鍛造等級達到130級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	400	62213	鍛造等級達到140級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	401	62214	鍛造等級達到150級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	402	62215	鍛造等級達到160級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	403	62216	鍛造等級達到170級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	404	62217	鍛造等級達到180級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	405	62218	鍛造等級達到190級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	406	62219	鍛造等級達到200級	JumpID	353	賽季裝備	353	12097	已對應
+ModTaskConfig	407	62400	通關奇遇章節第3章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	408	62401	通關奇遇章節第6章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	409	62402	通關奇遇章節第9章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	410	62403	通關奇遇章節第12章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	411	62404	通關奇遇章節第14章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	412	62405	通關奇遇章節第16章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	413	62406	通關奇遇章節第18章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	414	62407	通關奇遇章節第20章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	415	62408	通關奇遇章節第22章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	416	62409	通關奇遇章節第24章	JumpID	352	賽季奇遇	352	12096	已對應
+ModTaskConfig	417	65001	無名小輩Ⅱ	JumpID	0				無跳轉
+ModTaskConfig	418	65002	江湖遊俠Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	419	65003	武林豪傑Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	420	65004	武道宗師Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	421	65005	泰山北斗Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	422	65006	絕世至尊Ⅰ	JumpID	0				無跳轉
+ModTaskConfig	423	12001		JumpID	0				無跳轉
+ModTaskConfig	424	12002		JumpID	0				無跳轉
+ModTaskConfig	425	12003		JumpID	0				無跳轉
+ModTaskConfig	426	100001	登入1次	JumpID	0				無跳轉
+ModTaskConfig	427	100002	【每週】購買屠魔帖	JumpID	0				無跳轉
+ModTaskConfig	428	1	參與1次秘境奪金玩法	JumpID	396	秘境奪金	396	12159	已對應
+ModTaskConfig	429	2	獲取20000金麟錠	JumpID	396	秘境奪金	396	12159	已對應
+ModTaskConfig	430	3	購買1次秘境羅盤	JumpID	408	秘境奪金羅盤購買	396	12159	已對應
+ModTaskConfig	431	4	獲取5個祭祀材料	JumpID	396	秘境奪金	396	12159	已對應
+ModTaskConfig	432	9	每日登入遊戲	JumpID	396	秘境奪金	396	12159	已對應
+ModTaskConfig	433	5	獲取1個遺珍	JumpID	396	秘境奪金	396	12159	已對應
+ModTaskConfig	434	6	獲取100000金麟錠	JumpID	396	秘境奪金	396	12159	已對應
+ModTaskConfig	435	7	參與3次秘境奪金玩法	JumpID	396	秘境奪金	396	12159	已對應
+ModTaskConfig	436	8	透過秘境祭祀獲得1枚道果	JumpID	397	秘境奪金祭祀	397	12160	已對應
+SoulFormationBaseConfig	1	10001	猙	GetJumpID	335	農場商店	335	12071	已對應
+SoulFormationBaseConfig	2	10002	奎牛	GetJumpID	0				無跳轉
+SoulFormationBaseConfig	3	10003	青龍	GetJumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	1	10101	通關一·五仙教主	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	2	10102	通關二·黑虎惡霸	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	3	10103	通關三·舍詔公主	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	4	10104	通關四·蛇蠍花魁	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	5	10105	通關五·蘇氏天驕	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	6	10106	通關六·偷香大盜	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	7	10107	通關七·青池仙娥	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	8	10108	通關八·雙首金獅	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	9	10109	通關九·吞雲惡僧	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	10	10110	通關十·崩山匪首	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	11	10111	通關十一·玄掌邪僧	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	12	10112	通關十二·詭轎方士	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	13	10113	通關十三·千面一人	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	14	10114	通關十四·四時化身	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	15	10115	通關十五·白日鷹梟	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	16	10116	通關十六·黑夜蝠魘	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	17	10117	通關十七·刮骨媚娘	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	18	10118	通關十八·太平醒獅	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	19	10201	完成任意組隊副本1次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	20	10202	完成任意組隊副本5次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	21	10203	完成任意組隊副本10次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	22	10204	完成任意組隊副本15次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	23	10205	完成任意組隊副本20次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	24	10206	完成任意組隊副本30次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	25	10207	完成任意組隊副本40次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	26	10208	完成任意組隊副本50次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	27	10209	完成任意組隊副本75次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	28	10210	完成任意組隊副本100次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	29	10211	完成任意組隊副本125次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	30	10212	完成任意組隊副本150次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	31	10213	完成任意組隊副本175次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	32	10214	完成任意組隊副本200次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	33	10215	完成任意組隊副本250次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	34	10216	完成任意組隊副本300次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	35	10217	完成任意組隊副本350次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	36	10218	完成任意組隊副本400次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	37	10219	完成任意組隊副本450次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	38	10220	完成任意組隊副本500次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	39	10301	使用英雄帖1次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	40	10302	使用英雄帖5次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	41	10303	使用英雄帖10次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	42	10304	使用英雄帖15次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	43	10305	使用英雄帖20次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	44	10306	使用英雄帖25次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	45	10307	使用英雄帖30次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	46	10308	使用英雄帖35次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	47	10309	使用英雄帖40次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	48	10310	使用英雄帖45次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	49	10311	使用英雄帖50次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	50	10312	使用英雄帖60次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	51	10313	使用英雄帖70次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	52	10314	使用英雄帖80次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	53	10315	使用英雄帖90次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	54	10316	使用英雄帖100次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	55	10317	使用英雄帖120次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	56	10318	使用英雄帖140次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	57	10319	使用英雄帖160次	JumpID	0				無跳轉
+TeamChallengeAchievemenTaskConfig	58	10320	使用英雄帖200次	JumpID	0				無跳轉
+GoodsConfig	2	99002		GetWayID.0	50	集市	1	12004	已對應
+GoodsConfig	2	99002		GetWayID.1	100	遊歷	100	12012	已對應
+GoodsConfig	2	99002		GetWayID.2	4	江湖紀事	4	12022	已對應
+GoodsConfig	2	99002		GetWayID.3	2	主線挑戰	2	12005	已對應
+GoodsConfig	4	99004		GetWayID.0	2	主線挑戰	2	12005	已對應
+GoodsConfig	4	99004		GetWayID.1	100	遊歷	100	12012	已對應
+GoodsConfig	4	99004		GetWayID.2	8	試刀大會	8	12026	已對應
+GoodsConfig	4	99004		GetWayID.3	50	集市	1	12004	已對應
+GoodsConfig	5	99005		GetWayID.0	100	遊歷	100	12012	已對應
+GoodsConfig	6	99006		GetWayID.0	2	主線挑戰	2	12005	已對應
+GoodsConfig	6	99006		GetWayID.1	4	江湖紀事	4	12022	已對應
+GoodsConfig	6	99006		GetWayID.2	100	遊歷	100	12012	已對應
+GoodsConfig	6	99006		GetWayID.3	110	招募	110	12018	已對應
+GoodsConfig	7	99007		GetWayID.0	200	江湖名望	7	12025	已對應
+GoodsConfig	8	99008		GetWayID.0	100	遊歷	100	12012	已對應
+GoodsConfig	8	99008		GetWayID.1	4	江湖紀事	4	12022	已對應
+GoodsConfig	8	99008		GetWayID.2	2	主線挑戰	2	12005	已對應
+GoodsConfig	8	99008		GetWayID.3	50	集市	1	12004	已對應
+GoodsConfig	9	99009		GetWayID.0	303	俠客遣散	303	12035	已對應
+GoodsConfig	10	99010		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	11	99011		GetWayID.0	100	遊歷	100	12012	已對應
+GoodsConfig	15	99015		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	15	99015		GetWayID.1	9	裝備分解	9	12027	已對應
+GoodsConfig	15	99015		GetWayID.2	210	每日禮包	200	12032	已對應
+GoodsConfig	15	99015		GetWayID.3	211	每週禮包	200	12032	已對應
+GoodsConfig	16	99016		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	16	99016		GetWayID.1	210	每日禮包	200	12032	已對應
+GoodsConfig	16	99016		GetWayID.2	211	每週禮包	200	12032	已對應
+GoodsConfig	17	99017		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	17	99017		GetWayID.1	211	每週禮包	200	12032	已對應
+GoodsConfig	19	99019		GetWayID.0	304	幫會任務	304	12036	已對應
+GoodsConfig	21	99021		GetWayID.0	304	幫會任務	304	12036	已對應
+GoodsConfig	22	99023		GetWayID.0	305	四時演武	305	12038	已對應
+GoodsConfig	24	99025		GetWayID.0	304	幫會任務	304	12036	已對應
+GoodsConfig	25	99028		GetWayID.0	309	桑神會	309	12039	已對應
+GoodsConfig	25	99028		GetWayID.1	315	暮春令	315	12041	已對應
+GoodsConfig	26	99029		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	26	99029		GetWayID.1	8	試刀大會	8	12026	已對應
+GoodsConfig	26	99029		GetWayID.2	100	遊歷	100	12012	已對應
+GoodsConfig	26	99029		GetWayID.3	68	九霄雲塔	65	12015	已對應
+GoodsConfig	32	99035		GetWayID.0	321	鏢行天下	321	12053	已對應
+GoodsConfig	32	99035		GetWayID.1	320	大漠孤客	320	12052	已對應
+GoodsConfig	32	99035		GetWayID.2	318	小七快恰	318	12050	已對應
+GoodsConfig	37	99040		GetWayID.0	325	沐泉雅會-暖閣尋珍	325	12061	已對應
+GoodsConfig	37	99040		GetWayID.1	326	沐泉雅會-凝香茶話	326	12062	已對應
+GoodsConfig	38	99041		GetWayID.0	328	火猴遊世	328	12064	已對應
+GoodsConfig	38	99041		GetWayID.1	330	不哭死神	330	12066	已對應
+GoodsConfig	38	99041		GetWayID.2	329	萬劍歸宗	329	12065	已對應
+GoodsConfig	39	99042		GetWayID.0	334	農場種植	334	12070	已對應
+GoodsConfig	40	99043		GetWayID.0	334	農場種植	334	12070	已對應
+GoodsConfig	42	99045		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	43	99046		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	43	99046		GetWayID.1	50	集市	1	12004	已對應
+GoodsConfig	46	99049		GetWayID.0	321	鏢行天下	321	12053	已對應
+GoodsConfig	46	99049		GetWayID.1	320	大漠孤客	320	12052	已對應
+GoodsConfig	46	99049		GetWayID.2	318	小七快恰	318	12050	已對應
+GoodsConfig	47	99050		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	56	99060		GetWayID.0	328	火猴遊世	328	12064	已對應
+GoodsConfig	56	99060		GetWayID.1	336	風中之神	336	12073	已對應
+GoodsConfig	56	99060		GetWayID.2	329	萬劍歸宗	329	12065	已對應
+GoodsConfig	57	99061		GetWayID.0	340	靈獸喚靈	340	12076	已對應
+GoodsConfig	59	99063		GetWayID.0	338	金秋醉月-不醉不歸	325	12061	已對應
+GoodsConfig	59	99063		GetWayID.1	339	金秋醉月-柿柿如意	326	12062	已對應
+GoodsConfig	60	99064		GetWayID.0	347	虛天探寶	347	12085	已對應
+GoodsConfig	60	99064		GetWayID.1	345	妖神血脈	345	12081	已對應
+GoodsConfig	60	99064		GetWayID.2	344	鬥石大會	344	12080	已對應
+GoodsConfig	61	99065		GetWayID.0	351	劍蕩八荒	351	12095	已對應
+GoodsConfig	62	99066		GetWayID.0	309	桑神會	309	12039	已對應
+GoodsConfig	62	99066		GetWayID.1	315	暮春令	315	12041	已對應
+GoodsConfig	64	99068		GetWayID.0	347	虛天探寶	347	12085	已對應
+GoodsConfig	64	99068		GetWayID.1	345	妖神血脈	345	12081	已對應
+GoodsConfig	64	99068		GetWayID.2	344	鬥石大會	344	12080	已對應
+GoodsConfig	66	99070		GetWayID.0	354	賽季爭霸	354	12098	已對應
+GoodsConfig	66	99070		GetWayID.1	352	賽季奇遇	352	12096	已對應
+GoodsConfig	67	99071		GetWayID.0	354	賽季爭霸	354	12098	已對應
+GoodsConfig	68	99072		GetWayID.0	352	賽季奇遇	352	12096	已對應
+GoodsConfig	69	99073		GetWayID.0	353	賽季裝備	353	12097	已對應
+GoodsConfig	71	99075		GetWayID.0	352	賽季奇遇	352	12096	已對應
+GoodsConfig	75	99079		GetWayID.0	364	紫山飛渡	364	12105	已對應
+GoodsConfig	75	99079		GetWayID.1	362	妖神血脈	362	12107	已對應
+GoodsConfig	75	99079		GetWayID.2	361	鬥石大會	361	12106	已對應
+GoodsConfig	76	99080		GetWayID.0	370	天下會武	370	12117	已對應
+GoodsConfig	77	99081		GetWayID.0	364	紫山飛渡	364	12105	已對應
+GoodsConfig	77	99081		GetWayID.1	362	妖神血脈	362	12107	已對應
+GoodsConfig	77	99081		GetWayID.2	361	鬥石大會	361	12106	已對應
+GoodsConfig	79	99083		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	82	99086		GetWayID.0	338	金秋醉月-不醉不歸	325	12061	已對應
+GoodsConfig	82	99086		GetWayID.1	339	金秋醉月-柿柿如意	326	12062	已對應
+GoodsConfig	83	99087		GetWayID.0	372	紫山飛渡	372	12119	已對應
+GoodsConfig	83	99087		GetWayID.1	345	妖神血脈	345	12081	已對應
+GoodsConfig	83	99087		GetWayID.2	344	鬥石大會	344	12080	已對應
+GoodsConfig	86	99090		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	87	99091		GetWayID.0	372	紫山飛渡	372	12119	已對應
+GoodsConfig	87	99091		GetWayID.1	345	妖神血脈	345	12081	已對應
+GoodsConfig	87	99091		GetWayID.2	344	鬥石大會	344	12080	已對應
+GoodsConfig	91	99096		GetWayID.0	364	紫山飛渡	364	12105	已對應
+GoodsConfig	91	99096		GetWayID.1	362	妖神血脈	362	12107	已對應
+GoodsConfig	91	99096		GetWayID.2	361	鬥石大會	361	12106	已對應
+GoodsConfig	93	99098		GetWayID.0	309	桑神會	309	12039	已對應
+GoodsConfig	93	99098		GetWayID.1	315	暮春令	315	12041	已對應
+GoodsConfig	94	99099		GetWayID.0	364	紫山飛渡	364	12105	已對應
+GoodsConfig	94	99099		GetWayID.1	362	妖神血脈	362	12107	已對應
+GoodsConfig	94	99099		GetWayID.2	361	鬥石大會	361	12106	已對應
+GoodsConfig	95	99101		GetWayID.0	384	採石山莊	384	12151	已對應
+GoodsConfig	95	99101		GetWayID.1	381	開石見寶	381	12147	已對應
+GoodsConfig	96	99102		GetWayID.0	382	金石為開	382	12155	已對應
+GoodsConfig	97	99103		GetWayID.0	390	幫會禮包	390	12143	已對應
+GoodsConfig	97	99103		GetWayID.1	391	幫會任務	391	12145	已對應
+GoodsConfig	100	99106		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	100	99106		GetWayID.1	394	秘境奪金玩法	394	12158	已對應
+GoodsConfig	106	99112		GetWayID.0	410	沐泉雅會-暖閣尋珍	410		鍵未登記
+GoodsConfig	106	99112		GetWayID.1	411	沐泉雅會-凝香茶話	411		鍵未登記
+GoodsConfig	118	11005		GetWayID.0	307	幫會商店	50	12007	已對應
+GoodsConfig	118	11005		GetWayID.1	304	幫會任務	304	12036	已對應
+GoodsConfig	119	11006		GetWayID.0	376	押鏢	376	12125	已對應
+GoodsConfig	120	11102		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	121	11103		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	122	11104		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	125	11107		GetWayID.0	51	冠絕一戰商店	51	12008	已對應
+GoodsConfig	127	11109		GetWayID.0	51	冠絕一戰商店	51	12008	已對應
+GoodsConfig	129	11202		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	130	11203		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	131	11204		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	132	11205		GetWayID.0	51	冠絕一戰商店	51	12008	已對應
+GoodsConfig	138	11302		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	139	11303		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	140	11304		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	142	11306		GetWayID.0	51	冠絕一戰商店	51	12008	已對應
+GoodsConfig	143	11307		GetWayID.0	51	冠絕一戰商店	51	12008	已對應
+GoodsConfig	148	11402		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	149	11403		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	150	11404		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	151	11405		GetWayID.0	51	冠絕一戰商店	51	12008	已對應
+GoodsConfig	156	11502		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	157	11503		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	158	11504		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	159	11505		GetWayID.0	51	冠絕一戰商店	51	12008	已對應
+GoodsConfig	168	21001		GetWayID.0	100	遊歷	100	12012	已對應
+GoodsConfig	168	21001		GetWayID.1	8	試刀大會	8	12026	已對應
+GoodsConfig	168	21001		GetWayID.2	68	九霄雲塔	65	12015	已對應
+GoodsConfig	168	21001		GetWayID.3	50	集市	1	12004	已對應
+GoodsConfig	235	21068		GetWayID.0	211	每週禮包	200	12032	已對應
+GoodsConfig	243	21076		GetWayID.0	50	集市	1	12004	已對應
+GoodsConfig	248	21081		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	249	22001		GetWayID.0	210	每日禮包	200	12032	已對應
+GoodsConfig	249	22001		GetWayID.1	50	集市	1	12004	已對應
+GoodsConfig	250	22002		GetWayID.0	210	每日禮包	200	12032	已對應
+GoodsConfig	250	22002		GetWayID.1	211	每週禮包	200	12032	已對應
+GoodsConfig	250	22002		GetWayID.2	212	每月禮包	200	12032	已對應
+GoodsConfig	251	22003		GetWayID.0	211	每週禮包	200	12032	已對應
+GoodsConfig	251	22003		GetWayID.1	212	每月禮包	200	12032	已對應
+GoodsConfig	252	22004		GetWayID.0	211	每週禮包	200	12032	已對應
+GoodsConfig	252	22004		GetWayID.1	212	每月禮包	200	12032	已對應
+GoodsConfig	253	22005		GetWayID.0	211	每週禮包	200	12032	已對應
+GoodsConfig	253	22005		GetWayID.1	212	每月禮包	200	12032	已對應
+GoodsConfig	254	22006		GetWayID.0	211	每週禮包	200	12032	已對應
+GoodsConfig	254	22006		GetWayID.1	212	每月禮包	200	12032	已對應
+GoodsConfig	255	22007		GetWayID.0	212	每月禮包	200	12032	已對應
+GoodsConfig	256	22008		GetWayID.0	212	每月禮包	200	12032	已對應
+GoodsConfig	263	23002		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	264	23003		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	265	23004		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	266	23005		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	267	23006		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	268	23101		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	269	23102		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	270	23103		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	271	23104		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	272	24001		GetWayID.0	68	九霄雲塔	65	12015	已對應
+GoodsConfig	273	24011		GetWayID.0	68	九霄雲塔	65	12015	已對應
+GoodsConfig	274	24012		GetWayID.0	68	九霄雲塔	65	12015	已對應
+GoodsConfig	275	24013		GetWayID.0	68	九霄雲塔	65	12015	已對應
+GoodsConfig	276	24014		GetWayID.0	68	九霄雲塔	65	12015	已對應
+GoodsConfig	277	24015		GetWayID.0	68	九霄雲塔	65	12015	已對應
+GoodsConfig	315	25201		GetWayID.0	317	組隊討伐	317	12049	已對應
+GoodsConfig	317	25203		GetWayID.0	317	組隊討伐	317	12049	已對應
+GoodsConfig	318	25204		GetWayID.0	317	組隊討伐	317	12049	已對應
+GoodsConfig	321	26001		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	322	26002		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	323	26003		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	324	26004		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	325	26005		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	326	26006		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	327	26007		GetWayID.0	346	星宮聖庫	346	12082	已對應
+GoodsConfig	328	26008		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	329	26009		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	330	26010		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	331	26101		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	332	26111		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	333	26112		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	334	26121		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	335	26122		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	336	26123		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	337	26501		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	338	26502		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	339	26503		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	340	26600		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	341	26601		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	342	26602		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	342	26602		GetWayID.1	335	農場商店	335	12071	已對應
+GoodsConfig	366	30111		GetWayID.0	50	集市	1	12004	已對應
+GoodsConfig	366	30111		GetWayID.1	100	遊歷	100	12012	已對應
+GoodsConfig	417	32012		GetWayID.0	304	幫會任務	304	12036	已對應
+GoodsConfig	419	32112		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	419	32112		GetWayID.1	50	集市	1	12004	已對應
+GoodsConfig	420	32113		GetWayID.0	66	冠絕一戰	63	12013	已對應
+GoodsConfig	463	33121		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	464	33122		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	468	33126		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	469	33127		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	470	33128		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	471	33129		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	538	34001		GetWayID.0	50	集市	1	12004	已對應
+GoodsConfig	539	34002		GetWayID.0	50	集市	1	12004	已對應
+GoodsConfig	542	34005		GetWayID.0	50	集市	1	12004	已對應
+GoodsConfig	543	34006		GetWayID.0	50	集市	1	12004	已對應
+GoodsConfig	555	35005		GetWayID.0	51	冠絕一戰商店	51	12008	已對應
+GoodsConfig	555	35005		GetWayID.1	211	每週禮包	200	12032	已對應
+GoodsConfig	555	35005		GetWayID.2	212	每月禮包	200	12032	已對應
+GoodsConfig	556	35006		GetWayID.0	54	玉佩合成	54	12047	已對應
+GoodsConfig	569	35021		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	573	36002		GetWayID.0	337	鳴金閣	52	12010	已對應
+GoodsConfig	573	36002		GetWayID.1	52	銀霜樓	50	12007	已對應
+GoodsConfig	573	36002		GetWayID.2	210	每日禮包	200	12032	已對應
+GoodsConfig	574	36003		GetWayID.0	348	八荒武庫	348	12089	已對應
+GoodsConfig	574	36003		GetWayID.1	369	天武樞	369	12115	已對應
+GoodsConfig	574	36003		GetWayID.2	337	鳴金閣	52	12010	已對應
+GoodsConfig	574	36003		GetWayID.3	210	每日禮包	200	12032	已對應
+GoodsConfig	648	40001		GetWayID.0	348	八荒武庫	348	12089	已對應
+GoodsConfig	649	40002		GetWayID.0	348	八荒武庫	348	12089	已對應
+GoodsConfig	650	40003		GetWayID.0	348	八荒武庫	348	12089	已對應
+GoodsConfig	651	40004		GetWayID.0	348	八荒武庫	348	12089	已對應
+GoodsConfig	652	40005		GetWayID.0	348	八荒武庫	348	12089	已對應
+GoodsConfig	653	40011		GetWayID.0	350	璿璣齋	350	12093	已對應
+GoodsConfig	654	40012		GetWayID.0	350	璿璣齋	350	12093	已對應
+GoodsConfig	655	40013		GetWayID.0	350	璿璣齋	350	12093	已對應
+GoodsConfig	656	40014		GetWayID.0	350	璿璣齋	350	12093	已對應
+GoodsConfig	657	40015		GetWayID.0	350	璿璣齋	350	12093	已對應
+GoodsConfig	658	40021		GetWayID.0	350	璿璣齋	350	12093	已對應
+GoodsConfig	658	40021		GetWayID.1	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	659	40022		GetWayID.0	350	璿璣齋	350	12093	已對應
+GoodsConfig	659	40022		GetWayID.1	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	660	40023		GetWayID.0	350	璿璣齋	350	12093	已對應
+GoodsConfig	660	40023		GetWayID.1	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	661	40024		GetWayID.0	350	璿璣齋	350	12093	已對應
+GoodsConfig	661	40024		GetWayID.1	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	662	40025		GetWayID.0	350	璿璣齋	350	12093	已對應
+GoodsConfig	662	40025		GetWayID.1	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	663	40026		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	664	40027		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	668	40031		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	669	40101		GetWayID.0	348	八荒武庫	348	12089	已對應
+GoodsConfig	670	40102		GetWayID.0	348	八荒武庫	348	12089	已對應
+GoodsConfig	671	40103		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	672	40104		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	673	40110		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	675	40112		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	676	40113		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	835	43001		GetWayID.0	352	賽季奇遇	352	12096	已對應
+GoodsConfig	835	43001		GetWayID.1	356	賽季閱歷	356	12100	已對應
+GoodsConfig	836	43002		GetWayID.0	352	賽季奇遇	352	12096	已對應
+GoodsConfig	836	43002		GetWayID.1	356	賽季閱歷	356	12100	已對應
+GoodsConfig	837	43003		GetWayID.0	352	賽季奇遇	352	12096	已對應
+GoodsConfig	837	43003		GetWayID.1	356	賽季閱歷	356	12100	已對應
+GoodsConfig	848	45001		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	849	45002		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	850	45003		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	851	45004		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	852	45005		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	853	45006		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	854	45007		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	855	45008		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	856	45009		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	857	45010		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	858	45011		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	859	45012		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	860	45013		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	861	45014		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	862	45015		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	863	45016		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	864	45017		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	865	45018		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	866	45019		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	867	45020		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	868	45021		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	869	45022		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	870	45023		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	871	45024		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	872	45025		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	873	45026		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	874	45027		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	875	45028		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	876	45029		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	877	45030		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	878	45031		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	879	45032		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	880	45033		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	881	45034		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	882	45035		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	883	45036		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	884	45037		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	885	45038		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	886	45039		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	887	45040		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	888	45041		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	889	45101		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	890	45102		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	891	45103		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	892	45104		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	893	45105		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	894	45106		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	895	45107		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	896	45108		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	897	45109		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	898	45110		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	899	45111		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	900	45112		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	901	45113		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	902	45114		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	903	45115		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	904	45116		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	905	45117		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	906	45118		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	907	45119		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	908	45120		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	909	45121		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	910	45122		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	911	45123		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	912	45124		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	913	45125		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	914	45126		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	915	45127		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	916	45128		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	917	45129		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	918	45130		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	919	45131		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	920	45132		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	921	45133		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	922	45134		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	923	45135		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	924	45136		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	925	45137		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	926	45138		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	927	45139		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	928	45140		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	929	45141		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	930	45142		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	931	45143		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	932	45201		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	933	45202		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	934	45203		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	935	45204		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	936	45205		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	937	45206		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	938	45207		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	939	45208		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	940	45209		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	941	45210		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	942	45211		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	943	45212		GetWayID.0	396	秘境奪金	396	12159	已對應
+GoodsConfig	944	45213		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	945	45214		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	946	45215		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	947	45216		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	948	45217		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	949	45218		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	950	45219		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	951	45220		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	952	45221		GetWayID.0	393	秘境奪金禮包	393	12162	已對應
+GoodsConfig	1067	54002		GetWayID.0	317	組隊討伐	317	12049	已對應
+GoodsConfig	1330	60001		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1331	60002		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1332	60003		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1333	60004		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1334	60005		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1335	60006		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1336	60007		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1337	60008		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1338	60009		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1339	60010		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1340	60011		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1341	60012		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1342	60013		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1343	60014		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1344	60015		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1345	60016		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1346	60017		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1347	60018		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1348	60019		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1349	60020		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1356	60114		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1357	60115		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1358	60116		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1359	60117		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1360	60118		GetWayID.0	8	試刀大會	8	12026	已對應
+GoodsConfig	1461	80001		GetWayID.0	309	桑神會	309	12039	已對應
+GoodsConfig	1469	80009		GetWayID.0	309	桑神會	309	12039	已對應
+GoodsConfig	1481	80021		GetWayID.0	328	火猴遊世	328	12064	已對應
+GoodsConfig	1483	80023		GetWayID.0	321	鏢行天下	321	12053	已對應
+GoodsConfig	1486	88026		GetWayID.0	328	火猴遊世	328	12064	已對應
+GoodsConfig	1493	80033		GetWayID.0	347	虛天探寶	347	12085	已對應
+GoodsConfig	1494	80034		GetWayID.0	343	開源進寶	343	12079	已對應
+GoodsConfig	1494	80034		GetWayID.1	347	虛天探寶	347	12085	已對應
+GoodsConfig	1495	80035		GetWayID.0	309	桑神會	309	12039	已對應
+GoodsConfig	1497	80037		GetWayID.0	343	開源進寶	343	12079	已對應
+GoodsConfig	1497	80037		GetWayID.1	347	虛天探寶	347	12085	已對應
+GoodsConfig	1501	80041		GetWayID.0	360	開源進寶	360	12104	已對應
+GoodsConfig	1501	80041		GetWayID.1	364	紫山飛渡	364	12105	已對應
+GoodsConfig	1502	80042		GetWayID.0	364	紫山飛渡	364	12105	已對應
+GoodsConfig	1504	80044		GetWayID.0	360	開源進寶	360	12104	已對應
+GoodsConfig	1504	80044		GetWayID.1	364	紫山飛渡	364	12105	已對應
+GoodsConfig	1505	80045		GetWayID.0	364	紫山飛渡	364	12105	已對應
+GoodsConfig	1511	80051		GetWayID.0	343	開源進寶	343	12079	已對應
+GoodsConfig	1511	80051		GetWayID.1	372	紫山飛渡	372	12119	已對應
+GoodsConfig	1512	80052		GetWayID.0	372	紫山飛渡	372	12119	已對應
+GoodsConfig	1513	80053		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1514	80054		GetWayID.0	343	開源進寶	343	12079	已對應
+GoodsConfig	1514	80054		GetWayID.1	372	紫山飛渡	372	12119	已對應
+GoodsConfig	1515	80055		GetWayID.0	372	紫山飛渡	372	12119	已對應
+GoodsConfig	1518	80058		GetWayID.0	360	開源進寶	360	12104	已對應
+GoodsConfig	1518	80058		GetWayID.1	364	紫山飛渡	364	12105	已對應
+GoodsConfig	1519	80059		GetWayID.0	364	紫山飛渡	364	12105	已對應
+GoodsConfig	1520	80060		GetWayID.0	309	桑神會	309	12039	已對應
+GoodsConfig	1522	80062		GetWayID.0	360	開源進寶	360	12104	已對應
+GoodsConfig	1522	80062		GetWayID.1	364	紫山飛渡	364	12105	已對應
+GoodsConfig	1523	80063		GetWayID.0	364	紫山飛渡	364	12105	已對應
+GoodsConfig	1524	80064		GetWayID.0	384	採石山莊	384	12151	已對應
+GoodsConfig	1524	80064		GetWayID.1	383	連儲回饋	383	12149	已對應
+GoodsConfig	1524	80064		GetWayID.2	382	金石為開	382	12155	已對應
+GoodsConfig	1530	80070		GetWayID.0	403	聯動彈彈樂	403	12168	已對應
+GoodsConfig	1540	101101		GetWayID.0	2	主線挑戰	2	12005	已對應
+GoodsConfig	1540	101101		GetWayID.1	100	遊歷	100	12012	已對應
+GoodsConfig	1541	101102		GetWayID.0	2	主線挑戰	2	12005	已對應
+GoodsConfig	1541	101102		GetWayID.1	100	遊歷	100	12012	已對應
+GoodsConfig	1543	101104		GetWayID.0	2	主線挑戰	2	12005	已對應
+GoodsConfig	1543	101104		GetWayID.1	317	組隊討伐	317	12049	已對應
+GoodsConfig	1544	101105		GetWayID.0	2	主線挑戰	2	12005	已對應
+GoodsConfig	1544	101105		GetWayID.1	317	組隊討伐	317	12049	已對應
+GoodsConfig	1546	101107		GetWayID.0	2	主線挑戰	2	12005	已對應
+GoodsConfig	1546	101107		GetWayID.1	100	遊歷	100	12012	已對應
+GoodsConfig	1547	101108		GetWayID.0	2	主線挑戰	2	12005	已對應
+GoodsConfig	1547	101108		GetWayID.1	100	遊歷	100	12012	已對應
+GoodsConfig	1552	101113		GetWayID.0	2	主線挑戰	2	12005	已對應
+GoodsConfig	1552	101113		GetWayID.1	100	遊歷	100	12012	已對應
+GoodsConfig	1553	101114		GetWayID.0	2	主線挑戰	2	12005	已對應
+GoodsConfig	1553	101114		GetWayID.1	100	遊歷	100	12012	已對應
+GoodsConfig	1555	111001		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	1556	111002		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	1557	111003		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	1660	131004		GetWayID.0	369	天武樞	369	12115	已對應
+GoodsConfig	1660	131004		GetWayID.1	50	集市	1	12004	已對應
+GoodsConfig	1660	131004		GetWayID.2	210	每日禮包	200	12032	已對應
+GoodsConfig	1661	131005		GetWayID.0	212	每月禮包	200	12032	已對應
+GoodsConfig	1673	140001		GetWayID.0	51	冠絕一戰商店	51	12008	已對應
+GoodsConfig	1673	140001		GetWayID.1	210	每日禮包	200	12032	已對應
+GoodsConfig	1673	140001		GetWayID.2	211	每週禮包	200	12032	已對應
+GoodsConfig	1674	140002		GetWayID.0	51	冠絕一戰商店	51	12008	已對應
+GoodsConfig	1674	140002		GetWayID.1	210	每日禮包	200	12032	已對應
+GoodsConfig	1674	140002		GetWayID.2	211	每週禮包	200	12032	已對應
+GoodsConfig	1675	140003		GetWayID.0	212	每月禮包	200	12032	已對應
+GoodsConfig	1676	140004		GetWayID.0	212	每月禮包	200	12032	已對應
+GoodsConfig	1735	151001		GetWayID.0	374	訪古掘珍	374	12121	已對應
+GoodsConfig	1735	151001		GetWayID.1	50	集市	1	12004	已對應
+GoodsConfig	1735	151001		GetWayID.2	210	每日禮包	200	12032	已對應
+GoodsConfig	1736	151002		GetWayID.0	374	訪古掘珍	374	12121	已對應
+GoodsConfig	1736	151002		GetWayID.1	50	集市	1	12004	已對應
+GoodsConfig	1736	151002		GetWayID.2	349	四時演武商店	349	12091	已對應
+GoodsConfig	1736	151002		GetWayID.3	210	每日禮包	200	12032	已對應
+GoodsConfig	1749	160001		GetWayID.0	349	四時演武商店	349	12091	已對應
+GoodsConfig	1749	160001		GetWayID.1	369	天武樞	369	12115	已對應
+GoodsConfig	1749	160001		GetWayID.2	307	幫會商店	50	12007	已對應
+GoodsConfig	1749	160001		GetWayID.3	210	每日禮包	200	12032	已對應
+GoodsConfig	1750	160002		GetWayID.0	369	天武樞	369	12115	已對應
+GoodsConfig	1750	160002		GetWayID.1	211	每週禮包	200	12032	已對應
+GoodsConfig	1750	160002		GetWayID.2	392	漁歌碼頭	392	12157	已對應
+GoodsConfig	1751	160003		GetWayID.0	212	每月禮包	200	12032	已對應
+GoodsConfig	1752	160004		GetWayID.0	212	每月禮包	200	12032	已對應
+GoodsConfig	1753	161001		GetWayID.0	392	漁歌碼頭	392	12157	已對應
+GoodsConfig	1754	161002		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1756	161004		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1771	180001		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	1771	180001		GetWayID.1	414	秘境奪金商店	414	12180	已對應
+GoodsConfig	1773	180003		GetWayID.0	212	每月禮包	200	12032	已對應
+GoodsConfig	1775	180005		GetWayID.0	335	農場商店	335	12071	已對應
+GoodsConfig	1776	180006		GetWayID.0	414	秘境奪金商店	414	12180	已對應
+GoodsConfig	1777	180007		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	1948	952002		GetWayID.0	51	冠絕一戰商店	51	12008	已對應
+GoodsConfig	1949	952003		GetWayID.0	301	運營活動	0		未指定跳轉鍵
+GoodsConfig	1962	961002		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1963	961003		GetWayID.0	52	銀霜樓	50	12007	已對應
+GoodsConfig	1964	961004		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1965	961005		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1966	961006		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1967	961007		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1968	961008		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1969	961009		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1970	961010		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1971	961011		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1972	961012		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1973	961013		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1974	961014		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1975	961015		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1976	961016		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1977	961017		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1978	961018		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1979	961019		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1980	961020		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1981	961021		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1982	961022		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1983	961023		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1984	961024		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1985	961025		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1986	961026		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1987	961027		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1988	961028		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1989	961029		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1990	961030		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1991	961031		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1992	961032		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1993	961033		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1994	961034		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1995	961035		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1996	961036		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1997	961037		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1998	961038		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	1999	961039		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2000	961040		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2001	961041		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2002	961042		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2003	961043		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2004	961044		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2005	961045		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2006	961046		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2007	961047		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2008	961048		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2009	961049		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2010	961050		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2011	961051		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2012	961052		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2013	961053		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2014	961054		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2015	961055		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2016	961056		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0
+GoodsConfig	2017	961057		GetWayID.0	313	運營活動	313		鍵未登記，事件為 0

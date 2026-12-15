@@ -1,0 +1,7 @@
+Row	DuanWeiID	Name	ScoreUpperLimit	ScoreLowerLimit	RankUpperLimit	RankLowerLimit	InheritScore
+1	1	无名小卒	1299	1	1	9999	1000
+2	2	初露锋芒	1599	1300	1	9999	1100
+3	3	江湖新秀	1899	1600	1	9999	1200
+4	4	武林高手	2199	1900	1	9999	1300
+5	5	盖世宗师	50000	2200	1	9999	1400
+6	6	天下第一	50000	2300	1	10	1500

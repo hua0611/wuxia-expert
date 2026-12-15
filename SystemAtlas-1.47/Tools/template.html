@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.47 功能與程式索引</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#153c3e;background:#f5f3ec;font:16px/1.6 system-ui,sans-serif}
+main,header{max-width:1040px;margin:auto;padding:1rem}header{padding-bottom:0}
+h1{font-size:clamp(24px,5vw,34px);margin:.25rem 0;letter-spacing:.04em}
+small{color:#9c492a;font-weight:bold;letter-spacing:.14em}p{margin:.2rem 0;color:#416163;font-size:14px}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:sticky;top:0;background:#f5f3ec;padding:8px 0}
+input,select,button{width:100%;border:1px solid #98acaa;background:white;border-radius:9px;color:inherit;font:inherit;padding:9px;min-width:0}
+input{grid-column:1/-1}#cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(292px,100%),1fr));margin:.5rem 0}
+article{border:1px solid #dedfd8;background:#fff;border-radius:12px;padding:15px;overflow-wrap:anywhere}
+h2{font-size:18px;margin:5px 0}strong{color:#9c492a;margin-right:.5em;font-variant-numeric:tabular-nums}article p{white-space:pre-wrap}
+button{cursor:pointer;background:#155453;color:white}span{font-size:13px;color:#266361;font-weight:600}
+@media(min-width:760px){nav{grid-template-columns:2fr 1fr 1fr}input{grid-column:1}}
+</style>
+<header><small>1.47　/　離線研究</small><h1>功能與程式索引</h1>
+<p>搜尋名稱、任務編號或 M 方法編號。原始欄位和候選方法僅供查證，開放條件與結算仍依實際服務為準。</p></header>
+<main><nav><input aria-label="搜尋" id="q" placeholder="試試 2001、幫會、M39258" type="search">
+<select id="section" aria-label="資料種類"></select><select id="kind" aria-label="分類"></select></nav>
+<p id="count" aria-live="polite"></p><div id="cards"></div><button id="more">再顯示 30 筆</button>
+<noscript>請用支援 JavaScript 的瀏覽器開啟，或直接查閱解壓後的 Directory 與 Coverage 檔案。</noscript></main>
+<script>
+const data=/*DATA*/[], byId=id=>document.getElementById(id);
+const q=byId('q'), section=byId('section'), kind=byId('kind'), list=byId('cards'), more=byId('more');
+const words=data.map(x=>x.join(' ').toLowerCase());
+function options(el,title,items){
+ el.replaceChildren(new Option(title,''));
+ for(const v of new Set(items))el.add(new Option(v,v));
+}
+function kinds(){options(kind,'所有分類',data.filter(x=>!section.value||section.value===x[0]).map(x=>x[1]));}
+function node(el,tag,label){const t=document.createElement(tag);t.textContent=label;el.append(t);return t}
+let limit=30;
+function show(){
+ const query=q.value.trim().toLowerCase(), parts=query.split(/\s+/);
+ const rows=data.filter(([s,k],i)=>(!section.value||section.value===s)&&(!kind.value||kind.value===k)&&parts.every(p=>words[i].includes(p)));
+ if(query)rows.sort((a,b)=>Number(b[2].toLowerCase()===query)-Number(a[2].toLowerCase()===query));
+ list.replaceChildren();
+ byId('count').textContent=rows.length?'共 '+rows.length.toLocaleString('zh-TW')+' 筆　顯示前 '+Math.min(rows.length,limit)+' 筆':'查無資料，請更換關鍵字或分類';
+ for(const [s,k,id,title,lines] of rows.slice(0,limit)){
+  const box=node(list,'article','');node(box,'span',s+'　/　'+k);
+  const h=node(box,'h2','');node(h,'strong',id);h.append(title);node(box,'p',lines);
+ }
+ more.hidden=limit>=rows.length;
+}
+function reset(){limit=30;show();window.scrollTo(0,0)}
+options(section,'所有資料',data.map(x=>x[0]));kinds();show();
+section.onchange=()=>{kinds();reset()};kind.onchange=q.oninput=reset;more.onclick=()=>{limit+=30;show()};
+</script></html>

@@ -1,0 +1,259 @@
+Table	GroupID	GroupRows	RowInGroup	Values
+playerexpconfig		200	1	Level=1 Exp=200 MaxStma=30 BootyAward=70001 ExtraStmaLimit=80
+playerexpconfig		200	2	Level=2 Exp=220 MaxStma=30 BootyAward=70001 ExtraStmaLimit=80
+playerexpconfig		200	200	Level=200 Exp=0 MaxStma=30 BootyAward=70001 ExtraStmaLimit=80
+levelupconsumedconfig		600	1	Level=1 NeedBreak=0 Money0=10 Count0=800 Money1=2 Count1=2000 BreakItem=0 BreakCount=0
+levelupconsumedconfig		600	2	Level=2 NeedBreak=0 Money0=10 Count0=1200 Money1=2 Count1=3000 BreakItem=0 BreakCount=0
+levelupconsumedconfig		600	600	Level=600 NeedBreak=0 Money0=10 Count0=69680000 Money1=2 Count1=3.544e+08 BreakItem=0 BreakCount=0
+equipposlevelconfig		501	1	Level=0 EquipLevelLimit=1 Money0=17 Count0=1 Money1=2 Count1=3000 UpAttrRatio=0
+equipposlevelconfig		501	2	Level=1 EquipLevelLimit=1 Money0=17 Count0=2 Money1=2 Count1=4500 UpAttrRatio=0.050000001
+equipposlevelconfig		501	501	Level=500 EquipLevelLimit=0 Money0=0 Count0=0 Money1=0 Count1=0 UpAttrRatio=25
+equipposcuilianconfig		51	1	Level=0 Break=0 EquipLevelLimit=3 Money0=18 Count0=1 Money1=2 Count1=45000 UpAttrRatio=0 SuccessRatio=1 FailAddRatio=0 SuccessAfterFailCnt=2
+equipposcuilianconfig		51	2	Level=1 Break=0 EquipLevelLimit=4 Money0=18 Count0=2 Money1=2 Count1=60000 UpAttrRatio=0.2 SuccessRatio=1 FailAddRatio=0 SuccessAfterFailCnt=2
+equipposcuilianconfig		51	51	Level=50 Break=0 EquipLevelLimit=0 Money0=0 Count0=0 Money1=0 Count1=0 UpAttrRatio=14 SuccessRatio=0 FailAddRatio=0 SuccessAfterFailCnt=0
+warpartneruplevelconfig	1	160	1	WarPartnerID=1 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	1	160	2	WarPartnerID=1 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	1	160	160	WarPartnerID=1 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	2	160	1	WarPartnerID=2 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	2	160	2	WarPartnerID=2 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	2	160	160	WarPartnerID=2 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	3	160	1	WarPartnerID=3 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	3	160	2	WarPartnerID=3 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	3	160	160	WarPartnerID=3 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	4	160	1	WarPartnerID=4 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	4	160	2	WarPartnerID=4 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	4	160	160	WarPartnerID=4 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	5	160	1	WarPartnerID=5 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	5	160	2	WarPartnerID=5 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	5	160	160	WarPartnerID=5 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	101	160	1	WarPartnerID=101 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	101	160	2	WarPartnerID=101 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	101	160	160	WarPartnerID=101 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	102	160	1	WarPartnerID=102 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	102	160	2	WarPartnerID=102 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	102	160	160	WarPartnerID=102 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	103	160	1	WarPartnerID=103 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	103	160	2	WarPartnerID=103 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	103	160	160	WarPartnerID=103 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	104	160	1	WarPartnerID=104 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	104	160	2	WarPartnerID=104 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	104	160	160	WarPartnerID=104 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	105	160	1	WarPartnerID=105 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	105	160	2	WarPartnerID=105 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	105	160	160	WarPartnerID=105 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	1001	160	1	WarPartnerID=1001 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	1001	160	2	WarPartnerID=1001 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	1001	160	160	WarPartnerID=1001 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	1002	160	1	WarPartnerID=1002 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	1002	160	2	WarPartnerID=1002 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	1002	160	160	WarPartnerID=1002 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	1003	160	1	WarPartnerID=1003 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	1003	160	2	WarPartnerID=1003 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	1003	160	160	WarPartnerID=1003 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	1004	160	1	WarPartnerID=1004 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	1004	160	2	WarPartnerID=1004 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	1004	160	160	WarPartnerID=1004 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	1005	160	1	WarPartnerID=1005 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	1005	160	2	WarPartnerID=1005 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	1005	160	160	WarPartnerID=1005 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	1006	160	1	WarPartnerID=1006 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	1006	160	2	WarPartnerID=1006 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	1006	160	160	WarPartnerID=1006 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	1007	160	1	WarPartnerID=1007 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	1007	160	2	WarPartnerID=1007 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	1007	160	160	WarPartnerID=1007 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	1008	160	1	WarPartnerID=1008 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	1008	160	2	WarPartnerID=1008 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	1008	160	160	WarPartnerID=1008 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	1009	160	1	WarPartnerID=1009 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	1009	160	2	WarPartnerID=1009 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	1009	160	160	WarPartnerID=1009 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+warpartneruplevelconfig	1010	160	1	WarPartnerID=1010 Level=1 Money0=60 Count0=5000 Money1=2 Count1=300000
+warpartneruplevelconfig	1010	160	2	WarPartnerID=1010 Level=2 Money0=60 Count0=5600 Money1=2 Count1=350000
+warpartneruplevelconfig	1010	160	160	WarPartnerID=1010 Level=160 Money0=0 Count0=0 Money1=0 Count1=0
+soulformationlevelconfig	10001	100	1	SoulFormationID=10001 Level=1 ItemID=180001 ItemCount=20 MoneyType=2 MoneyCount=2000000
+soulformationlevelconfig	10001	100	2	SoulFormationID=10001 Level=2 ItemID=180001 ItemCount=25 MoneyType=2 MoneyCount=2200000
+soulformationlevelconfig	10001	100	100	SoulFormationID=10001 Level=100 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+soulformationlevelconfig	10002	200	1	SoulFormationID=10002 Level=1 ItemID=180001 ItemCount=32 MoneyType=2 MoneyCount=4000000
+soulformationlevelconfig	10002	200	2	SoulFormationID=10002 Level=2 ItemID=180001 ItemCount=40 MoneyType=2 MoneyCount=4400000
+soulformationlevelconfig	10002	200	200	SoulFormationID=10002 Level=200 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+soulformationlevelconfig	10003	300	1	SoulFormationID=10003 Level=1 ItemID=180001 ItemCount=56 MoneyType=2 MoneyCount=6000000
+soulformationlevelconfig	10003	300	2	SoulFormationID=10003 Level=2 ItemID=180001 ItemCount=70 MoneyType=2 MoneyCount=6600000
+soulformationlevelconfig	10003	300	300	SoulFormationID=10003 Level=300 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+warsoullevelconfig	26001	150	1	ID=26001 Level=1 ItemID=26101 ItemCount=25000 MoneyType=2 MoneyCount=100000
+warsoullevelconfig	26001	150	2	ID=26001 Level=2 ItemID=26101 ItemCount=27500 MoneyType=2 MoneyCount=120000
+warsoullevelconfig	26001	150	150	ID=26001 Level=150 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+warsoullevelconfig	26002	150	1	ID=26002 Level=1 ItemID=26101 ItemCount=50000 MoneyType=2 MoneyCount=150000
+warsoullevelconfig	26002	150	2	ID=26002 Level=2 ItemID=26101 ItemCount=55000 MoneyType=2 MoneyCount=180000
+warsoullevelconfig	26002	150	150	ID=26002 Level=150 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+warsoullevelconfig	26003	150	1	ID=26003 Level=1 ItemID=26101 ItemCount=50000 MoneyType=2 MoneyCount=150000
+warsoullevelconfig	26003	150	2	ID=26003 Level=2 ItemID=26101 ItemCount=55000 MoneyType=2 MoneyCount=180000
+warsoullevelconfig	26003	150	150	ID=26003 Level=150 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+warsoullevelconfig	26004	150	1	ID=26004 Level=1 ItemID=26101 ItemCount=50000 MoneyType=2 MoneyCount=150000
+warsoullevelconfig	26004	150	2	ID=26004 Level=2 ItemID=26101 ItemCount=55000 MoneyType=2 MoneyCount=180000
+warsoullevelconfig	26004	150	150	ID=26004 Level=150 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+warsoullevelconfig	26005	150	1	ID=26005 Level=1 ItemID=26101 ItemCount=50000 MoneyType=2 MoneyCount=150000
+warsoullevelconfig	26005	150	2	ID=26005 Level=2 ItemID=26101 ItemCount=55000 MoneyType=2 MoneyCount=180000
+warsoullevelconfig	26005	150	150	ID=26005 Level=150 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+warsoullevelconfig	26006	150	1	ID=26006 Level=1 ItemID=26101 ItemCount=25000 MoneyType=2 MoneyCount=100000
+warsoullevelconfig	26006	150	2	ID=26006 Level=2 ItemID=26101 ItemCount=27500 MoneyType=2 MoneyCount=120000
+warsoullevelconfig	26006	150	150	ID=26006 Level=150 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+warsoullevelconfig	26007	150	1	ID=26007 Level=1 ItemID=26101 ItemCount=100000 MoneyType=2 MoneyCount=250000
+warsoullevelconfig	26007	150	2	ID=26007 Level=2 ItemID=26101 ItemCount=110000 MoneyType=2 MoneyCount=300000
+warsoullevelconfig	26007	150	150	ID=26007 Level=150 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+warsoullevelconfig	26008	150	1	ID=26008 Level=1 ItemID=26101 ItemCount=100000 MoneyType=2 MoneyCount=250000
+warsoullevelconfig	26008	150	2	ID=26008 Level=2 ItemID=26101 ItemCount=110000 MoneyType=2 MoneyCount=300000
+warsoullevelconfig	26008	150	150	ID=26008 Level=150 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+warsoullevelconfig	26009	150	1	ID=26009 Level=1 ItemID=26101 ItemCount=100000 MoneyType=2 MoneyCount=250000
+warsoullevelconfig	26009	150	2	ID=26009 Level=2 ItemID=26101 ItemCount=110000 MoneyType=2 MoneyCount=300000
+warsoullevelconfig	26009	150	150	ID=26009 Level=150 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+warsoullevelconfig	26010	150	1	ID=26010 Level=1 ItemID=26101 ItemCount=100000 MoneyType=2 MoneyCount=250000
+warsoullevelconfig	26010	150	2	ID=26010 Level=2 ItemID=26101 ItemCount=110000 MoneyType=2 MoneyCount=300000
+warsoullevelconfig	26010	150	150	ID=26010 Level=150 ItemID=0 ItemCount=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	10001	60	1	SkillID=10001 Level=1 Item0=40101 Count0=10 Item1=0 Count1=0 MoneyType=2 MoneyCount=500000
+superskilluplevelconfig	10001	60	2	SkillID=10001 Level=2 Item0=40101 Count0=11 Item1=0 Count1=0 MoneyType=2 MoneyCount=525000
+superskilluplevelconfig	10001	60	60	SkillID=10001 Level=60 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	10002	60	1	SkillID=10002 Level=1 Item0=40101 Count0=10 Item1=0 Count1=0 MoneyType=2 MoneyCount=500000
+superskilluplevelconfig	10002	60	2	SkillID=10002 Level=2 Item0=40101 Count0=11 Item1=0 Count1=0 MoneyType=2 MoneyCount=525000
+superskilluplevelconfig	10002	60	60	SkillID=10002 Level=60 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	10003	60	1	SkillID=10003 Level=1 Item0=40101 Count0=10 Item1=0 Count1=0 MoneyType=2 MoneyCount=500000
+superskilluplevelconfig	10003	60	2	SkillID=10003 Level=2 Item0=40101 Count0=11 Item1=0 Count1=0 MoneyType=2 MoneyCount=525000
+superskilluplevelconfig	10003	60	60	SkillID=10003 Level=60 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	10004	60	1	SkillID=10004 Level=1 Item0=40101 Count0=10 Item1=0 Count1=0 MoneyType=2 MoneyCount=500000
+superskilluplevelconfig	10004	60	2	SkillID=10004 Level=2 Item0=40101 Count0=11 Item1=0 Count1=0 MoneyType=2 MoneyCount=525000
+superskilluplevelconfig	10004	60	60	SkillID=10004 Level=60 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	10005	60	1	SkillID=10005 Level=1 Item0=40101 Count0=10 Item1=0 Count1=0 MoneyType=2 MoneyCount=500000
+superskilluplevelconfig	10005	60	2	SkillID=10005 Level=2 Item0=40101 Count0=11 Item1=0 Count1=0 MoneyType=2 MoneyCount=525000
+superskilluplevelconfig	10005	60	60	SkillID=10005 Level=60 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	20001	90	1	SkillID=20001 Level=1 Item0=40101 Count0=30 Item1=0 Count1=0 MoneyType=2 MoneyCount=1500000
+superskilluplevelconfig	20001	90	2	SkillID=20001 Level=2 Item0=40101 Count0=32 Item1=0 Count1=0 MoneyType=2 MoneyCount=1575000
+superskilluplevelconfig	20001	90	90	SkillID=20001 Level=90 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	20002	90	1	SkillID=20002 Level=1 Item0=40101 Count0=30 Item1=0 Count1=0 MoneyType=2 MoneyCount=1500000
+superskilluplevelconfig	20002	90	2	SkillID=20002 Level=2 Item0=40101 Count0=32 Item1=0 Count1=0 MoneyType=2 MoneyCount=1575000
+superskilluplevelconfig	20002	90	90	SkillID=20002 Level=90 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	20003	90	1	SkillID=20003 Level=1 Item0=40101 Count0=30 Item1=0 Count1=0 MoneyType=2 MoneyCount=1500000
+superskilluplevelconfig	20003	90	2	SkillID=20003 Level=2 Item0=40101 Count0=32 Item1=0 Count1=0 MoneyType=2 MoneyCount=1575000
+superskilluplevelconfig	20003	90	90	SkillID=20003 Level=90 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	20004	90	1	SkillID=20004 Level=1 Item0=40101 Count0=30 Item1=0 Count1=0 MoneyType=2 MoneyCount=1500000
+superskilluplevelconfig	20004	90	2	SkillID=20004 Level=2 Item0=40101 Count0=32 Item1=0 Count1=0 MoneyType=2 MoneyCount=1575000
+superskilluplevelconfig	20004	90	90	SkillID=20004 Level=90 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	20005	90	1	SkillID=20005 Level=1 Item0=40101 Count0=30 Item1=0 Count1=0 MoneyType=2 MoneyCount=1500000
+superskilluplevelconfig	20005	90	2	SkillID=20005 Level=2 Item0=40101 Count0=32 Item1=0 Count1=0 MoneyType=2 MoneyCount=1575000
+superskilluplevelconfig	20005	90	90	SkillID=20005 Level=90 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	30001	120	1	SkillID=30001 Level=1 Item0=40101 Count0=80 Item1=0 Count1=0 MoneyType=2 MoneyCount=4000000
+superskilluplevelconfig	30001	120	2	SkillID=30001 Level=2 Item0=40101 Count0=84 Item1=0 Count1=0 MoneyType=2 MoneyCount=4200000
+superskilluplevelconfig	30001	120	120	SkillID=30001 Level=120 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	30002	120	1	SkillID=30002 Level=1 Item0=40101 Count0=80 Item1=0 Count1=0 MoneyType=2 MoneyCount=4000000
+superskilluplevelconfig	30002	120	2	SkillID=30002 Level=2 Item0=40101 Count0=84 Item1=0 Count1=0 MoneyType=2 MoneyCount=4200000
+superskilluplevelconfig	30002	120	120	SkillID=30002 Level=120 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	30003	120	1	SkillID=30003 Level=1 Item0=40101 Count0=80 Item1=0 Count1=0 MoneyType=2 MoneyCount=4000000
+superskilluplevelconfig	30003	120	2	SkillID=30003 Level=2 Item0=40101 Count0=84 Item1=0 Count1=0 MoneyType=2 MoneyCount=4200000
+superskilluplevelconfig	30003	120	120	SkillID=30003 Level=120 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	30004	120	1	SkillID=30004 Level=1 Item0=40101 Count0=80 Item1=0 Count1=0 MoneyType=2 MoneyCount=4000000
+superskilluplevelconfig	30004	120	2	SkillID=30004 Level=2 Item0=40101 Count0=84 Item1=0 Count1=0 MoneyType=2 MoneyCount=4200000
+superskilluplevelconfig	30004	120	120	SkillID=30004 Level=120 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	30005	120	1	SkillID=30005 Level=1 Item0=40101 Count0=80 Item1=0 Count1=0 MoneyType=2 MoneyCount=4000000
+superskilluplevelconfig	30005	120	2	SkillID=30005 Level=2 Item0=40101 Count0=84 Item1=0 Count1=0 MoneyType=2 MoneyCount=4200000
+superskilluplevelconfig	30005	120	120	SkillID=30005 Level=120 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	30006	120	1	SkillID=30006 Level=1 Item0=40101 Count0=80 Item1=0 Count1=0 MoneyType=2 MoneyCount=4000000
+superskilluplevelconfig	30006	120	2	SkillID=30006 Level=2 Item0=40101 Count0=84 Item1=0 Count1=0 MoneyType=2 MoneyCount=4200000
+superskilluplevelconfig	30006	120	120	SkillID=30006 Level=120 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	30007	120	1	SkillID=30007 Level=1 Item0=40101 Count0=80 Item1=0 Count1=0 MoneyType=2 MoneyCount=4000000
+superskilluplevelconfig	30007	120	2	SkillID=30007 Level=2 Item0=40101 Count0=84 Item1=0 Count1=0 MoneyType=2 MoneyCount=4200000
+superskilluplevelconfig	30007	120	120	SkillID=30007 Level=120 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	30008	90	1	SkillID=30008 Level=1 Item0=40101 Count0=30 Item1=0 Count1=0 MoneyType=2 MoneyCount=1500000
+superskilluplevelconfig	30008	90	2	SkillID=30008 Level=2 Item0=40101 Count0=32 Item1=0 Count1=0 MoneyType=2 MoneyCount=1575000
+superskilluplevelconfig	30008	90	90	SkillID=30008 Level=90 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	30009	120	1	SkillID=30009 Level=1 Item0=40101 Count0=80 Item1=0 Count1=0 MoneyType=2 MoneyCount=4000000
+superskilluplevelconfig	30009	120	2	SkillID=30009 Level=2 Item0=40101 Count0=84 Item1=0 Count1=0 MoneyType=2 MoneyCount=4200000
+superskilluplevelconfig	30009	120	120	SkillID=30009 Level=120 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	30010	90	1	SkillID=30010 Level=1 Item0=40101 Count0=30 Item1=0 Count1=0 MoneyType=2 MoneyCount=1500000
+superskilluplevelconfig	30010	90	2	SkillID=30010 Level=2 Item0=40101 Count0=32 Item1=0 Count1=0 MoneyType=2 MoneyCount=1575000
+superskilluplevelconfig	30010	90	90	SkillID=30010 Level=90 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+superskilluplevelconfig	30011	120	1	SkillID=30011 Level=1 Item0=40101 Count0=80 Item1=0 Count1=0 MoneyType=2 MoneyCount=4000000
+superskilluplevelconfig	30011	120	2	SkillID=30011 Level=2 Item0=40101 Count0=84 Item1=0 Count1=0 MoneyType=2 MoneyCount=4200000
+superskilluplevelconfig	30011	120	120	SkillID=30011 Level=120 Item0=0 Count0=0 Item1=0 Count1=0 MoneyType=0 MoneyCount=0
+weaponstarconfig	38101	5	1	ID=38101 SkinID=0 Star=1 Item0=38101 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38101	5	2	ID=38101 SkinID=0 Star=2 Item0=38101 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38101	5	5	ID=38101 SkinID=0 Star=5 Item0=38101 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38102	5	1	ID=38102 SkinID=0 Star=1 Item0=38102 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38102	5	2	ID=38102 SkinID=0 Star=2 Item0=38102 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38102	5	5	ID=38102 SkinID=0 Star=5 Item0=38102 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38103	5	1	ID=38103 SkinID=0 Star=1 Item0=38103 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38103	5	2	ID=38103 SkinID=0 Star=2 Item0=38103 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38103	5	5	ID=38103 SkinID=0 Star=5 Item0=38103 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38104	5	1	ID=38104 SkinID=0 Star=1 Item0=38104 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38104	5	2	ID=38104 SkinID=0 Star=2 Item0=38104 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38104	5	5	ID=38104 SkinID=0 Star=5 Item0=38104 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38105	5	1	ID=38105 SkinID=0 Star=1 Item0=38105 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38105	5	2	ID=38105 SkinID=0 Star=2 Item0=38105 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38105	5	5	ID=38105 SkinID=0 Star=5 Item0=38105 Count0=20 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38201	5	1	ID=38201 SkinID=0 Star=1 Item0=38201 Count0=5 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38201	5	2	ID=38201 SkinID=0 Star=2 Item0=38201 Count0=5 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38201	5	5	ID=38201 SkinID=0 Star=5 Item0=38201 Count0=5 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38202	5	1	ID=38202 SkinID=0 Star=1 Item0=38202 Count0=5 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38202	5	2	ID=38202 SkinID=0 Star=2 Item0=38202 Count0=5 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38202	5	5	ID=38202 SkinID=0 Star=5 Item0=38202 Count0=5 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38203	5	1	ID=38203 SkinID=0 Star=1 Item0=38203 Count0=5 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38203	5	2	ID=38203 SkinID=0 Star=2 Item0=38203 Count0=5 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38203	5	5	ID=38203 SkinID=0 Star=5 Item0=38203 Count0=5 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38204	5	1	ID=38204 SkinID=0 Star=1 Item0=38204 Count0=5 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38204	5	2	ID=38204 SkinID=0 Star=2 Item0=38204 Count0=5 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38204	5	5	ID=38204 SkinID=0 Star=5 Item0=38204 Count0=5 Item1=0 Count1=0 FightVal=0
+weaponstarconfig	38301	5	1	ID=38301 SkinID=0 Star=1 Item0=38301 Count0=2 Item1=39502 Count1=50 FightVal=0
+weaponstarconfig	38301	5	2	ID=38301 SkinID=0 Star=2 Item0=38301 Count0=2 Item1=39502 Count1=50 FightVal=0
+weaponstarconfig	38301	5	5	ID=38301 SkinID=0 Star=5 Item0=38301 Count0=2 Item1=39502 Count1=50 FightVal=0
+weaponstarconfig	38302	5	1	ID=38302 SkinID=0 Star=1 Item0=38302 Count0=2 Item1=39502 Count1=50 FightVal=0
+weaponstarconfig	38302	5	2	ID=38302 SkinID=0 Star=2 Item0=38302 Count0=2 Item1=39502 Count1=50 FightVal=0
+weaponstarconfig	38302	5	5	ID=38302 SkinID=0 Star=5 Item0=38302 Count0=2 Item1=39502 Count1=50 FightVal=0
+weaponstarconfig	38303	5	1	ID=38303 SkinID=0 Star=1 Item0=38303 Count0=2 Item1=39502 Count1=50 FightVal=0
+weaponstarconfig	38303	5	2	ID=38303 SkinID=0 Star=2 Item0=38303 Count0=2 Item1=39502 Count1=50 FightVal=0
+weaponstarconfig	38303	5	5	ID=38303 SkinID=0 Star=5 Item0=38303 Count0=2 Item1=39502 Count1=50 FightVal=0
+weaponstarconfig	38304	5	1	ID=38304 SkinID=0 Star=1 Item0=38304 Count0=2 Item1=39502 Count1=50 FightVal=0
+weaponstarconfig	38304	5	2	ID=38304 SkinID=0 Star=2 Item0=38304 Count0=2 Item1=39502 Count1=50 FightVal=0
+weaponstarconfig	38304	5	5	ID=38304 SkinID=0 Star=5 Item0=38304 Count0=2 Item1=39502 Count1=50 FightVal=0
+weaponstarconfig	38401	20	1	ID=38401 SkinID=0 Star=1 Item0=38401 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38401	20	2	ID=38401 SkinID=0 Star=2 Item0=38401 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38401	20	20	ID=38401 SkinID=38501 Star=10 Item0=38401 Count0=5 Item1=39501 Count1=250 FightVal=30000
+weaponstarconfig	38402	20	1	ID=38402 SkinID=0 Star=1 Item0=38402 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38402	20	2	ID=38402 SkinID=0 Star=2 Item0=38402 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38402	20	20	ID=38402 SkinID=38503 Star=10 Item0=38402 Count0=5 Item1=39501 Count1=250 FightVal=30000
+weaponstarconfig	38403	20	1	ID=38403 SkinID=38504 Star=1 Item0=38403 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38403	20	2	ID=38403 SkinID=38504 Star=2 Item0=38403 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38403	20	20	ID=38403 SkinID=0 Star=10 Item0=38403 Count0=5 Item1=39501 Count1=250 FightVal=30000
+weaponstarconfig	38404	20	1	ID=38404 SkinID=0 Star=1 Item0=38404 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38404	20	2	ID=38404 SkinID=0 Star=2 Item0=38404 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38404	20	20	ID=38404 SkinID=38502 Star=10 Item0=38404 Count0=5 Item1=39501 Count1=250 FightVal=30000
+weaponstarconfig	38405	20	1	ID=38405 SkinID=0 Star=1 Item0=38405 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38405	20	2	ID=38405 SkinID=0 Star=2 Item0=38405 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38405	20	20	ID=38405 SkinID=38505 Star=10 Item0=38405 Count0=5 Item1=39501 Count1=250 FightVal=30000
+weaponstarconfig	38406	5	1	ID=38406 SkinID=0 Star=1 Item0=38406 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38406	5	2	ID=38406 SkinID=0 Star=2 Item0=38406 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38406	5	5	ID=38406 SkinID=0 Star=5 Item0=38406 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38407	10	1	ID=38407 SkinID=0 Star=1 Item0=38407 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38407	10	2	ID=38407 SkinID=0 Star=2 Item0=38407 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38407	10	10	ID=38407 SkinID=0 Star=10 Item0=38407 Count0=5 Item1=39501 Count1=250 FightVal=30000
+weaponstarconfig	38408	5	1	ID=38408 SkinID=0 Star=1 Item0=38408 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38408	5	2	ID=38408 SkinID=0 Star=2 Item0=38408 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38408	5	5	ID=38408 SkinID=0 Star=5 Item0=38408 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38409	10	1	ID=38409 SkinID=0 Star=1 Item0=38409 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38409	10	2	ID=38409 SkinID=0 Star=2 Item0=38409 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38409	10	10	ID=38409 SkinID=0 Star=10 Item0=38409 Count0=5 Item1=39501 Count1=250 FightVal=30000
+weaponstarconfig	38410	5	1	ID=38410 SkinID=0 Star=1 Item0=38410 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38410	5	2	ID=38410 SkinID=0 Star=2 Item0=38410 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38410	5	5	ID=38410 SkinID=0 Star=5 Item0=38410 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38411	10	1	ID=38411 SkinID=0 Star=1 Item0=38411 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38411	10	2	ID=38411 SkinID=0 Star=2 Item0=38411 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38411	10	10	ID=38411 SkinID=0 Star=10 Item0=38411 Count0=5 Item1=39501 Count1=250 FightVal=30000
+weaponstarconfig	38412	5	1	ID=38412 SkinID=0 Star=1 Item0=38412 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38412	5	2	ID=38412 SkinID=0 Star=2 Item0=38412 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38412	5	5	ID=38412 SkinID=0 Star=5 Item0=38412 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38413	10	1	ID=38413 SkinID=0 Star=1 Item0=38413 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38413	10	2	ID=38413 SkinID=0 Star=2 Item0=38413 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38413	10	10	ID=38413 SkinID=0 Star=10 Item0=38413 Count0=5 Item1=39501 Count1=250 FightVal=30000
+weaponstarconfig	38414	5	1	ID=38414 SkinID=0 Star=1 Item0=38414 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38414	5	2	ID=38414 SkinID=0 Star=2 Item0=38414 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38414	5	5	ID=38414 SkinID=0 Star=5 Item0=38414 Count0=2 Item1=0 Count1=0 FightVal=10000
+weaponstarconfig	38415	10	1	ID=38415 SkinID=0 Star=1 Item0=38415 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38415	10	2	ID=38415 SkinID=0 Star=2 Item0=38415 Count0=1 Item1=39501 Count1=50 FightVal=10000
+weaponstarconfig	38415	10	10	ID=38415 SkinID=0 Star=10 Item0=38415 Count0=5 Item1=39501 Count1=250 FightVal=30000

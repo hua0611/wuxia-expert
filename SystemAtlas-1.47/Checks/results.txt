@@ -1,0 +1,6 @@
+Community 40 passed
+Growth 30 passed
+Home 41 passed
+Inventory 28 passed
+Modes 33 passed
+Offline synthetic checks passed = 172

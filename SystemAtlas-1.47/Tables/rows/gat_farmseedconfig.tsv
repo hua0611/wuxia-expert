@@ -1,0 +1,8 @@
+Row	SeedID	SeedName	SeedCurrencyType	CropQuality	Weight	BuyCostCurrencyType	BuyCostCurrencyCnt	BuyLimitCntDaily
+1	1	普通種子	44	1	65	3	100	10
+2	2	普通種子	44	2	30	3	100	10
+3	3	普通種子	44	3	5	3	100	10
+4	4	稀有種子	45	2	70	3	200	10
+5	5	稀有種子	45	3	20	3	200	10
+6	6	稀有種子	45	4	10	3	200	10
+7	7	福地靈籽	46	5	100	0	0	0

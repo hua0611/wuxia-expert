@@ -1,0 +1,4 @@
+Row	PlayID	LevelID	PlayHeroIDArray.0	PlayHeroIDArray.1	PlayHeroIDArray.2	PlayHeroIDArray.3	PlayHeroIDArray.4	GamePlaySkillIDArray.0	GamePlaySkillIDArray.1	WarSoulIDArray.0	WarSoulIDArray.1	WarSoulIDArray.2
+1	10001	200101	1	0	0	0	0	7374	0	0	0	0
+2	10002	200102	2	0	0	0	0	7374	0	0	0	0
+3	10003	200103	2	0	0	0	0	7374	0	0	0	0

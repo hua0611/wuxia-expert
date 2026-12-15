@@ -1,0 +1,5 @@
+Row	Quality	Type	RefreshWeight	MinAppearCnt	GuaranteeAppearCnt	RefreshCostItem	RefreshCostNum
+1	4	1	5000	1	4	11005	1
+2	5	1	3000	3	12	11005	1
+3	6	1	2000	6	24	11005	1
+4	7	2	1000	12	48	11005	10

@@ -1,0 +1,10 @@
+Row	BaitID	BaitName	FishType	BaitTab	BaitQuality	BaitSmallFishRate	BaitMediumFishRate	BaitBigFishRate	RareCurrencyRate	FreeCostRate	LiveRate	SizeRate	RareRate
+1	101	蚯蚓	0	0	3	0	0	0	0	0	0	0	0
+2	102	螞蚱	1	1	4	50	0	0	0	0	0	0	0
+3	103	魚苗	2	2	4	0	50	0	0	0	0	0	0
+4	104	肉糜	3	3	5	0	0	50	0	0	0	0	0
+5	105	桃花酥	0	5	5	0	0	0	100	0	0	0	0
+6	106	閃電鰻	0	6	5	0	0	0	0	30	0	0	0
+7	107	螢光藻	4	4	5	0	0	0	0	0	50	0	0
+8	108	含香苞	0	7	5	0	0	0	0	0	0	50	0
+9	109	眠魚鈴	0	8	6	0	0	0	0	0	0	0	50

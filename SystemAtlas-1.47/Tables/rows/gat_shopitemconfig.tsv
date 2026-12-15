@@ -1,0 +1,7 @@
+Row	ShopID	Name	CurrencyType	CurrencyNum	Discount	ItemID	ItemNum	LimitNum	LevelMin	LevelMax
+1	71001	刷新道具	3	20	0	10401	1	0	0	0
+2	71002	一包刷新道具	3	50	8	10401	3	0	0	0
+3	71003	一大包刷新道具	3	70	7	10401	5	0	0	0
+4	72001	增加步数道具	3	30	0	10402	1	0	0	0
+5	73001	销毁英雄道具	3	10	0	10403	1	0	0	0
+6	74001	升级英雄道具	3	30	0	10404	1	0	0	0

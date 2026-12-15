@@ -1,0 +1,11 @@
+MatchID	MatchGroupID	OpenSvrDayCnt	ParticipantCountLeft	ParticipantCountRight
+1	1	0	2	75
+2	2	0	2	64
+3	3	30	2	64
+4	3	60	2	64
+5	3	90	2	64
+6	3	180	2	64
+7	4	30	2	64
+8	4	60	2	64
+9	4	90	2	64
+10	4	180	2	64

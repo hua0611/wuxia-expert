@@ -1,0 +1,6 @@
+Row	ActivityID	LevelID	LevelName	GameTime	SunccScore	UnlockLevel	UnlockScore	UnlockDay	ItemBaseRock	HookRockSpeed	HookRockAngle	AddItemRockNum	ItemRockAddPerNum	AddItemSpeedNum	ItemSpeedAddPerNum	ItemRockMaxValue	RandomItemConfig.0.ItemID	RandomItemConfig.0.Probability	RandomItemConfig.1.ItemID	RandomItemConfig.1.Probability	RandomItemConfig.2.ItemID	RandomItemConfig.2.Probability
+1	382002	1		120	1000	0	0	1	2	2	80	5	100	5	200	10	1	400	2	300	3	300
+2	382002	2		120	1000	1	0	3	2	2	80	5	100	5	200	10	1	400	2	300	3	300
+3	382002	3		120	1000	2	0	5	3	3	80	4	200	4	300	10	1	400	2	300	3	300
+4	382002	4		120	1000	3	0	7	3	3	80	4	300	4	300	10	1	400	2	300	3	300
+5	382002	5		120	1000	4	0	9	4	4	80	4	400	4	400	10	1	400	2	300	3	300

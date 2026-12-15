@@ -1,0 +1,9 @@
+Row	SkinID	HeroID	SkillList.0.Name	SkillList.1.Name	SkillList.2.Name	SkillList.3.Name	SkillList.4.Name	SkillList.5.Name
+1	500801	5008	huandan	skill1	skill2	skill3	huishou	
+2	501101	5011	huandan	skill1	skill2	skill3		
+3	301201	3012	huandan	skill1	skill2	skill3		
+4	100801	1008	huandan	skill1	skill2	skill3		
+5	200801	2008	huandan	skill1	skill2	skill3		
+6	400801	4008	huandan	skill1	skill2	skill3		
+7	501201	5012	huandan	skill1	skill2	skill3		
+8	401301	4013	huandan	skill1	skill2	skill3		

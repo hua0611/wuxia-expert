@@ -1,0 +1,7 @@
+Row	Quality	ChipCnt	CurrencyList.0.CurrencyType	CurrencyList.0.CurrencyCnt	CurrencyList.1.CurrencyType	CurrencyList.1.CurrencyCnt	ItemList.0.ItemID	ItemList.0.ItemCnt	ItemList.1.ItemID	ItemList.1.ItemCnt
+1	1	1	105	300	0	0	0	0	0	0
+2	2	1	105	1200	0	0	0	0	0	0
+3	3	1	105	2000	0	0	0	0	0	0
+4	4	1	105	3000	0	0	0	0	0	0
+5	5	1	105	5000	0	0	0	0	0	0
+6	6	1	105	10000	0	0	0	0	0	0

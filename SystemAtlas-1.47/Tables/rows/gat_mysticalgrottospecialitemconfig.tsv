@@ -1,0 +1,5 @@
+Row	SpecialItemID	SpecialItemName	SpecialItemEff1	SpecialItemEff2	SpecialItemEff3	SpecialItemEff4	SpecialItemType	Param1	Param2
+1	1001	九宮格炸彈	389	391	395	394	1	3	3
+2	1002	豎型炸彈	389	392	396	394	1	1	20
+3	1003	橫型炸彈	389	393	397	394	1	20	1
+4	1004	羅盤	400	0	0	0	2	0	0

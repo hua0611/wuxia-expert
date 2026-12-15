@@ -1,0 +1,3 @@
+Row	FashionID	Name	Quality	FashionType	FashionTypeName	ActiveData.ActiveType	ActiveData.ConditionParam1	ActiveData.ConditionParam2	ActiveData.ConditionParam3	ShowType	Duration	ImpactData.0.DataType	ImpactData.0.AddType	ImpactData.0.Value	ImpactData.1.DataType	ImpactData.1.AddType	ImpactData.1.Value
+1	1001	默認時裝	3	1	衣服	0	0	0	0	0	0	0	0	0	0	0	0
+2	100101	除魔衛道	4	1	衣服	2	100101	1	0	0	0	1	1	40	2	1	400

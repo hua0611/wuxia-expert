@@ -1,0 +1,4 @@
+Row	CurrencyType	UpperRecoverLimit	RecoverInteval
+1	44	5	7200
+2	73	50	1800
+3	104	6	28800

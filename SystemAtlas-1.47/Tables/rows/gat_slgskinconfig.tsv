@@ -1,0 +1,6 @@
+Row	SkinID	LevelID	SeasonID	NodeIconList.0.NodeID	NodeIconList.1.NodeID	NodeIconList.2.NodeID	NodeIconList.3.NodeID	NodeIconList.4.NodeID	NodeIconList.5.NodeID	NodeIconList.6.NodeID	NodeIconList.7.NodeID	NodeIconList.8.NodeID	CenterCityEffectID	EffectOffset.X	EffectOffset.Y	TitleNodeID	TitleEffectID
+1	1001	1	1	3	4	5	6	7	8	9	10	21	0	0	0	21	889
+2	1002	1	2	3	4	5	6	7	8	9	10	21	0	0	0	21	889
+3	1003	1	3	3	4	5	6	7	8	9	10	21	0	0	0	21	889
+4	1004	1	4	3	4	5	6	7	8	9	10	21	0	0	0	21	889
+5	1005	1	5	3	4	5	6	7	8	9	10	21	0	0	0	21	889

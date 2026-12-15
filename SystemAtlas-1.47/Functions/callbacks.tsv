@@ -1,0 +1,58 @@
+Key	HandlerID	CallerID	Label	Via	FieldID	Offset	CtorID	CallbackID	CallbackType	Method
+4	12022	12022	L0027	閉包建構			12183	12184	C4Game.ResLevelUI	<.ctor>b__135
+9	12027	12027	L0067	靜態欄位	6712	0xc0		12028	C4Game.EquipDecomposeUI	<.ctor>b__3_136
+10	12029	12029	L0054	靜態欄位	6714	0xd0		12030	C4Game.ChatUI	<.ctor>b__3_137
+51	12008	12008	L0054	靜態欄位	6693	0x28		12009	C4Game.ShopPage	<.ctor>b__3_129
+52	12010	12010	L0027	閉包建構			12181	12182	C4Game.ShopPage	<.ctor>b__130
+63	12013	12013	L0065	靜態欄位	6698	0x50		12014	C4Game.WorldBossUI	<.ctor>b__3_131
+64	12016	12016	L0065	靜態欄位	6701	0x68		12017	C4Game.AssistFightPage	<.ctor>b__3_132
+110	12018	12018	L0065	靜態欄位	6703	0x78		12019	C4Game.DrawCardMainUI	<.ctor>b__3_133
+111	12020	12020	L0065	靜態欄位	6705	0x88		12021	C4Game.FaBaoMainUI	<.ctor>b__3_134
+113	12033	12033	L0065	靜態欄位	6718	0xf0		12034	C4Game.DrawCardMainUI	<.ctor>b__3_139
+200	12032	12032	L0032	閉包建構			12185	12186	C4Game.DailyActCenterUI	<.ctor>b__138
+311	12042	12042	L0067	靜態欄位	6727	0x138		12043	C4Game.EquipBagUi	<.ctor>b__3_140
+312	12044	12044	L0039	閉包建構			12187	12188	C4Game.FaBaoMiJiUI	<.ctor>b__141
+314	12045	12045	L0088	靜態欄位	6730	0x150		12046	C4Game.AssociationBossUI	<.ctor>b__3_142
+321	12053	12053	L0066	靜態欄位	6739	0x198		12054	C4Game.MonopolyActivityBoardUI	<.ctor>b__3_143
+321	12053	12054	L0047	靜態欄位	6738	0x190		12055		<.ctor>b__3_144
+322	12056	12056	L0066	靜態欄位	6741	0x1a8		12057	C4Game.BladesOfTheGuardiansShopMainUI	<.ctor>b__3_145
+323	12058	12058	L0065	靜態欄位	6743	0x1b8		12059	C4Game.CollectItemActShopUI	<.ctor>b__3_146
+331	12067	12067	L0029	閉包建構			12189	12190	C4Game.WindCloudActShopMainUI	<.ctor>b__147
+335	12071	12071	L0067	靜態欄位	6756	0x220		12072	C4Game.HomeFarmMainUI	<.ctor>b__3_148
+340	12076	12076	L0067	靜態欄位	6761	0x248		12077	C4Game.WarPartnerMainUI	<.ctor>b__3_149
+346	12082	12082	L0065	靜態欄位	6767	0x278		12083	C4Game.TopInWorldActShopMainUI	<.ctor>b__3_150
+347	12085	12085	L0065	靜態欄位	6772	0x2a0		12086	C4Game.MonopolyActivityBoardUI	<.ctor>b__3_151
+347	12085	12086	L0047	靜態欄位	6771	0x298		12087		<.ctor>b__3_152
+347	12085	12087	L0054	靜態欄位	6770	0x290		12088	C4Game.TopInWorldActShopMainUI	<.ctor>b__3_153
+348	12089	12089	L0054	靜態欄位	6774	0x2b0		12090	C4Game.ShopPage	<.ctor>b__3_154
+349	12091	12091	L0054	靜態欄位	6776	0x2c0		12092	C4Game.ShopPage	<.ctor>b__3_155
+350	12093	12093	L0054	靜態欄位	6778	0x2d0		12094	C4Game.ShopPage	<.ctor>b__3_156
+355	12099	12099	L0029	閉包建構			12191	12192	C4Game.DrawCardMainUI	<.ctor>b__157
+356	12100	12100	L0067	靜態欄位	6785	0x308		12101	C4Game.SeasonMainUI	<.ctor>b__3_158
+363	12108	12108	L0029	閉包建構			12193	12194	C4Game.WindCloudActShopMainUI	<.ctor>b__159
+365	12110	12110	L0065	靜態欄位	6795	0x358		12111	C4Game.CollectItemActShopUI	<.ctor>b__3_160
+369	12115	12115	L0067	靜態欄位	6800	0x380		12116	C4Game.ShopPage	<.ctor>b__3_161
+374	12121	12121	L0097	靜態欄位	6806	0x3b0		12122	C4Game.AncientTreasureMainUI	<.ctor>b__3_162
+375	12123	12123	L0087	靜態欄位	6808	0x3c0		12124	C4Game.AncientTreasureMainUI	<.ctor>b__3_163
+376	12125	12125	L0067	靜態欄位	6810	0x3d0		12126	C4Game.AssociationConvoyUI	<.ctor>b__3_164
+377	12127	12127	L0125	靜態欄位	6813	0x3e8		12129	C4Game.AssociationConvoyInfoUI	<.ctor>b__3_165
+377	12127	12127	L0263	靜態欄位	6812	0x3e0		12128		<.ctor>b__3_166
+378	12130	12130	L0067	靜態欄位	6815	0x3f8		12131	C4Game.AssociationConvoyDetailUI	<.ctor>b__3_167
+379	12132	12132	L0067	靜態欄位	6817	0x408		12133	C4Game.AssociationConvoyDetailUI	<.ctor>b__3_168
+380	12134	12134	L0065	靜態欄位	6819	0x418		12135	C4Game.FaBaoMainUI	<.ctor>b__3_169
+381	12147	12147	L0065	靜態欄位	6832	0x480		12148	C4Game.StarSecretMainUI	<.ctor>b__3_175
+382	12155	12155	L0065	靜態欄位	6840	0x4c0		12156	C4Game.StarSecretMainUI	<.ctor>b__3_179
+383	12149	12149	L0065	靜態欄位	6834	0x490		12150	C4Game.StarSecretMainUI	<.ctor>b__3_176
+384	12151	12151	L0065	靜態欄位	6836	0x4a0		12152	C4Game.StarSecretMainUI	<.ctor>b__3_177
+385	12153	12153	L0065	靜態欄位	6838	0x4b0		12154	C4Game.StarSecretMainUI	<.ctor>b__3_178
+386	12136	12136	L0064	靜態欄位	6821	0x428		12137	C4Game.ChatUI	<.ctor>b__3_170
+387	12138	12138	L0064	靜態欄位	6823	0x438		12139	C4Game.AssociationMainUI	<.ctor>b__3_171
+388	12140	12140	L0113	靜態欄位	6825	0x448		12141	C4Game.AssociationMainUI	<.ctor>b__3_172
+390	12143	12143	L0093	靜態欄位	6828	0x460		12144	C4Game.AssociationMainUI	<.ctor>b__3_173
+391	12145	12145	L0093	靜態欄位	6830	0x470		12146	C4Game.AssociationMainUI	<.ctor>b__3_174
+396	12159	12159	L0041	閉包建構			12195	12196	C4Game.ExtractionSelectLevelUI	<.ctor>b__180
+397	12160	12160	L0078	靜態欄位	6845	0x4e8		12161	C4Game.ExtractionDanFangMainUI	<.ctor>b__3_181
+401	12174	12174	L0042	閉包建構			12197	12198	C4Game.ActSkinPuzzleMainUI	<.ctor>b__184
+405	12170	12170	L0065	靜態欄位	6855	0x538		12171	C4Game.MuShenJiShopMainUI	<.ctor>b__3_182
+406	12172	12172	L0065	靜態欄位	6857	0x548		12173	C4Game.LinkageLevelMainUI	<.ctor>b__3_183
+407	12175	12175	L0065	靜態欄位	6860	0x560		12176	C4Game.LinkageLevelMainUI	<.ctor>b__3_185

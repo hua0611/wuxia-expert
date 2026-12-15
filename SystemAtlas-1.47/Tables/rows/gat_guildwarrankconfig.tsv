@@ -1,0 +1,4 @@
+Row	Rank	RankName	WinScore	FailScore	MinRankScore	GuildRankID	PersonRankID	WinPrizeID	LosePrizeID	GuildRankBootyID	PersonRankBootyID
+1	1	青銅	200	-180	0	402	216	830001	830002	103	203
+2	2	白銀	220	-220	2000	402	216	830001	830002	102	202
+3	3	黃金	240	-250	3000	402	216	830001	830002	101	201

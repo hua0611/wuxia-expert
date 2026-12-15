@@ -1,0 +1,98 @@
+Section	Note	Caller	From	Label	Callee	To
+加入與管理	從申請按鈕進入加入流程	21751	AssociationJoinInfoItem::OnClickApplyBtn	L0046	3316	AssociationNetMgr::GuildTryJoinReq
+加入與管理	一鍵加入查可加入人數	21736	AssociationJoinUI::OnClickOneKeyBtn	L0077	4661	AssociationConfigMgr::GetMaxMemberNum
+加入與管理	一鍵加入進入請求介面	21736	AssociationJoinUI::OnClickOneKeyBtn	L0130	3340	AssociationNetMgr::GuildOneKeyJoinReq
+加入與管理	記錄本次一鍵加入	21736	AssociationJoinUI::OnClickOneKeyBtn	L0140	3094	AssociationDataMgr::AfterOneKeyJoinAssociation
+加入與管理	幫會通知更新本地資料	3310	AssociationNetMgr::HandAssociationRes	L0065	3100	AssociationDataMgr::UpdateData
+加入與管理	重算幫會提醒	3100	AssociationDataMgr::UpdateData	L0107	3101	AssociationDataMgr::UpdateRed
+加入與管理	查功能 713	3101	AssociationDataMgr::UpdateRed	L0019	18490	FuncOpenMgr::CheckFuncOpen
+加入與管理	離開後清理幫會聊天	3098	AssociationDataMgr::AfterExitAssociation	L0078	2292	ChatSys::ClearGuildChatData
+加入與管理	查管理選單權限	4657	AssociationConfigMgr::IsOwnMangerPower	L0032	4665	AssociationConfigMgr::IsOwnPower
+加入與管理	載入職務持有的權限	4665	AssociationConfigMgr::IsOwnPower	L0016	4664	AssociationConfigMgr::GetJobOwnPower
+打卡與任務	打卡前查今日總剩餘次數	21695	AssociationInfoPage::OnClickPunchInBtn	L0022	3070	AssociationDataMgr::GetTodayLeftDonateTime
+打卡與任務	取得基本上限及特權附加次數	3070	AssociationDataMgr::GetTodayLeftDonateTime	L0013	3071	AssociationDataMgr::GetTodayMaxTime
+打卡與任務	參數 22 為基礎上限	3071	AssociationDataMgr::GetTodayMaxTime	L0022	4658	AssociationConfigMgr::GetParams
+打卡與任務	檢查特權 28	3071	AssociationDataMgr::GetTodayMaxTime	L0035	9528	PrivilegeDataMgr::HasPrivilege
+打卡與任務	刷新顯示時查免費餘額	21721	AssociationInfoPage::RefreshPunchIn	L0017	3068	AssociationDataMgr::GetTodayLeftFreeDonateTime
+打卡與任務	計算價格小於 1 的列數	3068	AssociationDataMgr::GetTodayLeftFreeDonateTime	L0002	3069	AssociationDataMgr::GetAllFreeDonateTimes
+打卡與任務	參數 21 對應價格組 1401	3069	AssociationDataMgr::GetAllFreeDonateTimes	L0023	4658	AssociationConfigMgr::GetParams
+打卡與任務	按次數取得階梯價格	21565	AssociationBuyTimeUI::OnClickConfirmBtn	L0069	5163	LadderPriceCfgMgr::GetLadderPriceCfg
+打卡與任務	判斷餘額是否足夠	21565	AssociationBuyTimeUI::OnClickConfirmBtn	L0092	10	ActorHelper::CheckCurrencyEnough
+打卡與任務	進入捐獻介面	21565	AssociationBuyTimeUI::OnClickConfirmBtn	L0101	3350	AssociationNetMgr::GuildDonatedReq
+打卡與任務	收到角色幫會資料	3307	AssociationNetMgr::HandRoleData	L0065	3088	AssociationDataMgr::UpdateRoleData
+打卡與任務	更新角色任務紀錄	3088	AssociationDataMgr::UpdateRoleData	L0062	3090	AssociationDataMgr::UpdateTaskData
+打卡與任務	重算個別任務及寶箱紅點	3090	AssociationDataMgr::UpdateTaskData	L0267	3085	AssociationDataMgr::UpdateTaskRed
+打卡與任務	查每個任務的進度與領取旗標	3085	AssociationDataMgr::UpdateTaskRed	L0098	3086	AssociationDataMgr::GetTaskData
+打卡與任務	查幫會活躍獎勵領取紀錄	3085	AssociationDataMgr::UpdateTaskRed	L0178	3087	AssociationDataMgr::IsGainActivePrize
+打卡與任務	按下寶箱檢查目前活躍度	21943	AssociationWeekPrizeItem::OnClickGainBtn	L0033	3109	AssociationDataMgr::GetTodayActiveNum
+打卡與任務	未達門檻或已領時讀取預覽	21943	AssociationWeekPrizeItem::OnClickGainBtn	L0055	4755	BootyConfigMgr::GetBootyConfigByBootyID
+打卡與任務	可領時進入寶箱請求介面	21943	AssociationWeekPrizeItem::OnClickGainBtn	L0083	3331	AssociationNetMgr::GuildGainActivePrizeReq
+打卡與任務	領取個別幫會任務獎勵	21949	AssociationTaskItem::OnClickGetBtn	L0022	3329	AssociationNetMgr::GuildGainTaskPrizeReq
+幫會戰	活動入口檢查幫會戰階段	21325	AssociationActItem::OnClickActBtn	L0145	3744	AssociationWarDataMgr::IsCanEnterMainUI
+幫會戰	幫會戰回覆更新本機狀態	3788	AssociationWarNetMgr::HandAssociationWarRes	L0066	3745	AssociationWarDataMgr::UpdateWarData
+幫會戰	更新陣容紅點	3745	AssociationWarDataMgr::UpdateWarData	L0068	3773	AssociationWarDataMgr::UpdateLineUpRed
+幫會戰	更新路線紅點	3745	AssociationWarDataMgr::UpdateWarData	L0070	3760	AssociationWarDataMgr::RefreshRoadRed
+幫會戰	設置前核對已解鎖的欄位數	21258	AssociationWarSetRoadHeroUI::OnClickSetFightBtn	L0035	3774	AssociationWarDataMgr::IsCanSetRoadHero
+幫會戰	取得功法欄開放數量	3774	AssociationWarDataMgr::IsCanSetRoadHero	L0021	9814	PVPConfigMgr::GetGongFaSlotUnlockCnt
+幫會戰	取得英雄欄開放數量	3774	AssociationWarDataMgr::IsCanSetRoadHero	L0031	9818	PVPConfigMgr::GetHeroSlotUnlockCnt
+幫會戰	確認後進入設置流程	21248	AssociationWarSetRoadHeroConfirmUI::OnClickConfirmBtn	L0018	3795	AssociationWarNetMgr::AssociationSetRoadHeroReq
+幫會互助	查活動 358	3229	AssociationDungeonDataMgr::IsDungeonFeatureAvailable	L0024	2701	ActivityDataMgr::IsActivtyOpen
+幫會互助	查功能 952	3229	AssociationDungeonDataMgr::IsDungeonFeatureAvailable	L0034	18490	FuncOpenMgr::CheckFuncOpen
+幫會互助	額外確認幫會已開放	3229	AssociationDungeonDataMgr::IsDungeonFeatureAvailable	L0044	3104	AssociationDataMgr::IsSysOpen
+幫會互助	個別協助	26995	AssociationDungeonAssistItem::OnClickAssistBtn	L0028	3263	AssociationDungeonNetMgr::GuildDungeonAssistReq
+幫會互助	整批協助	23085	AssociationDungeonAssistUI::OnClickOneKeyAssistBtn	L0018	3269	AssociationDungeonNetMgr::GuildDungeonOneKeyAssistReq
+幫會互助	單次協助回覆後查清單	3264	AssociationDungeonNetMgr::GuildDungeonAssistRes	L0106	3291	AssociationDungeonNetMgr::GuildDungeonAssistListReq
+幫會互助	整批協助回覆後查清單	3270	AssociationDungeonNetMgr::GuildDungeonOneKeyAssistRes	L0106	3291	AssociationDungeonNetMgr::GuildDungeonAssistListReq
+幫會互助	更新協助列表	3292	AssociationDungeonNetMgr::AssistListRes	L0080	3241	AssociationDungeonDataMgr::UpdateAssistListData
+幫會互助	刷新協助紅點	3241	AssociationDungeonDataMgr::UpdateAssistListData	L0141	3242	AssociationDungeonDataMgr::RefreshAssistRedNote
+幫會互助	檢查是否有可協助的對象	3242	AssociationDungeonDataMgr::RefreshAssistRedNote	L0044	3244	AssociationDungeonDataMgr::IsPlayerNeedHelp
+幫會互助	讀取每日次數上限 47	3244	AssociationDungeonDataMgr::IsPlayerNeedHelp	L0045	3167	AssociationDungeonConfigMgr::GetParamConfig
+信箱	計算未讀信件	41460	MainLvMailBtn::RefreshRed	L0021	8422	MailDataMgr::GetUnReadMailCnt
+信箱	更新提醒 145	41460	MainLvMailBtn::RefreshRed	L0033	19515	RedNoteMgr::SetNotifyValue
+信箱	開啟信箱查詢清單	25089	MailUI::OnCreate	L0029	8420	MailDataMgr::QueryMailList
+信箱	檢查信件是否重複	8421	MailDataMgr::OnQueryMailList	L0076	8435	MailDataMgr::CheckSame
+信箱	點擊信件查詢詳細資料	41380	MailItem::OnClick	L0081	8424	MailDataMgr::QueryMailDetail
+信箱	讀信後更新列表狀態	8425	MailDataMgr::OnQueryMailDetail	L0101	8434	MailDataMgr::UpdateMailListData
+信箱	檢查附件相關條件	25085	MailUI::OnClickReceiveBtn	L0039	8378	ItemHelper::CheckAttachDropHeroIsEligible
+信箱	領取單封附件	25085	MailUI::OnClickReceiveBtn	L0055	8428	MailDataMgr::FetchMailAttach
+信箱	單封回覆更新列表	8429	MailDataMgr::OnFetchMailAttach	L0101	8434	MailDataMgr::UpdateMailListData
+信箱	領取全部附件	25083	MailUI::OnClickReceiveAllBtn	L0021	8430	MailDataMgr::FetchAllMailAttach
+信箱	整批回覆逐筆更新列表	8431	MailDataMgr::OnFetchAllMailAttach	L0147	8434	MailDataMgr::UpdateMailListData
+排行榜	只顯示戰區的榜別	44431	PlayerRankUI::HandRankData	L0026	10039	PlayerRankDataMgr::IsOnlyShowZhanQuRank
+排行榜	只顯示本地的榜別	44431	PlayerRankUI::HandRankData	L0035	10041	PlayerRankDataMgr::IsOnlyShowLocalRank
+排行榜	分辨幫會或個人排行	44431	PlayerRankUI::HandRankData	L0055	10042	PlayerRankDataMgr::IsGuildType
+排行榜	幫會排行分支	10063	PlayerRankNetMgr::HandRankData	L0050	10064	PlayerRankNetMgr::GuildRankReq
+排行榜	個人排行分支	10063	PlayerRankNetMgr::HandRankData	L0062	10066	PlayerRankNetMgr::PlayerRankReq
+排行榜	更新幫會列表	10065	PlayerRankNetMgr::HandleGuildRankData	L0088	10044	PlayerRankDataMgr::UpdateGuildInfo
+排行榜	更新自己幫會資料	10065	PlayerRankNetMgr::HandleGuildRankData	L0097	10045	PlayerRankDataMgr::UpdataSelfGuildInfo
+排行榜	更新個人列表	10067	PlayerRankNetMgr::HandlePlayerRankData	L0088	10047	PlayerRankDataMgr::UpdataRankInfo
+排行榜	更新自己的資料	10067	PlayerRankNetMgr::HandlePlayerRankData	L0097	10048	PlayerRankDataMgr::UpdataSelfInfo
+組隊	開啟招募流程	48615	TeamChallengeInviteUI::OnClickRecruitBtn	L0059	11579	TeamChallengeNetMgr::InvitePlayerJoinBattleReq
+組隊	接受邀請流程	48545	TeamChallengeBeInvitePlayerItem::OnClickAcceptBtn	L0031	11581	TeamChallengeNetMgr::AcceptInviteJoinBattleReq
+組隊	切換旗標為 false 時清空清單	11504	TeamChallengeDataMgr::ChangeAcceptInviteStatue	L0004	11506	TeamChallengeDataMgr::ClearInviteMeList
+組隊	收到新邀請後更新提醒	11531	TeamChallengeDataMgr::AddIniviteMeInfo	L0159	11525	TeamChallengeDataMgr::UpdateInviteRed
+組隊	房間通知更新成員	11577	TeamChallengeNetMgr::HandTeamRoomDataRes	L0065	11529	TeamChallengeDataMgr::UpdateTeamRoomData
+組隊	房間變更刷新畫面	11529	TeamChallengeDataMgr::UpdateTeamRoomData	L0223	48690	TeamChallengeMainUI::RefreshUI
+組隊	人數等於 2	11512	TeamChallengeDataMgr::IsTwoPlayerReady	L0002	11513	TeamChallengeDataMgr::IsTwoPlayer
+組隊	所有成員已準備	11512	TeamChallengeDataMgr::IsTwoPlayerReady	L0006	11514	TeamChallengeDataMgr::IsAllPlayerReady
+組隊	分辨是否隊長	48652	TeamChallengeMainUI::OnClickChallengeBtn	L0045	11510	TeamChallengeDataMgr::IsMeLeader
+組隊	切換準備狀態	48652	TeamChallengeMainUI::OnClickChallengeBtn	L0083	11566	TeamChallengeNetMgr::BattleRoomSetReadyReq
+組隊	進入催促介面	48652	TeamChallengeMainUI::OnClickChallengeBtn	L0108	11588	TeamChallengeNetMgr::UrgeBattleReq
+組隊	查冷卻參數 5	11508	TeamChallengeDataMgr::IsCanUrge	L0024	5283	TeamChallengeConfigMgr::GetTeamChallengeParam
+組隊	以伺服器秒數比較上次催促	11508	TeamChallengeDataMgr::IsCanUrge	L0035	2622	TimeUtil::GetServerSeconds
+組隊	核對開局條件	48652	TeamChallengeMainUI::OnClickChallengeBtn	L0121	48677	TeamChallengeMainUI::CheckCanStart
+組隊	查物品存量	48677	TeamChallengeMainUI::CheckCanStart	L0041	9472	PlayerData::GetItemCountByItemId
+組隊	檢查貨幣餘額	48677	TeamChallengeMainUI::CheckCanStart	L0082	9483	PlayerData::CheckCurrencyEnough
+好友邀請	好友邀請更新提醒	8343	InviteFriendDataMgr::UpdateInviteActData	L0333	8345	InviteFriendDataMgr::ReFreshInviteRed
+好友邀請	邀請方已領檢查	8346	InviteFriendDataMgr::RefreshInviteAssignmentRed	L0081	2470	DodUtil::CheckInviteTaskIsGet
+好友邀請	邀請方已領檢查	8346	InviteFriendDataMgr::RefreshInviteAssignmentRed	L0232	2470	DodUtil::CheckInviteTaskIsGet
+好友邀請	邀請方完成時間檢查	8346	InviteFriendDataMgr::RefreshInviteAssignmentRed	L0085	2471	DodUtil::CheckInviteTaskIsComplete
+好友邀請	邀請方完成時間檢查	8346	InviteFriendDataMgr::RefreshInviteAssignmentRed	L0236	2471	DodUtil::CheckInviteTaskIsComplete
+好友邀請	被邀方已領檢查	8346	InviteFriendDataMgr::RefreshInviteAssignmentRed	L0130	2468	DodUtil::CheckTaskIsGet
+好友邀請	被邀方已領檢查	8346	InviteFriendDataMgr::RefreshInviteAssignmentRed	L0181	2468	DodUtil::CheckTaskIsGet
+好友邀請	被邀方進度檢查	8346	InviteFriendDataMgr::RefreshInviteAssignmentRed	L0135	2469	DodUtil::CheckTaskIsComplete
+好友邀請	被邀方進度檢查	8346	InviteFriendDataMgr::RefreshInviteAssignmentRed	L0186	2469	DodUtil::CheckTaskIsComplete
+好友邀請	檢查被邀任務完成及領取狀態	8340	InviteFriendDataMgr::get_InviteFriendType	L0024	8356	InviteFriendDataMgr::CheckBeInviteTaskIsAllComplete
+羈絆	依羈絆 ID 取得圖鑑設定	32500	EnChouLuEntry::Refresh	L0038	5727	EnChouLuConfigMgr::GetBondsConfigByBondID
+羈絆	刷新圖鑑升星顯示	32500	EnChouLuEntry::Refresh	L0055	5731	EnChouLuConfigMgr::GetUpStarConfig
+羈絆	檢查下一重對應設定	5770	EnChouLuDataMgr::CheckBoundsCanUpStar	L0040	5731	EnChouLuConfigMgr::GetUpStarConfig

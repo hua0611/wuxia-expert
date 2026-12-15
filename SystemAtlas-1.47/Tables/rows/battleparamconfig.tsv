@@ -1,0 +1,12 @@
+Row	FuncID	TotalCnt	UsePhase	IsTeQuan	IsAd	ChapterType	PriceLadderId	CostItemID	CostItemCnt	Func.FuncValue	Func.ArrFuncParam.0	Func.ArrFuncParam.1	Func.ArrFuncParam.2
+1	1	1	0	1	0	0	0	0	0	1	0	0	0
+2	2	1	0	0	1	0	0	0	0	1	0	0	0
+3	3	2	0	0	1	0	10	0	0	1	0	0	0
+4	4	2	0	0	0	2	901	0	0	3	0	0	0
+5	5	2	0	0	0	3	901	0	0	3	0	0	0
+6	6	3	2	0	0	0	0	10401	1	2	0	0	0
+7	7	3	2	0	0	0	0	10402	1	2	0	0	0
+8	8	3	2	0	0	0	0	10403	1	2	0	0	0
+9	9	3	2	0	0	0	0	10404	1	2	0	0	0
+10	10	2	0	0	0	5	10	0	0	1	0	0	0
+11	11	2	0	0	0	4	10	0	0	3	0	0	0

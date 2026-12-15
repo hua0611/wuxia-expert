@@ -1,0 +1,3 @@
+Row	PlayHeroID	HeroID	HeroStar	HeroLevel	AttrArray.0.DataType	AttrArray.0.AddType	AttrArray.0.Value	AttrArray.1.DataType	AttrArray.1.AddType	AttrArray.1.Value	AttrArray.2.DataType	AttrArray.2.AddType	AttrArray.2.Value	AttrArray.3.DataType	AttrArray.3.AddType	AttrArray.3.Value	AttrArray.4.DataType	AttrArray.4.AddType	AttrArray.4.Value	AttrArray.5.DataType	AttrArray.5.AddType	AttrArray.5.Value	BuffArray.0	BuffArray.1	BuffArray.2	BuffArray.3	UniqueSkillID	UniqueSkillBigStar	UniqueSkillSmallStar
+1	1	5008	1	4	1	1	50	2	1	10000	13	1	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+2	2	1004	1	3	1	1	50	2	1	10000	53	1	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0

@@ -1,0 +1,4 @@
+Row	TitleID	TitleName	PageType	Duration	ActiveType	ActiveParam.0	ActiveParam.1	ActiveParam.2	ActiveParam.3	DisplayType	EffectivePathID	Scale	AttrList.0.DataType	AttrList.0.AddType	AttrList.0.Value	AttrList.1.DataType	AttrList.1.AddType	AttrList.1.Value	AttrList.2.DataType	AttrList.2.AddType	AttrList.2.Value	AttrList.3.DataType	AttrList.3.AddType	AttrList.3.Value
+1	1001	初出茅廬	1	0	1	16101	1	1	1	0	0	1	1	1	40	2	1	120	1	1	40	1	1	40
+2	1002	千裏共嬋娟	3	60	1	16102	1	1	1	0	0	1	1	1	60	2	1	180	1	1	60	1	1	60
+3	1003	武動乾坤	3	86400	1	16103	1	1	1	0	0	1	1	1	20	2	1	60	1	1	20	1	1	20

@@ -1,0 +1,6 @@
+Row	LevelID	LevelNameID	RemainTime	BombCount	ColumnNum	RowNum	MarkCount	UnlockDay	UnlockLevel	UnlockScore	WinScore
+1	1	21052229	80	4	5	4	4	1	0	0	1200
+2	2	21052230	100	5	6	5	5	3	1	0	1600
+3	3	21052231	150	6	8	6	6	5	2	0	2400
+4	4	21052232	180	7	8	6	7	7	3	0	2800
+5	5	21052233	180	8	8	6	8	9	4	0	3200

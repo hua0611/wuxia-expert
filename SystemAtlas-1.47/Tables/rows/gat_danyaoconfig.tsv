@@ -1,0 +1,9 @@
+Row	DanYaoItemID	Name	Type	EffectName	PinJie	AttrList.0.DataType	AttrList.0.AddType	AttrList.0.Value	AttrList.1.DataType	AttrList.1.AddType	AttrList.1.Value	AttrList.2.DataType	AttrList.2.AddType	AttrList.2.Value	DanYaoComposeItemList.0.ItemID	DanYaoComposeItemList.0.ItemCnt	DanYaoComposeItemList.1.ItemID	DanYaoComposeItemList.1.ItemCnt	DanYaoComposeItemList.2.ItemID	DanYaoComposeItemList.2.ItemCnt	ComposeTime
+1	22001	良品龍涎丸	1		1	1	1	2	2	1	20	0	0	0	0	0	0	0	0	0	0
+2	22002	優品龍涎丹	1		2	1	1	5	2	1	50	0	0	0	0	0	0	0	0	0	0
+3	22003	卓品龍涎金丹	1		3	1	1	15	2	1	150	0	0	0	0	0	0	0	0	0	0
+4	22004	卓品獅心金丹	1		3	56	1	9	57	1	3	0	0	0	0	0	0	0	0	0	0
+5	22005	極品龍涎仙丹	1		4	1	1	30	2	1	300	0	0	0	0	0	0	0	0	0	0
+6	22006	極品獅心仙丹	1		4	56	1	20	57	1	5	0	0	0	0	0	0	0	0	0	0
+7	22007	神品龍涎仙丹	1		5	1	1	100	2	1	1000	0	0	0	0	0	0	0	0	0	0
+8	22008	神品獅心仙丹	1		5	56	1	70	57	1	15	0	0	0	0	0	0	0	0	0	0

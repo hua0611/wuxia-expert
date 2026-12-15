@@ -1,0 +1,8 @@
+Row	Grading	InitStar	MaxStar	StartMinStar	MaxSkillCount	BeginAttrList.0.DataType	BeginAttrList.0.AddType	BeginAttrList.0.Value	BeginAttrList.1.DataType	BeginAttrList.1.AddType	BeginAttrList.1.Value	BeginAttrList.2.DataType	BeginAttrList.2.AddType	BeginAttrList.2.Value	BeginAttrList.3.DataType	BeginAttrList.3.AddType	BeginAttrList.3.Value	BeginAttrList.4.DataType	BeginAttrList.4.AddType	BeginAttrList.4.Value	BeginAttrList.5.DataType	BeginAttrList.5.AddType	BeginAttrList.5.Value	GrowAttrList.0.DataType	GrowAttrList.0.AddType	GrowAttrList.0.Value	GrowAttrList.1.DataType	GrowAttrList.1.AddType	GrowAttrList.1.Value	GrowAttrList.2.DataType	GrowAttrList.2.AddType	GrowAttrList.2.Value	GrowAttrList.3.DataType	GrowAttrList.3.AddType	GrowAttrList.3.Value	GrowAttrList.4.DataType	GrowAttrList.4.AddType	GrowAttrList.4.Value	GrowAttrList.5.DataType	GrowAttrList.5.AddType	GrowAttrList.5.Value
+1	1	3	3	0	1	1	1	0	2	1	0	3	1	0	56	1	0	57	1	0	17	1	0	1	1	0	2	1	0	3	1	0	0	0	0	0	0	0	0	0	0
+2	2	4	5	0	2	1	1	60	2	1	600	3	1	0	56	1	0	57	1	0	17	1	0	1	1	0	2	1	0	3	1	0	0	0	0	0	0	0	0	0	0
+3	3	5	10	0	2	1	1	110	2	1	1100	3	1	0	56	1	100	57	1	25	17	1	0	1	1	10	2	1	100	3	1	0	0	0	0	0	0	0	0	0	0
+4	4	5	21	16	3	1	1	160	2	1	1600	3	1	0	56	1	200	57	1	50	17	1	0	1	1	20	2	1	200	3	1	10	0	0	0	0	0	0	0	0	0
+5	5	5	21	16	4	1	1	160	2	1	1600	3	1	0	56	1	200	57	1	50	17	1	0	1	1	30	2	1	300	3	1	15	0	0	0	0	0	0	0	0	0
+6	6	5	21	16	5	1	1	160	2	1	1600	3	1	0	56	1	200	57	1	50	17	1	0	1	1	30	2	1	300	3	1	15	0	0	0	0	0	0	0	0	0
+7	7	5	21	16	7	1	1	160	2	1	1600	3	1	0	56	1	200	57	1	50	17	1	0	1	1	30	2	1	300	3	1	15	0	0	0	0	0	0	0	0	0

@@ -1,0 +1,8 @@
+Row	SeasonID	TimeAxisID	SegmentID	SegmentName	SegmentType	StartOffset	EndOffset	ScheduleTemplateID	MatchGroupID
+1	1	1	1	战区报名阶段	1	0	34200	100	1
+2	1	1	2	战区积分赛	1	34200	259200	101	1
+3	1	1	3	战区淘汰赛	2	259201	518400	102	2
+4	1	1	4	全区积分赛	1	518401	604800	101	3
+5	1	1	5	全区淘汰赛	2	604801	864000	102	4
+6	1	1	6	跨大区积分赛	1	518401	604800	101	3
+7	1	1	7	跨大区淘汰赛	2	604801	864000	102	4

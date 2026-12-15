@@ -1,0 +1,4 @@
+Row	ItemID	ItemCnt	ComposeItemID	CurrencyList.0.CurrencyType	CurrencyList.0.CurrencyCnt	CurrencyList.1.CurrencyType	CurrencyList.1.CurrencyCnt
+1	35003	4	35004	2	10000	0	0
+2	35004	4	35005	2	50000	0	0
+3	35005	4	35006	2	100000	0	0

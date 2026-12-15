@@ -1,0 +1,4 @@
+Row	GoldID	Name	CurrencyType	CurrencyNum	FirstBuyCurrencyNum	ShopCurrencyType	ShopCurrencyNum	ItemEntryList.0.ItemID	ItemEntryList.0.ItemCnt	ItemEntryList.1.ItemID	ItemEntryList.1.ItemCnt	LimitNum	LevelMin	LevelMax
+1	88001	2小時遊歷資源	3	30	30	2	0	34009	1	34010	1	5	1	999
+2	88002	4小時遊歷資源	3	60	60	2	0	34001	1	34005	1	4	1	999
+3	88003	12小時遊歷資源	3	180	180	2	0	34003	1	34007	1	3	1	999
