@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - "Default"
+  - "TransparentFX"
+  - "Ignore Raycast"
+  - ""
+  - "Water"
+  - "UI"
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - "Effect"
+  - "Invisible"
+  - ""
+  - "Actor_Atk"
+  - ""
+  - "Collider_Atk_Box"
+  - ""
+  - "UI_Actor"
+  - ""
+  - ""
+  - "reserve1"
+  - "reserve2"
+  - "reserve3"
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  - ""
+  m_SortingLayers:
+  - name: MapBackground
+    uniqueID: 3249510419
+    locked: 0
+  - name: Shadow
+    uniqueID: 1426908109
+    locked: 0
+  - name: Shadow1
+    uniqueID: 1808629915
+    locked: 0
+  - name: Actor
+    uniqueID: 784313459
+    locked: 0
+  - name: Actor2
+    uniqueID: 1342607521
+    locked: 0
+  - name: Actor3
+    uniqueID: 1740873431
+    locked: 0
+  - name: reserve1
+    uniqueID: 3451474293
+    locked: 0
+  - name: reserve2
+    uniqueID: 618756497
+    locked: 0
+  - name: reserve3
+    uniqueID: 506026925
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Default1
+    uniqueID: 438584943
+    locked: 0
+  - name: Default2
+    uniqueID: 2461719725
+    locked: 0

@@ -1,0 +1,275 @@
+Table	RowID	Category	Level	Weight	PriceType	Price	BootyID	ItemType	ItemID	ItemCnt
+farmshop	1	聶隱娘	0		43	5000	994004	71	26001	1
+farmshop	2	造化玉簡	0		43	600	994003	1	26111	1
+farmshop	3	隨機優品魂印	0		43	500	994002	1	26601	1
+farmshop	4	魂石	0		43	1000	994001	1	26101	100000
+farmshop	5	祈福香火	0		42	10000	994012	62	99050	10000
+farmshop	6	祈福香火	0		42	500	994011	62	99050	500
+farmshop	7	福地靈籽	0		42	1000	994007	60	99046	1
+farmshop	8	稀有種子	0		42	150	994006	59	99045	1
+farmshop	9	普通種子	0		42	50	994005	58	99044	1
+farmshop	10	大份肥料	0		42	500	994010	1	111003	1
+farmshop	11	中份肥料	0		42	200	994009	1	111002	1
+farmshop	12	小份肥料	0		42	100	994008	1	111001	1
+farmshop	13	大份肥料	0		3	500	994010	1	111003	1
+farmshop	14	中份肥料	0		3	200	994009	1	111002	1
+farmshop	15	小份肥料	0		3	100	994008	1	111001	1
+farmshop	16	歸隱	0		43	15000	994013	49	55051	1
+farmshop	17	稻香謠頭像框	0		43	25000	994014	1	33113	1
+farmshop	18	稻香謠聊天框	0		43	25000	994015	1	33209	1
+farmshop	19	張道陵	6		43	60000	994016	71	26002	1
+farmshop	20	隨機卓品魂印	6		43	30000	994017	1	26602	1
+farmshop	21	判官	0		43	5000	994018	71	26006	1
+farmshop	22	蓬萊鏡花	8		43	75000	994019	1	141002	1
+farmshop	23	猙	8		43	50000	994020	1	180005	1
+farmshop	24	聖基	8		43	500	994021	1	180001	500
+fishshop	1	蚯蚓	0		2	100000	995001	67	101	1
+fishshop	2	蚯蚓	0		3	15	995001	67	101	1
+fishshop	3	螞蚱	0		3	100	995002	67	102	1
+fishshop	4	魚苗	0		3	100	995003	67	103	1
+fishshop	5	肉糜	4		3	150	995004	67	104	1
+fishshop	6	桃花酥	0		3	150	995005	67	105	1
+fishshop	7	閃電鰻	0		3	200	995006	67	106	1
+fishshop	8	螢光藻	8		3	200	995007	67	107	1
+fishshop	9	含香苞	0		3	200	995008	67	108	1
+fishshop	10	眠魚鈴	0		3	800	995009	67	109	1
+fishshop	11	翻江一釣頭像框	2		54	100	995010	1	33114	1
+fishshop	12	翻江一釣聊天框	2		54	100	995011	1	33210	1
+fishshop	13	閃電鰻	0		2	0	995006	67	106	1
+fishshop	14	初級魚簍	12		3	1000	995015	1	42501	20
+fishshop	15	高級魚簍	13		0	0	995016	1	42502	20
+fishshop	16	高級魚簍（青蓮莊）	0		0	0	995017	1	42509	50
+fishshop	17	高級魚簍（銀練瀑）	4		0	0	995018	1	42510	50
+fishshop	18	高級魚簍（蘆望灘）	8		0	0	995019	1	42511	50
+fishshop	19	高級魚簍（晴楓村）	12		0	0	995020	1	42512	50
+fishshop	20	高級魚簍（慶都郊）	16		0	0	995021	1	42513	50
+fishshop	21	高級魚簍（遙香塘）	20		0	0	995022	1	42514	50
+fishshop	22	儒士刻刀	8		54	10	141013	1	160002	1
+fishshop	23	鎮邪古塔	12		54	500	995023	1	161001	1
+farmrandomaward	1	8	0	3			994051	60	99046	5
+farmrandomaward	2	8	0	47			994052	60	99046	3
+farmrandomaward	3	8	0	100			994053	60	99046	2
+farmrandomaward	4	8	0	580			994054	60	99046	1
+farmrandomaward	5	8	0	100			994055	59	99045	10
+farmrandomaward	6	8	0	300			994056	59	99045	5
+farmrandomaward	7	8	0	600			994057	59	99045	3
+farmrandomaward	8	8	0	1000			994058	59	99045	2
+farmrandomaward	9	8	0	1500			994059	59	99045	1
+farmrandomaward	10	8	0	230			994060	58	99044	20
+farmrandomaward	11	8	0	500			994061	58	99044	10
+farmrandomaward	12	8	0	1680			994062	58	99044	8
+farmrandomaward	13	8	0	1680			994063	58	99044	5
+farmrandomaward	14	8	0	1680			994064	58	99044	3
+farmrandomaward	1	8	1	8			994051	60	99046	5
+farmrandomaward	2	8	1	60			994052	60	99046	3
+farmrandomaward	3	8	1	150			994053	60	99046	2
+farmrandomaward	4	8	1	600			994054	60	99046	1
+farmrandomaward	5	8	1	120			994055	59	99045	10
+farmrandomaward	6	8	1	350			994056	59	99045	5
+farmrandomaward	7	8	1	600			994057	59	99045	3
+farmrandomaward	8	8	1	1500			994058	59	99045	2
+farmrandomaward	9	8	1	2000			994059	59	99045	1
+farmrandomaward	10	8	1	1000			994060	58	99044	20
+farmrandomaward	11	8	1	1000			994061	58	99044	10
+farmrandomaward	12	8	1	870			994062	58	99044	8
+farmrandomaward	13	8	1	870			994063	58	99044	5
+farmrandomaward	14	8	1	872			994064	58	99044	3
+farmrandomaward	1	8	2	10			994051	60	99046	5
+farmrandomaward	2	8	2	80			994052	60	99046	3
+farmrandomaward	3	8	2	150			994053	60	99046	2
+farmrandomaward	4	8	2	625			994054	60	99046	1
+farmrandomaward	5	8	2	150			994055	59	99045	10
+farmrandomaward	6	8	2	400			994056	59	99045	5
+farmrandomaward	7	8	2	600			994057	59	99045	3
+farmrandomaward	8	8	2	1500			994058	59	99045	2
+farmrandomaward	9	8	2	2000			994059	59	99045	1
+farmrandomaward	10	8	2	1500			994060	58	99044	20
+farmrandomaward	11	8	2	1000			994061	58	99044	10
+farmrandomaward	12	8	2	661			994062	58	99044	8
+farmrandomaward	13	8	2	661			994063	58	99044	5
+farmrandomaward	14	8	2	663			994064	58	99044	3
+farmrandomaward	1	8	3	15			994051	60	99046	5
+farmrandomaward	2	8	3	100			994052	60	99046	3
+farmrandomaward	3	8	3	180			994053	60	99046	2
+farmrandomaward	4	8	3	650			994054	60	99046	1
+farmrandomaward	5	8	3	150			994055	59	99045	10
+farmrandomaward	6	8	3	500			994056	59	99045	5
+farmrandomaward	7	8	3	800			994057	59	99045	3
+farmrandomaward	8	8	3	1500			994058	59	99045	2
+farmrandomaward	9	8	3	2000			994059	59	99045	1
+farmrandomaward	10	8	3	1500			994060	58	99044	20
+farmrandomaward	11	8	3	2000			994061	58	99044	10
+farmrandomaward	12	8	3	201			994062	58	99044	8
+farmrandomaward	13	8	3	201			994063	58	99044	5
+farmrandomaward	14	8	3	203			994064	58	99044	3
+farmrandomaward	1	8	4	20			994051	60	99046	5
+farmrandomaward	2	8	4	100			994052	60	99046	3
+farmrandomaward	3	8	4	300			994053	60	99046	2
+farmrandomaward	4	8	4	600			994054	60	99046	1
+farmrandomaward	5	8	4	300			994055	59	99045	10
+farmrandomaward	6	8	4	500			994056	59	99045	5
+farmrandomaward	7	8	4	1000			994057	59	99045	3
+farmrandomaward	8	8	4	1500			994058	59	99045	2
+farmrandomaward	9	8	4	2000			994059	59	99045	1
+farmrandomaward	10	8	4	2000			994060	58	99044	20
+farmrandomaward	11	8	4	1000			994061	58	99044	10
+farmrandomaward	12	8	4	226			994062	58	99044	8
+farmrandomaward	13	8	4	226			994063	58	99044	5
+farmrandomaward	14	8	4	228			994064	58	99044	3
+farmrandomaward	205	9	0	50			994074	1	111003	5
+farmrandomaward	203	9	0	150			994072	1	111003	3
+farmrandomaward	202	9	0	300			994071	1	111003	2
+farmrandomaward	201	9	0	500			994070	1	111003	1
+farmrandomaward	216	9	0	100			994085	1	111002	6
+farmrandomaward	215	9	0	300			994084	1	111002	5
+farmrandomaward	214	9	0	600			994083	1	111002	4
+farmrandomaward	213	9	0	1000			994082	1	111002	3
+farmrandomaward	212	9	0	1500			994081	1	111002	2
+farmrandomaward	230	9	0	200			994099	1	111001	10
+farmrandomaward	228	9	0	500			994097	1	111001	8
+farmrandomaward	225	9	0	800			994094	1	111001	5
+farmrandomaward	224	9	0	1600			994093	1	111001	4
+farmrandomaward	223	9	0	2400			994092	1	111001	3
+farmrandomaward	205	9	1	100			994074	1	111003	5
+farmrandomaward	203	9	1	200			994072	1	111003	3
+farmrandomaward	202	9	1	375			994071	1	111003	2
+farmrandomaward	201	9	1	575			994070	1	111003	1
+farmrandomaward	217	9	1	120			994086	1	111002	7
+farmrandomaward	216	9	1	350			994085	1	111002	6
+farmrandomaward	215	9	1	600			994084	1	111002	5
+farmrandomaward	214	9	1	1200			994083	1	111002	4
+farmrandomaward	213	9	1	1700			994082	1	111002	3
+farmrandomaward	212	9	1	1			994081	1	111002	2
+farmrandomaward	230	9	1	400			994099	1	111001	10
+farmrandomaward	228	9	1	650			994097	1	111001	8
+farmrandomaward	226	9	1	900			994095	1	111001	6
+farmrandomaward	225	9	1	1300			994094	1	111001	5
+farmrandomaward	224	9	1	1530			994093	1	111001	4
+farmrandomaward	223	9	1	1			994092	1	111001	3
+farmrandomaward	206	9	2	150			994075	1	111003	6
+farmrandomaward	205	9	2	1			994074	1	111003	5
+farmrandomaward	204	9	2	250			994073	1	111003	4
+farmrandomaward	203	9	2	450			994072	1	111003	3
+farmrandomaward	202	9	2	650			994071	1	111003	2
+farmrandomaward	201	9	2	1			994070	1	111003	1
+farmrandomaward	217	9	2	150			994086	1	111002	7
+farmrandomaward	216	9	2	400			994085	1	111002	6
+farmrandomaward	215	9	2	700			994084	1	111002	5
+farmrandomaward	214	9	2	1500			994083	1	111002	4
+farmrandomaward	213	9	2	1800			994082	1	111002	3
+farmrandomaward	212	9	2	1			994081	1	111002	2
+farmrandomaward	230	9	2	600			994099	1	111001	10
+farmrandomaward	228	9	2	800			994097	1	111001	8
+farmrandomaward	226	9	2	900			994095	1	111001	6
+farmrandomaward	225	9	2	1000			994094	1	111001	5
+farmrandomaward	224	9	2	650			994093	1	111001	4
+farmrandomaward	223	9	2	1			994092	1	111001	3
+farmrandomaward	206	9	3	200			994075	1	111003	6
+farmrandomaward	205	9	3	1			994074	1	111003	5
+farmrandomaward	204	9	3	300			994073	1	111003	4
+farmrandomaward	203	9	3	525			994072	1	111003	3
+farmrandomaward	202	9	3	725			994071	1	111003	2
+farmrandomaward	201	9	3	1			994070	1	111003	1
+farmrandomaward	217	9	3	180			994086	1	111002	7
+farmrandomaward	216	9	3	450			994085	1	111002	6
+farmrandomaward	215	9	3	750			994084	1	111002	5
+farmrandomaward	214	9	3	1600			994083	1	111002	4
+farmrandomaward	213	9	3	2000			994082	1	111002	3
+farmrandomaward	212	9	3	1			994081	1	111002	2
+farmrandomaward	230	9	3	700			994099	1	111001	10
+farmrandomaward	228	9	3	900			994097	1	111001	8
+farmrandomaward	227	9	3	900			994096	1	111001	7
+farmrandomaward	226	9	3	500			994095	1	111001	6
+farmrandomaward	225	9	3	270			994094	1	111001	5
+farmrandomaward	224	9	3	1			994093	1	111001	4
+farmrandomaward	223	9	3	1			994092	1	111001	3
+farmrandomaward	208	9	4	250			994077	1	111003	8
+farmrandomaward	206	9	4	350			994075	1	111003	6
+farmrandomaward	205	9	4	600			994074	1	111003	5
+farmrandomaward	204	9	4	800			994073	1	111003	4
+farmrandomaward	203	9	4	1			994072	1	111003	3
+farmrandomaward	202	9	4	1			994071	1	111003	2
+farmrandomaward	201	9	4	1			994070	1	111003	1
+farmrandomaward	217	9	4	240			994086	1	111002	7
+farmrandomaward	216	9	4	500			994085	1	111002	6
+farmrandomaward	215	9	4	800			994084	1	111002	5
+farmrandomaward	214	9	4	1600			994083	1	111002	4
+farmrandomaward	213	9	4	2400			994082	1	111002	3
+farmrandomaward	212	9	4	1			994081	1	111002	2
+farmrandomaward	230	9	4	1200			994099	1	111001	10
+farmrandomaward	228	9	4	750			994097	1	111001	8
+farmrandomaward	227	9	4	400			994096	1	111001	7
+farmrandomaward	226	9	4	100			994095	1	111001	6
+farmrandomaward	225	9	4	10			994094	1	111001	5
+farmrandomaward	224	9	4	1			994093	1	111001	4
+farmrandomaward	223	9	4	1			994092	1	111001	3
+farmrandomaward	1	10	0	3			994051	60	99046	5
+farmrandomaward	2	10	0	47			994052	60	99046	3
+farmrandomaward	3	10	0	100			994053	60	99046	2
+farmrandomaward	4	10	0	580			994054	60	99046	1
+farmrandomaward	5	10	0	100			994055	59	99045	10
+farmrandomaward	6	10	0	300			994056	59	99045	5
+farmrandomaward	7	10	0	600			994057	59	99045	3
+farmrandomaward	8	10	0	1000			994058	59	99045	2
+farmrandomaward	9	10	0	1500			994059	59	99045	1
+farmrandomaward	10	10	0	230			994060	58	99044	20
+farmrandomaward	11	10	0	500			994061	58	99044	10
+farmrandomaward	12	10	0	1680			994062	58	99044	8
+farmrandomaward	13	10	0	1680			994063	58	99044	5
+farmrandomaward	14	10	0	1680			994064	58	99044	3
+farmrandomaward	1	10	1	8			994051	60	99046	5
+farmrandomaward	2	10	1	60			994052	60	99046	3
+farmrandomaward	3	10	1	150			994053	60	99046	2
+farmrandomaward	4	10	1	600			994054	60	99046	1
+farmrandomaward	5	10	1	120			994055	59	99045	10
+farmrandomaward	6	10	1	350			994056	59	99045	5
+farmrandomaward	7	10	1	600			994057	59	99045	3
+farmrandomaward	8	10	1	1500			994058	59	99045	2
+farmrandomaward	9	10	1	2000			994059	59	99045	1
+farmrandomaward	10	10	1	1000			994060	58	99044	20
+farmrandomaward	11	10	1	1000			994061	58	99044	10
+farmrandomaward	12	10	1	870			994062	58	99044	8
+farmrandomaward	13	10	1	870			994063	58	99044	5
+farmrandomaward	14	10	1	872			994064	58	99044	3
+farmrandomaward	1	10	2	10			994051	60	99046	5
+farmrandomaward	2	10	2	80			994052	60	99046	3
+farmrandomaward	3	10	2	150			994053	60	99046	2
+farmrandomaward	4	10	2	625			994054	60	99046	1
+farmrandomaward	5	10	2	150			994055	59	99045	10
+farmrandomaward	6	10	2	400			994056	59	99045	5
+farmrandomaward	7	10	2	600			994057	59	99045	3
+farmrandomaward	8	10	2	1500			994058	59	99045	2
+farmrandomaward	9	10	2	2000			994059	59	99045	1
+farmrandomaward	10	10	2	1500			994060	58	99044	20
+farmrandomaward	11	10	2	1000			994061	58	99044	10
+farmrandomaward	12	10	2	661			994062	58	99044	8
+farmrandomaward	13	10	2	661			994063	58	99044	5
+farmrandomaward	14	10	2	663			994064	58	99044	3
+farmrandomaward	1	10	3	15			994051	60	99046	5
+farmrandomaward	2	10	3	100			994052	60	99046	3
+farmrandomaward	3	10	3	180			994053	60	99046	2
+farmrandomaward	4	10	3	650			994054	60	99046	1
+farmrandomaward	5	10	3	150			994055	59	99045	10
+farmrandomaward	6	10	3	500			994056	59	99045	5
+farmrandomaward	7	10	3	800			994057	59	99045	3
+farmrandomaward	8	10	3	1500			994058	59	99045	2
+farmrandomaward	9	10	3	2000			994059	59	99045	1
+farmrandomaward	10	10	3	1500			994060	58	99044	20
+farmrandomaward	11	10	3	2000			994061	58	99044	10
+farmrandomaward	12	10	3	201			994062	58	99044	8
+farmrandomaward	13	10	3	201			994063	58	99044	5
+farmrandomaward	14	10	3	203			994064	58	99044	3
+farmrandomaward	1	10	4	20			994051	60	99046	5
+farmrandomaward	2	10	4	100			994052	60	99046	3
+farmrandomaward	3	10	4	300			994053	60	99046	2
+farmrandomaward	4	10	4	600			994054	60	99046	1
+farmrandomaward	5	10	4	300			994055	59	99045	10
+farmrandomaward	6	10	4	500			994056	59	99045	5
+farmrandomaward	7	10	4	1000			994057	59	99045	3
+farmrandomaward	8	10	4	1500			994058	59	99045	2
+farmrandomaward	9	10	4	2000			994059	59	99045	1
+farmrandomaward	10	10	4	2000			994060	58	99044	20
+farmrandomaward	11	10	4	1000			994061	58	99044	10
+farmrandomaward	12	10	4	226			994062	58	99044	8
+farmrandomaward	13	10	4	226			994063	58	99044	5
+farmrandomaward	14	10	4	228			994064	58	99044	3

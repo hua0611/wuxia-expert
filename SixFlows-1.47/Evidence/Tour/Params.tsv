@@ -1,0 +1,7 @@
+ParamID	Name	Value
+110	GuaJiMaxTime	54000
+111	GuaJiBaseAwardInterval	600
+112	GuaJiAwardInterval	5400
+232	GuaJiQuickBootyTime	14400
+233	GuaJiFirstBootyTime	3600
+234	GuaJiQuickDailyMaxCnt	3

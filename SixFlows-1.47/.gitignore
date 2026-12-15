@@ -1,0 +1,10 @@
+[Ll]ibrary/
+[Tt]emp/
+[Uu]ser[Ss]ettings/
+Logs/
+obj/
+bin/
+Build/
+Builds/
+*.sln
+__pycache__/

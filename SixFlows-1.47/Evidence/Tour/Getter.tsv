@@ -1,0 +1,4 @@
+MethodID	Owner	Method	GetLevelLabel	Label	Instruction
+15306	C4Game.XingYiAssistantDataMgr.Task_QuickTour	CalcCostNum	L0034	L0036	ldr      w8, [x0, #0xb8]
+15307	C4Game.XingYiAssistantDataMgr.Task_QuickTour	PreExecute	L0078	L0081	ldr      w22, [x0, #0xb8]
+49158	C4Game.MainTourUI	OnCreate	L0107	L0114	ldr      w8, [x20, #0xb8]

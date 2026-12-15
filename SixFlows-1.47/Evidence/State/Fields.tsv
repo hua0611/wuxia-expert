@@ -1,0 +1,51 @@
+FieldID	TypeID	Owner	Offset	Signature
+5417	909	C4Game.MissionDataMgr	0x10	private System.Collections.Generic.List<net.CSDailyMissionEntry> m_dailyMissionList
+5418	909	C4Game.MissionDataMgr	0x18	private uint m_dailyMissionActiceDegree
+5419	909	C4Game.MissionDataMgr	0x20	public System.Collections.Generic.List<net.CSDailyMissionActiveEntry> m_dailyMissionActiveBoxList
+5420	909	C4Game.MissionDataMgr	0x0	private static readonly net.CSAchieveEntry m_atelicAchieveTmp
+5421	909	C4Game.MissionDataMgr	0x28	private System.Collections.Generic.Dictionary<uint, C4Game.MissionAchieveInfo> m_achieveInfos
+5422	909	C4Game.MissionDataMgr	0x30	private System.Collections.Generic.Dictionary<ulong, C4Game.MissionAchieveInfo> m_achievesDic
+5423	909	C4Game.MissionDataMgr	0x38	private System.Collections.Generic.Dictionary<uint, net.CSWeekMissionEntry> m_weeklyMissionDict
+5424	909	C4Game.MissionDataMgr	0x40	private System.Collections.Generic.HashSet<int> m_weeklyMissionLivenessBoxRecordSet
+5425	909	C4Game.MissionDataMgr	0x48	private uint m_weeklyMissionActiceDegree
+5426	909	C4Game.MissionDataMgr	0x50	public net.CSRewardMissionConfigNotify OfferRewardConfig
+5427	909	C4Game.MissionDataMgr	0x58	public bool IsOfferRewardClickRedPointDirty
+5428	909	C4Game.MissionDataMgr	0x60	private System.Collections.Generic.List<net.CSRewardMissionEntry> m_rewardMissionEntries
+5429	909	C4Game.MissionDataMgr	0x68	public net.CSRewardMissionNotify OfferRewardData
+5430	909	C4Game.MissionDataMgr	0x70	private System.Collections.Generic.List<net.CSYueKaTaskEntry> m_challengeMissionList
+5713	948	C4Game.PlayerData	0x248	private System.Collections.Generic.Dictionary<uint, C4Game.GoodsInfo> m_dictGidItemMaps
+5714	948	C4Game.PlayerData	0x250	private System.Collections.Generic.Dictionary<uint, System.Collections.Generic.List<C4Game.GoodsInfo>> m_dictCfgIDItemMaps
+5718	948	C4Game.PlayerData	0x270	private System.Collections.Generic.Dictionary<uint, ulong> m_walletData
+73084	7923	net.CSDailyMissionEntry	0x10	public uint MissionID
+73085	7923	net.CSDailyMissionEntry	0x14	public int Progress
+73086	7923	net.CSDailyMissionEntry	0x18	public int ProgressMax
+73087	7923	net.CSDailyMissionEntry	0x1c	public uint CompleteTime
+73088	7923	net.CSDailyMissionEntry	0x20	public byte HaveDrawn
+73089	7923	net.CSDailyMissionEntry	0x24	public uint ActiveDegree
+73094	7925	net.CSDailyMissionActiveEntry	0x10	public uint ActiveDegree
+73095	7925	net.CSDailyMissionActiveEntry	0x14	public uint CompleteTime
+73096	7925	net.CSDailyMissionActiveEntry	0x18	public byte HaveDrawn
+73097	7925	net.CSDailyMissionActiveEntry	0x20	public net.CSBootyAwardList BootyAwardList
+73098	7925	net.CSDailyMissionActiveEntry	0x28	public uint Exp
+73099	7926	net.CSDailyMissionActiveDataNotify	0x10	public uint ActiveDegree
+73100	7926	net.CSDailyMissionActiveDataNotify	0x14	public uint ActiveAwardNum
+73101	7926	net.CSDailyMissionActiveDataNotify	0x18	public net.CSDailyMissionActiveEntry[] ActiveAwardList
+74748	8577	net.CSWalletData	0x10	public uint MoneyType
+74749	8577	net.CSWalletData	0x18	public ulong MoneyVal
+74750	8578	net.CSWalletDataNotify	0x10	public uint WalletNum
+74751	8578	net.CSWalletDataNotify	0x18	public net.CSWalletData[] WalletList
+80611	10382	net.CSWeekMissionEntry	0x10	public uint MissionID
+80612	10382	net.CSWeekMissionEntry	0x14	public int Progress
+80613	10382	net.CSWeekMissionEntry	0x18	public byte HaveDrawn
+80818	10453	net.CSItemData	0x10	public uint ItemGID
+80819	10453	net.CSItemData	0x14	public uint ItemID
+80820	10453	net.CSItemData	0x18	public uint StackCnt
+80821	10453	net.CSItemData	0x1c	public byte ItemType
+80822	10453	net.CSItemData	0x20	public uint CreateTime
+80823	10453	net.CSItemData	0x28	public net.CSItemDetail Detail
+80824	10454	net.CSBagData	0x10	public byte IsAll
+80825	10454	net.CSBagData	0x11	public byte IsOld
+80826	10454	net.CSBagData	0x14	public int ItemCnt
+80827	10454	net.CSBagData	0x18	public net.CSItemData[] ItemData
+81145	10492	net.CSRoleData	0x40	public byte HaveBagData
+81146	10492	net.CSRoleData	0x48	public net.CSBagData BagData

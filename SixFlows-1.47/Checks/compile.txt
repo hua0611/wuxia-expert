@@ -1,0 +1,4 @@
+Unity 2022.3.62f2 API references, C# 9, .NET Standard 2.1. Runtime scripts 24, editor scripts 1.
+Three compilation checks passed. Unity Editor and Unity Player were not launched.
+Standalone.dll managed study run under .NET 8 matched the baseline.
+Assembly-CSharp.dll managed study run under .NET 8 matched the baseline.

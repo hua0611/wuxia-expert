@@ -1,0 +1,27 @@
+{
+  "body": 343,
+  "directBranches": 931,
+  "instructions": 30476,
+  "matchingNames": 1378,
+  "metadataTypes": 18328,
+  "metadataVersion": 31,
+  "methods": 347,
+  "outsidePriorFocus": 166,
+  "status": {
+    "body": 343,
+    "interface-only": 3,
+    "no-extent": 1
+  },
+  "tablesRechecked": 1326,
+  "topics": {
+    "Chests": 28,
+    "Events": 70,
+    "Home": 53,
+    "Native": 12,
+    "Presentation": 34,
+    "Sign": 41,
+    "Social": 54,
+    "State": 39,
+    "Tour": 50
+  }
+}

@@ -1,0 +1,21 @@
+Chests    28 checks passed
+Sign    53 checks passed
+Tour    35 checks passed
+Events    52 checks passed
+State    23 checks passed
+Home    77 checks passed
+Social    43 checks passed
+Module checks passed = 311
+01  Session A opened. Daily 2001 and weekly 3004 have independent progress.
+02  Tour 100201 costs 15. The reply displays an item. Bag and counters wait for separate updates.
+03  A daily progress of 2/2 raises no reminder until CompleteTime arrives. Weekly progress is 1/20.
+04  Synthetic chest 40. Preview, result, claimed flag and bag are separate. Repeated snapshots leave two items.
+05  Two seven-day lists load independently. A normal claim does not advance the newcomer list.
+06  Event 311 uses a synthetic window [100,200] plus delay 10. Pause hides the newcomer entry.
+07  Harvest waits for state 4. The fishing group previews 5 baskets. Completion alone does not grant them.
+08  Guild 2001 is separate. Team 5100701 checks 6 items and 30 stamina. Board 457 accepts guild data.
+09  Replacement day data keeps weekly progress. Level 8 weekly threshold 30 uses 34011. Empty week clears tasks.
+10  The local harness switches to B. Delayed events addressed to A cannot change B.
+11  A new session needs fresh notifications. Replayed inventory restores the supplied count only.
+Integration checks passed = 56
+ARM64 comparison rows passed = 2815

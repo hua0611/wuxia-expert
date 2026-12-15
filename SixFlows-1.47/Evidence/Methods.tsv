@@ -1,0 +1,348 @@
+MethodID	Topics	TypeID	Owner	Signature	Status	Instructions	AtlasListing	HeaderLine	PriorFocus
+306	Chests	42	UIManager	public void ShowTipMsg(DodGame.CSMsgResult result)	body	67	asm/M000000.asm.gz	14763	0
+307	Chests	42	UIManager	public void ShowTipMsg(C4Game.TextDefine textId)	body	1	asm/M000000.asm.gz	14832	0
+2152	Tour	262	C4Game.LevelCfgMgr	public ResDef.LevelBaseConfig GetLevelBaseCfg(uint levelId)	body	31	asm/M002000.asm.gz	10777	1
+2551	Social	334	C4Game.ResBinUtil	public static ulong Make64Key(uint key1, uint key2)	body	4	asm/M002500.asm.gz	983	0
+2622	Events	345	C4Game.TimeUtil	public static int GetServerSeconds()	body	38	asm/M002500.asm.gz	1896	1
+2640	Sign	345	C4Game.TimeUtil	public static int GetSpanDay(int preServerTime, int rearServerTime, int offsetZeroSecond)	body	86	asm/M002500.asm.gz	2571	1
+2649	Events	345	C4Game.TimeUtil	public static uint FormatTimeToZeroClock(uint time)	body	40	asm/M002500.asm.gz	4552	1
+2698	Events	357	C4Game.ActivityDataMgr	public void OnActivityOpenConfig(DodGame.CSMsgResult result, net.CSPkg msg)	body	204	asm/M002500.asm.gz	5159	1
+2699	Events	357	C4Game.ActivityDataMgr	public void OnTmpCloseActTypeNotify(DodGame.CSMsgResult result, net.CSPkg msg)	body	144	asm/M002500.asm.gz	5365	1
+2700	Events	357	C4Game.ActivityDataMgr	private bool IsTmpCloseActivityType(ResDef.ActivityType activityType)	body	22	asm/M002500.asm.gz	5511	1
+2701	Events|Native	357	C4Game.ActivityDataMgr	public bool IsActivtyOpen(ResDef.ActivityType ActivityType)	body	75	asm/M002500.asm.gz	5535	1
+2702	Events	357	C4Game.ActivityDataMgr	public bool IsActivityOpenByActivityID(uint ActivityID)	body	75	asm/M002500.asm.gz	5612	1
+2704	Events	357	C4Game.ActivityDataMgr	public net.CSActivityOpenEntry GetActivityEntry(ResDef.ActivityType ActivityType)	body	73	asm/M002500.asm.gz	5731	1
+2705	Events	357	C4Game.ActivityDataMgr	public net.CSActivityOpenEntry GetActivityEntryFromOpenActOrDelayAct(uint activityType)	body	14	asm/M002500.asm.gz	5806	1
+2708	Events	357	C4Game.ActivityDataMgr	public net.CSActivityOpenEntry GetDelayActivityEntry(ResDef.ActivityType ActivityType)	body	64	asm/M002500.asm.gz	5937	1
+2710	Events	357	C4Game.ActivityDataMgr	public bool IsActivtyOpenAndDelay(ResDef.ActivityType ActivityType)	body	76	asm/M002500.asm.gz	6082	1
+2738	Events	358	C4Game.ActivityWorldBossDataMgr	public net.CSNotifyPlayerOperActBossData GetPlayerWorldBossData(ResDef.ActivityType actType)	body	28	asm/M002500.asm.gz	7788	0
+2750	Events	358	C4Game.ActivityWorldBossDataMgr	public ResDef.SlgBossConfig GetSLGBossCurCfg()	body	51	asm/M002500.asm.gz	8260	0
+2751	Events	358	C4Game.ActivityWorldBossDataMgr	public bool SLGBossIsOpen()	body	10	asm/M002500.asm.gz	8313	0
+2752	Events	358	C4Game.ActivityWorldBossDataMgr	public uint GetSlGBossLeftTime(out bool isSettle, out uint nextOpenLeftTime)	body	160	asm/M002500.asm.gz	8325	0
+3040	Social	378	C4Game.AssociationInfo	public void UpdateData(net.CSGuildDataNotify guildDataNotify)	body	251	asm/M003000.asm.gz	941	1
+3085	Social	381	C4Game.AssociationDataMgr	private void UpdateTaskRed()	body	209	asm/M003000.asm.gz	2560	1
+3086	Social	381	C4Game.AssociationDataMgr	public net.CSRoleGuildTaskEntry GetTaskData(uint taskId)	body	40	asm/M003000.asm.gz	2771	1
+3087	Social	381	C4Game.AssociationDataMgr	public bool IsGainActivePrize(int activeDegreeID)	body	25	asm/M003000.asm.gz	2813	1
+3088	Social	381	C4Game.AssociationDataMgr	public void UpdateRoleData(net.CSGuildRoleDataNotify resData)	body	107	asm/M003000.asm.gz	2840	1
+3090	Social	381	C4Game.AssociationDataMgr	private void UpdateTaskData(net.CSGuildRoleDataNotify roleData)	body	278	asm/M003000.asm.gz	2994	1
+3105	Events	381	C4Game.AssociationDataMgr	public bool IsJoinAssociation()	body	4	asm/M003000.asm.gz	4538	1
+3109	Social	381	C4Game.AssociationDataMgr	public int GetTodayActiveNum()	body	6	asm/M003000.asm.gz	4566	1
+3282	Presentation	386	C4Game.AssociationDungeonNetMgr	private void GuildDungeonClaimProgressRewardRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M003000.asm.gz	12860	0
+3303	Presentation	394	C4Game.AssociationNetMgr	private void AssociationSalaryReceiveRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M003000.asm.gz	14329	0
+3330	Presentation	394	C4Game.AssociationNetMgr	private void GuildGainTaskPrizeRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M003000.asm.gz	15667	1
+3332	Presentation	394	C4Game.AssociationNetMgr	private void GuildGainActivePrizeRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M003000.asm.gz	15791	1
+3351	Presentation	394	C4Game.AssociationNetMgr	private void GuildDonatedRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M003000.asm.gz	16707	1
+3388	Events	396	C4Game.AssociationSLGConfigMgr	public ResDef.SlgDayStageConfig GetSlgDayStageConfig(uint stageID)	body	38	asm/M003000.asm.gz	20244	0
+3389	Events	396	C4Game.AssociationSLGConfigMgr	public ResDef.SlgSeasonStageConfig GetSlgSeasonStageConfig(uint stageID)	body	29	asm/M003000.asm.gz	20284	0
+3392	Events	396	C4Game.AssociationSLGConfigMgr	public ResDef.SlgBossConfig GetSlgBoosCfg(uint bossID, uint seasonID)	body	70	asm/M003000.asm.gz	20381	0
+3393	Events	396	C4Game.AssociationSLGConfigMgr	public ulong GetSLGParam(ResDef.EnmSlgParamFuncID funcID)	body	34	asm/M003000.asm.gz	20453	0
+3394	Events	396	C4Game.AssociationSLGConfigMgr	public System.Collections.Generic.List<ResDef.SlgBossGuildRankAwardCfg> GetSlgBossGuildAwardCfgs(uint seasonID, uint bossID)	body	157	asm/M003000.asm.gz	20489	0
+3395	Events	396	C4Game.AssociationSLGConfigMgr	public ResDef.SlgBossGuildRankAwardCfg GetSlgBossGuildAwardCfg(uint seasonID, uint bossID, int rank)	body	119	asm/M003000.asm.gz	20648	0
+3396	Events	396	C4Game.AssociationSLGConfigMgr	public System.Collections.Generic.List<ResDef.SlgBossPlayerRankAwardCfg> GetSlgBossPlayerAwardCfgs(uint seasonID, uint bossID)	body	157	asm/M003000.asm.gz	20769	0
+3397	Events	396	C4Game.AssociationSLGConfigMgr	public ResDef.SlgBossPlayerRankAwardCfg GetSlgBossPlayerAwardCfg(uint seasonID, uint bossID, int rank)	body	119	asm/M003000.asm.gz	20928	0
+3565	Events	400	C4Game.AssociationSLGDataMgr	public int GetTaskState(ResDef.SlgTaskConfig cfg)	body	44	asm/M003500.asm.gz	7233	0
+3567	Events	400	C4Game.AssociationSLGDataMgr	public bool IsGainActivePrize(int activeDegreeId)	body	25	asm/M003500.asm.gz	7283	0
+3569	Events	400	C4Game.AssociationSLGDataMgr	public bool isCanRefreshRedNote()	body	45	asm/M003500.asm.gz	7348	0
+3571	Events	400	C4Game.AssociationSLGDataMgr	private void RefreshTaskNormalAwardRedNote()	body	119	asm/M003500.asm.gz	7413	0
+3572	Events	400	C4Game.AssociationSLGDataMgr	private void RefreshTaskActiveDegreeAwardRedNote()	body	115	asm/M003500.asm.gz	7534	0
+3578	Events	400	C4Game.AssociationSLGDataMgr	public void RefreshBossRedNote()	body	67	asm/M003500.asm.gz	8364	0
+3712	Presentation	412	C4Game.AssociationSLGNetMgr	private void ResSLGTaskReward(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M003500.asm.gz	13254	0
+3714	Presentation	412	C4Game.AssociationSLGNetMgr	private void ResSLGTaskActiveReward(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M003500.asm.gz	13378	0
+3744	Social	416	C4Game.AssociationWarDataMgr	public bool IsCanEnterMainUI(bool isShowTips)	body	79	asm/M003500.asm.gz	14742	1
+3745	Social	416	C4Game.AssociationWarDataMgr	public void UpdateWarData(net.CSGuildWarOpenDataNotify res)	body	110	asm/M003500.asm.gz	14823	1
+4653	Social	543	C4Game.AssociationConfigMgr	public System.Collections.Generic.List<ResDef.GuildWeeklyActiveTaskConfig> GetWeekTaskCfgs(int dangWei)	body	38	asm/M004500.asm.gz	8992	1
+4654	Social	543	C4Game.AssociationConfigMgr	public System.Collections.Generic.List<ResDef.GuildTaskConfig> GetAllTask(int dangWei)	body	38	asm/M004500.asm.gz	9032	1
+5187	Chests|State	603	C4Game.MissionAchieveConfigMgr	public uint GetDangWei(uint playerLevel)	body	63	asm/M005000.asm.gz	9860	1
+5188	Chests|State	603	C4Game.MissionAchieveConfigMgr	public System.Collections.Generic.List<ResDef.WeeklyMissionActiveAwardConfig> GetWeeklyMissionActiveAwardConfigList(uint playerLevel)	body	43	asm/M005000.asm.gz	9925	1
+5189	Chests	603	C4Game.MissionAchieveConfigMgr	public System.Collections.Generic.List<ResDef.MissionConfig> GetWeeklyMissionConfig()	body	144	asm/M005000.asm.gz	9970	1
+5216	Tour	608	C4Game.ParamConfigMgr	public int GetIntParam(ResDef.FuncIdDef paramID)	body	10	asm/M005000.asm.gz	11329	1
+5283	Social	620	C4Game.TeamChallengeConfigMgr	public int GetTeamChallengeParam(ResDef.TeamChallengeType challengeType, int type)	body	58	asm/M005000.asm.gz	16032	1
+5284	Social	620	C4Game.TeamChallengeConfigMgr	public ResDef.TeamChallengeLevelConfig GetLevelConfig(uint levelID)	body	29	asm/M005000.asm.gz	16092	0
+5334	Events	629	C4Game.ConvoyConfigMgr	public bool CheckInBonusTime()	body	131	asm/M005000.asm.gz	19208	0
+5335	Events	629	C4Game.ConvoyConfigMgr	public bool CheckInBonusTime(ulong time)	body	118	asm/M005000.asm.gz	19341	0
+5336	Events	629	C4Game.ConvoyConfigMgr	public bool CheckInBonusTime(net.CSConvoyBaseInfo info)	body	159	asm/M005000.asm.gz	19461	0
+5337	Events	629	C4Game.ConvoyConfigMgr	public string GetDoubleTimeStr()	body	163	asm/M005000.asm.gz	19622	0
+5345	Events	638	C4Game.ConvoyDataMgr	public void InitBonusTimeCheck()	body	119	asm/M005000.asm.gz	19848	0
+5346	Events	638	C4Game.ConvoyDataMgr	private void UpdateBonusTimeState()	body	76	asm/M005000.asm.gz	19969	0
+5347	Events	638	C4Game.ConvoyDataMgr	public bool IsInBonusTime()	body	2	asm/M005000.asm.gz	20047	0
+5364	Events	638	C4Game.ConvoyDataMgr	public void RefreshRed()	body	149	asm/M005000.asm.gz	20921	0
+5410	Events	638	C4Game.ConvoyDataMgr	public float GetConvoyRemainTime(net.CSConvoyBaseInfo info)	body	107	asm/M005000.asm.gz	23575	0
+5412	Events	638	C4Game.ConvoyDataMgr	public bool IsCanConvoy()	body	54	asm/M005000.asm.gz	23714	0
+5414	Events	638	C4Game.ConvoyDataMgr	public void SetRewardConfig(net.CSConvoyRewardConfigNotify notify)	body	74	asm/M005000.asm.gz	23818	0
+5416	Events	638	C4Game.ConvoyDataMgr	public net.CSConvoyRewardConfig GetConvoyRewardConfigByQuality(uint quality)	body	90	asm/M005000.asm.gz	23898	0
+5423	Events	638	C4Game.ConvoyDataMgr	private void RefreshTaskRedNote()	body	248	asm/M005000.asm.gz	24475	0
+5593	Chests	650	C4Game.DataCenterSys	private void HandleActLoginRes(DodGame.CSMsgResult result, net.CSPkg resPkg)	body	311	asm/M005500.asm.gz	6079	0
+5595	State	650	C4Game.DataCenterSys	protected void HandleRoleLoginRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	288	asm/M005500.asm.gz	6392	0
+5597	State	650	C4Game.DataCenterSys	protected void HandleNotifyRoleDataDirty(DodGame.CSMsgResult result, net.CSPkg msg)	body	11	asm/M005500.asm.gz	6915	0
+5598	State	650	C4Game.DataCenterSys	private void ProcessRoleData(net.CSRoleData roleData2, bool isDirty)	body	284	asm/M005500.asm.gz	6928	0
+5599	State	650	C4Game.DataCenterSys	private bool CheckSpecialRefreshUIByBagDataChanged(net.CSRoleData roleData)	body	74	asm/M005500.asm.gz	7214	0
+5607	State	650	C4Game.DataCenterSys	private void InitOnLoginSuccess()	body	141	asm/M005500.asm.gz	7702	1
+5613	State	650	C4Game.DataCenterSys	protected void HandleNotifyWalletData(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M005500.asm.gz	8701	0
+5707	Chests	662	C4Game.DYShareDataMgr	public net.CSDailyMissionEntry GetDailyShareTaskEntry()	body	81	asm/M005500.asm.gz	15810	1
+7204	State	804	C4Game.GoodsInfo	public void UpdateData(net.CSItemData itemData)	body	40	asm/M007000.asm.gz	10446	1
+7633	Home	843	C4Game.HomeFishTaskDataMgr	public void UpdateTaskData(net.CSModTaskDataNotify res)	body	91	asm/M007500.asm.gz	9167	1
+7634	Home	843	C4Game.HomeFishTaskDataMgr	private void NotifyTaskGroup(DodGame.CSMsgResult result, net.CSPkg msg)	body	136	asm/M007500.asm.gz	9260	1
+7636	Home|Presentation	843	C4Game.HomeFishTaskDataMgr	private void HandleReceiveReward(DodGame.CSMsgResult result, net.CSPkg msg)	body	168	asm/M007500.asm.gz	9398	0
+7652	Home	844	C4Game.HomeFishTaskGroupInfo	public void UpdateTaskProcess(net.ProtoOneTaskEntry[] protoOneTaskEntry, uint taskCnt)	body	134	asm/M007500.asm.gz	9726	1
+7653	Home	844	C4Game.HomeFishTaskGroupInfo	public bool InitializeTaskEntries()	body	116	asm/M007500.asm.gz	9862	0
+7687	Home	849	C4Game.HomeConfigMgr	public ResDef.CropLifeCycleConfig GetHomeFarmGrowConfigByLevelAndStatusType(int level, int statusType)	body	58	asm/M007500.asm.gz	13547	0
+7688	Home	849	C4Game.HomeConfigMgr	public int GetHomeFarmProductTotalTimeByLevel(int level)	body	62	asm/M007500.asm.gz	13607	0
+7690	Home	849	C4Game.HomeConfigMgr	public ResDef.FarmCropConfig GetHomeFarmProductConfigById(int plantId)	body	38	asm/M007500.asm.gz	13771	0
+7710	Home	849	C4Game.HomeConfigMgr	public byte GetFishTypeByFishGroupId(uint fishGroupId)	body	93	asm/M007500.asm.gz	14866	0
+7719	Home	849	C4Game.HomeConfigMgr	public System.Collections.Generic.List<ResDef.HomeFishPoolConfig> GetHomeFishPoolCfgsByPoolID(uint poolID)	body	38	asm/M007500.asm.gz	15496	0
+7724	Home	849	C4Game.HomeConfigMgr	public System.Collections.Generic.List<ResDef.HomeFishUnlockConfig> GetFishUnlockConfigs(uint unlockId)	body	155	asm/M007500.asm.gz	15767	0
+7728	Home	849	C4Game.HomeConfigMgr	public ResDef.HomeFishBaitConfig GetHomeFishBaitConfig(uint baitID)	body	31	asm/M007500.asm.gz	16075	0
+7820	Home	860	C4Game.HomeDataMgr	public void UpdateHomeFarmData(net.CSFarmDataNotify data)	body	279	asm/M007500.asm.gz	20431	1
+7831	Home	860	C4Game.HomeDataMgr	public net.CSFarmLandEntry GetLandEntryData(int landId)	body	30	asm/M007500.asm.gz	21458	0
+7833	Home|Presentation	860	C4Game.HomeDataMgr	public void UpdateFarmCollectData(net.CSFarmHarvestRes data)	body	214	asm/M007500.asm.gz	21888	1
+7902	Home	860	C4Game.HomeDataMgr	public void UpdateHomeFishData(net.CSNotifyHomeFishData data)	body	306	asm/M007500.asm.gz	25662	1
+7904	Home	860	C4Game.HomeDataMgr	public void UpdateHomeFishBaseData(net.CSNotifyHomeFishBase data)	body	93	asm/M007500.asm.gz	26083	0
+7909	Home	860	C4Game.HomeDataMgr	public void UpdateHomeFishGroundData(net.CSNotifyHomeFishGround data)	body	96	asm/M007500.asm.gz	26653	1
+7910	Home	860	C4Game.HomeDataMgr	public void UpdateHomeFishGroundTaskData(net.CSHomeFishGroundTaskNotify data)	body	137	asm/M007500.asm.gz	26751	0
+7920	Home	860	C4Game.HomeDataMgr	public net.CSHomeFishEntry GetHomeFishBackpackDataByGidAndType(uint fishGid, uint fishType)	body	56	asm/M007500.asm.gz	27210	0
+7925	Home	860	C4Game.HomeDataMgr	public bool IsUnlockFishByGroupID(uint groupID)	body	28	asm/M007500.asm.gz	28110	0
+7926	Home	860	C4Game.HomeDataMgr	public bool IsActiveFishGroup(uint groupID)	body	35	asm/M007500.asm.gz	28140	0
+7927	Home	860	C4Game.HomeDataMgr	public bool IsCanActiveFishGroup(uint groupID)	body	35	asm/M007500.asm.gz	28177	0
+7938	Home	860	C4Game.HomeDataMgr	public bool IsHomeFishGroundUnlock(uint groundID)	body	31	asm/M007500.asm.gz	28676	0
+7940	Home	860	C4Game.HomeDataMgr	public bool IsHomeFishGroundTaskFinish(uint taskId, uint taskSubId)	body	51	asm/M007500.asm.gz	28803	1
+7941	Home	860	C4Game.HomeDataMgr	public uint GetHomeFishGroundTaskProgress(uint taskId, uint taskSubId)	body	49	asm/M007500.asm.gz	28856	1
+7971	Home	860	C4Game.HomeDataMgr	public void UpdateHomeFishAlbumData(net.CSHomeFishAlbumNotify notifyData)	body	92	asm/M007500.asm.gz	31105	1
+7975	Home	860	C4Game.HomeDataMgr	public void UpdateHomeFishBaitEntryData(net.CSHomeFishBaitNotify notifyData)	body	225	asm/M007500.asm.gz	31489	1
+7977	Home	860	C4Game.HomeDataMgr	public uint GetHomeFishBaitCount(int baitID)	body	50	asm/M007500.asm.gz	31781	0
+7979	Home	860	C4Game.HomeDataMgr	public net.CSHomeFishBaitEntry GetFirstEnoughHomeFishBaitEntry()	body	39	asm/M007500.asm.gz	31837	0
+7980	Home	860	C4Game.HomeDataMgr	public net.CSHomeFishBaitEntry GetFirstEnoughAutoFishSettingBaitEntry()	body	66	asm/M007500.asm.gz	31878	0
+7981	Home	860	C4Game.HomeDataMgr	public void UpdateHomeFishStat(byte stat)	body	81	asm/M007500.asm.gz	31946	1
+7982	Home|Native	860	C4Game.HomeDataMgr	public bool IsAutoFish()	body	7	asm/M007500.asm.gz	32029	1
+7983	Home|Native	860	C4Game.HomeDataMgr	public bool IsAutoFishEnd()	body	4	asm/M007500.asm.gz	32038	1
+7986	Home	860	C4Game.HomeDataMgr	public bool CheckPoolHasBaitFish(uint fishBaitId)	body	75	asm/M007500.asm.gz	32325	0
+8084	State	867	C4Game.HomeFarmDataMgr	public void UpdateFarmRedPoint()	body	50	asm/M008000.asm.gz	2982	0
+8136	Presentation	869	C4Game.HomeNetMgr	private void HomeGetCultvationIdleAwardRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M008000.asm.gz	6877	1
+8149	Home	869	C4Game.HomeNetMgr	private void HomeFarmCollectRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	82	asm/M008000.asm.gz	7663	1
+8176	Presentation	869	C4Game.HomeNetMgr	private void ShowHomeFarmGetRewardUI(net.CSBootyAwardList bootyList)	body	79	asm/M008000.asm.gz	9067	0
+8192	Home	869	C4Game.HomeNetMgr	private void NotifyFishGroundData(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M008000.asm.gz	9987	1
+8193	Home	869	C4Game.HomeNetMgr	private void NotifyFishGroundTaskData(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M008000.asm.gz	10057	0
+8206	Presentation	869	C4Game.HomeNetMgr	private void HomeFishShopBuyRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	132	asm/M008000.asm.gz	10645	0
+8210	Home	869	C4Game.HomeNetMgr	private void OnHomeFishReelRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	160	asm/M008000.asm.gz	10930	1
+8219	Home	869	C4Game.HomeNetMgr	private void NotifyHomeFishBaitData(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M008000.asm.gz	11422	1
+8220	Home	869	C4Game.HomeNetMgr	private void NotityModTaskData(DodGame.CSMsgResult result, net.CSPkg msg)	body	149	asm/M008000.asm.gz	11492	1
+8221	Home	869	C4Game.HomeNetMgr	private void NotityHomeFishAlbum(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M008000.asm.gz	11643	1
+8222	Home	869	C4Game.HomeNetMgr	private void NotifyHomeFishStatData(DodGame.CSMsgResult result, net.CSPkg msg)	body	82	asm/M008000.asm.gz	11713	1
+8226	Presentation	869	C4Game.HomeNetMgr	private void HandleModTaskGetBootyRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M008000.asm.gz	11918	0
+8228	Presentation	869	C4Game.HomeNetMgr	private void ModTaskCompleteByCurrencyRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M008000.asm.gz	12042	0
+8784	Chests	909	C4Game.MissionDataMgr	public uint get_DailyMissionActiveDegree()	body	2	asm/M008500.asm.gz	12246	1
+8787	State	909	C4Game.MissionDataMgr	private void RefreshInitData()	body	89	asm/M008500.asm.gz	12412	1
+8788	State	909	C4Game.MissionDataMgr	public virtual void OnRoleLogout()	body	87	asm/M008500.asm.gz	12503	1
+8789	Chests|Native|State	909	C4Game.MissionDataMgr	public bool IsQuickGetDailyAward()	body	40	asm/M008500.asm.gz	12592	1
+8790	State	909	C4Game.MissionDataMgr	public void UpdateMissionData(net.CSDailyMissionNotify resData)	body	227	asm/M008500.asm.gz	12634	1
+8792	State	909	C4Game.MissionDataMgr	private net.CSDailyMissionEntry GetDailyMissionEntry(uint missionID)	body	49	asm/M008500.asm.gz	12927	1
+8793	Chests|State	909	C4Game.MissionDataMgr	public void UpdateMissionActiveData(net.CSDailyMissionActiveDataNotify res)	body	160	asm/M008500.asm.gz	12978	1
+8795	Chests	909	C4Game.MissionDataMgr	public System.Collections.Generic.List<net.CSDailyMissionActiveEntry> GetDailyMissionActiveDegreeList()	body	2	asm/M008500.asm.gz	13144	1
+8796	Chests|State	909	C4Game.MissionDataMgr	public void CheckDailyMissionRedPoint()	body	119	asm/M008500.asm.gz	13148	1
+8825	State	909	C4Game.MissionDataMgr	public void UpdateWeeklyMissionData(net.CSNotifyWeekMissionData resData)	body	199	asm/M008500.asm.gz	15238	1
+8827	State	909	C4Game.MissionDataMgr	public bool IsRecordWeeklyMissionLivenessBox(int liveness)	body	22	asm/M008500.asm.gz	15471	1
+8828	State	909	C4Game.MissionDataMgr	public void CheckWeeklyMissionRedPoint()	body	203	asm/M008500.asm.gz	15495	1
+8833	State	908	C4Game.MissionDataMgr.<>c	internal int <SortByCanGet>b__18_0(net.CSDailyMissionEntry itemA, net.CSDailyMissionEntry itemB)	body	69	asm/M008500.asm.gz	15871	1
+8837	State	910	C4Game.MissionNetMgr	private void HandleDailyMissionCfg(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M008500.asm.gz	16274	1
+8838	Chests|State	910	C4Game.MissionNetMgr	private void HandleDailyMissionActiveData(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M008500.asm.gz	16344	1
+8840	Chests	910	C4Game.MissionNetMgr	public void RequestDailyMissionActiveAward(uint activeDegree)	interface-only	0			1
+8841	Chests|Presentation|State	910	C4Game.MissionNetMgr	private void HandleDailyMissionActiveAward(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M008500.asm.gz	16492	1
+8843	Chests|Presentation|State	910	C4Game.MissionNetMgr	private void HandleDailyAllAward(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M008500.asm.gz	16616	1
+8845	Presentation	910	C4Game.MissionNetMgr	private void HandleDrawnAchieveAward(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M008500.asm.gz	16740	1
+8856	Presentation	910	C4Game.MissionNetMgr	private void HandleChallengeMissionActiveAward(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M008500.asm.gz	17424	0
+8858	Presentation	910	C4Game.MissionNetMgr	private void HandleChallengeAllAward(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M008500.asm.gz	17548	0
+8859	State	910	C4Game.MissionNetMgr	private void WeaklyMissionDataNotify(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M008500.asm.gz	17672	1
+8861	Presentation|State	910	C4Game.MissionNetMgr	private void DrawnWeekMissionAllAwardRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M008500.asm.gz	17742	1
+8863	Presentation|State	910	C4Game.MissionNetMgr	private void DrawnWeekActiveAwardRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M008500.asm.gz	17866	1
+9453	State	948	C4Game.PlayerData	public void UpdateRoleBagData(net.CSBagData bagData)	body	244	asm/M009000.asm.gz	14476	1
+9454	State	948	C4Game.PlayerData	private void UpdateRoleBagSpecialData(net.CSBagData bagData, net.CSItemData itemData, uint itemID)	body	73	asm/M009000.asm.gz	14722	1
+9457	State	948	C4Game.PlayerData	public void UpdateRoleWalletData(net.CSWalletDataNotify walletData)	body	91	asm/M009000.asm.gz	14899	0
+9458	State	948	C4Game.PlayerData	private void DealNewItemList(C4Game.GoodsInfo info, bool isAdd)	body	75	asm/M009000.asm.gz	14992	1
+9470	State	948	C4Game.PlayerData	public System.Collections.Generic.List<C4Game.GoodsInfo> GetBagItemByItemID(uint itemId)	body	30	asm/M009000.asm.gz	16306	1
+9471	State	948	C4Game.PlayerData	public C4Game.GoodsInfo GetItemDataByGID(uint itemGID)	body	30	asm/M009000.asm.gz	16338	1
+9472	Events|State	948	C4Game.PlayerData	public int GetItemCountByItemId(uint itemId)	body	47	asm/M009000.asm.gz	16370	1
+9474	Tour	948	C4Game.PlayerData	public uint GetMoney(ResDef.CurrencyType currencyType)	body	199	asm/M009000.asm.gz	16553	1
+9477	Tour	948	C4Game.PlayerData	public uint GetMaxClearanceLevelID(ResDef.LevelDifficultType difficult, ResDef.ChapterType type)	body	55	asm/M009000.asm.gz	16804	1
+9479	Social	948	C4Game.PlayerData	public C4Game.ChapterInfo GetChapterInfoByIdType(int levelId, ResDef.LevelDifficultType difficult)	body	9	asm/M009000.asm.gz	16872	0
+9498	State	948	C4Game.PlayerData	public void .ctor()	body	362	asm/M009000.asm.gz	18271	0
+9531	Tour	952	C4Game.PrivilegeDataMgr	public uint GetPrivilegeUIntVal(ResDef.PrivilegeType pType)	body	10	asm/M009500.asm.gz	2358	1
+9709	Native|Social	969	C4Game.MultiTeamPvpDataMgr	public bool IsMultiTeamRank(net.CSRankIDCommonList rankType)	body	8	asm/M009500.asm.gz	13010	0
+10038	Social	990	C4Game.PlayerRankDataMgr	public void ClearALLRank()	body	47	asm/M010000.asm.gz	2003	0
+10039	Native|Social	990	C4Game.PlayerRankDataMgr	public bool IsOnlyShowZhanQuRank(net.CSRankIDCommonList type)	body	16	asm/M010000.asm.gz	2052	1
+10040	Native	990	C4Game.PlayerRankDataMgr	public bool NoChangeSizeRank(net.CSRankIDCommonList type)	body	8	asm/M010000.asm.gz	2070	0
+10041	Native|Social	990	C4Game.PlayerRankDataMgr	public bool IsOnlyShowLocalRank(net.CSRankIDCommonList type)	body	3	asm/M010000.asm.gz	2080	1
+10042	Native|Social	990	C4Game.PlayerRankDataMgr	public bool IsGuildType(net.CSRankIDCommonList type)	body	18	asm/M010000.asm.gz	2085	1
+10044	Social	990	C4Game.PlayerRankDataMgr	public void UpdateGuildInfo(net.CSGetGuildRankRes res)	body	66	asm/M010000.asm.gz	2105	1
+10045	Social	990	C4Game.PlayerRankDataMgr	public void UpdataSelfGuildInfo(net.CSGetGuildRankRes res)	body	126	asm/M010000.asm.gz	2173	1
+10046	Social	990	C4Game.PlayerRankDataMgr	public void UpdateGuildRankInfo(net.CSGetGuildRankRes res)	body	209	asm/M010000.asm.gz	2301	0
+10047	Social	990	C4Game.PlayerRankDataMgr	public void UpdataRankInfo(net.CSGetPlayerRankRes res)	body	66	asm/M010000.asm.gz	2512	1
+10048	Social	990	C4Game.PlayerRankDataMgr	public void UpdataSelfInfo(net.CSGetPlayerRankRes res)	body	143	asm/M010000.asm.gz	2580	1
+10049	Social	990	C4Game.PlayerRankDataMgr	private void UpdataPlayeRankInfo(net.CSGetPlayerRankRes res)	body	229	asm/M010000.asm.gz	2725	0
+10050	Social	990	C4Game.PlayerRankDataMgr	public net.CSGuildSelfInfo GetCurTypeSelfGuildInfo(net.CSRankIDCommonList type)	body	30	asm/M010000.asm.gz	2956	0
+10051	Social	990	C4Game.PlayerRankDataMgr	public net.CSSelfInfo GetCurTypeSelfInfo(net.CSRankIDCommonList type)	body	30	asm/M010000.asm.gz	2988	0
+10052	Social	990	C4Game.PlayerRankDataMgr	public bool CheckIsHandResByType(net.CSRankIDCommonList type)	body	6	asm/M010000.asm.gz	3020	0
+10053	Social	990	C4Game.PlayerRankDataMgr	public System.Collections.Generic.List<net.CSGuildRankData> GetCurTypeGuildRankList(net.CSRankIDCommonList type)	body	79	asm/M010000.asm.gz	3028	0
+10054	Social	990	C4Game.PlayerRankDataMgr	public System.Collections.Generic.List<net.CSPlayerRankData> GetCurTypeRankList(net.CSRankIDCommonList type, byte isCross)	body	119	asm/M010000.asm.gz	3109	0
+10055	Social	990	C4Game.PlayerRankDataMgr	public virtual void OnRoleLogout()	body	29	asm/M010000.asm.gz	3230	0
+10063	Social	991	C4Game.PlayerRankNetMgr	public void HandRankData(net.CSRankIDCommonList type, byte IsCross)	body	68	asm/M010000.asm.gz	3677	1
+10065	Social	991	C4Game.PlayerRankNetMgr	public void HandleGuildRankData(DodGame.CSMsgResult result, net.CSPkg msg)	body	99	asm/M010000.asm.gz	3747	1
+10067	Social	991	C4Game.PlayerRankNetMgr	public void HandlePlayerRankData(DodGame.CSMsgResult result, net.CSPkg msg)	body	99	asm/M010000.asm.gz	3848	1
+10099	Events	997	C4Game.SeasonConfigMgr	public ResDef.SeasonModuleConfig GetSeasonModuleConfig(uint seasonID, uint moduleID)	body	69	asm/M010000.asm.gz	7000	0
+10233	Events	1003	C4Game.SeasonDataMgr	public net.CSSeasonStageConfig GetSeasonStageCfg(uint seasonId, uint stageId)	body	48	asm/M010000.asm.gz	15497	0
+10653	Sign	1025	C4Game.SevenDaySignInDataMgr	public int get_SevenDayCurrSignDayIdx()	body	6	asm/M010500.asm.gz	9457	1
+10654	Sign	1025	C4Game.SevenDaySignInDataMgr	public bool get_SevenDayTodayBootyIsReceived()	body	8	asm/M010500.asm.gz	9465	1
+10655	Sign	1025	C4Game.SevenDaySignInDataMgr	public int get_SevenDayCurrSignRound()	body	6	asm/M010500.asm.gz	9475	1
+10656	Sign	1025	C4Game.SevenDaySignInDataMgr	public virtual void OnRoleLogout()	body	41	asm/M010500.asm.gz	9483	1
+10657	Sign	1025	C4Game.SevenDaySignInDataMgr	public void UpdateNoviceSevenDaySignInCfg(net.CSNotifyNewPlayerSignActCfg cfg)	body	117	asm/M010500.asm.gz	9526	1
+10658	Sign	1025	C4Game.SevenDaySignInDataMgr	public void UpdateNoviceSevenDaySignInData(net.CSNotifyNewPlayerSignActData data)	body	113	asm/M010500.asm.gz	9645	1
+10659	Sign	1025	C4Game.SevenDaySignInDataMgr	public void UpdateSevenDaySignInCfg(net.CSNotifySevenSignActCfg cfg)	body	72	asm/M010500.asm.gz	9760	1
+10660	Sign	1025	C4Game.SevenDaySignInDataMgr	public void UpdateSevenDaySignInData(net.CSNotifySevenSignActData data)	body	67	asm/M010500.asm.gz	9834	1
+10661	Sign	1025	C4Game.SevenDaySignInDataMgr	public System.Collections.Generic.List<net.CSBootyAwardList> GetSevenDaySignInCfg()	body	2	asm/M010500.asm.gz	9903	1
+10662	Sign	1025	C4Game.SevenDaySignInDataMgr	public System.Collections.Generic.List<net.CSNewPlayerSignActCfgEntry> GetNoviceSevenDaySignInCfg()	body	2	asm/M010500.asm.gz	9907	1
+10663	Sign	1025	C4Game.SevenDaySignInDataMgr	public bool GetNoviceSevenDaySignInDayIsReceive(int day)	body	22	asm/M010500.asm.gz	9911	1
+10664	Sign	1025	C4Game.SevenDaySignInDataMgr	private void RefreshSevenDaySignInRedNode()	body	94	asm/M010500.asm.gz	9935	1
+10665	Sign	1025	C4Game.SevenDaySignInDataMgr	private void RefreshNoviceSevenDaySignInRedNode()	body	114	asm/M010500.asm.gz	10031	1
+10666	Sign	1025	C4Game.SevenDaySignInDataMgr	public void .ctor()	body	85	asm/M010500.asm.gz	10147	0
+10668	Sign	1026	C4Game.SevenDaySignInNetMgr	private void NotifyNoviceSevenDaySignInActCfg(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M010500.asm.gz	10349	1
+10669	Sign	1026	C4Game.SevenDaySignInNetMgr	private void NotifyNoviceSevenDaySignInActData(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M010500.asm.gz	10419	1
+10670	Sign	1026	C4Game.SevenDaySignInNetMgr	private void NotifySevenDaySignInActCfg(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M010500.asm.gz	10489	1
+10671	Sign	1026	C4Game.SevenDaySignInNetMgr	private void NotifySevenDaySignInActData(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M010500.asm.gz	10559	1
+10673	Presentation|Sign	1026	C4Game.SevenDaySignInNetMgr	private void SevenDaySignInGetBootyRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M010500.asm.gz	10629	1
+10675	Presentation|Sign	1026	C4Game.SevenDaySignInNetMgr	private void NoviceSevenDaySignInGetBootyRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M010500.asm.gz	10753	1
+11507	Social	1094	C4Game.TeamChallengeDataMgr	public void AfterUrgeBattle()	body	23	asm/M011500.asm.gz	124	1
+11508	Social	1094	C4Game.TeamChallengeDataMgr	public bool IsCanUrge(ResDef.TeamChallengeType challengeType)	body	47	asm/M011500.asm.gz	149	1
+11510	Social	1094	C4Game.TeamChallengeDataMgr	public bool IsMeLeader()	body	66	asm/M011500.asm.gz	267	1
+11511	Social	1094	C4Game.TeamChallengeDataMgr	public bool IsMeReady()	body	63	asm/M011500.asm.gz	335	1
+11512	Social	1094	C4Game.TeamChallengeDataMgr	public bool IsTwoPlayerReady()	body	10	asm/M011500.asm.gz	400	1
+11513	Social	1094	C4Game.TeamChallengeDataMgr	public bool IsTwoPlayer()	body	20	asm/M011500.asm.gz	412	1
+11514	Social	1094	C4Game.TeamChallengeDataMgr	public bool IsAllPlayerReady()	body	38	asm/M011500.asm.gz	434	1
+11515	Social	1094	C4Game.TeamChallengeDataMgr	public net.CSBattleTeamPlayerEntry GetLeaderEntry()	body	45	asm/M011500.asm.gz	474	0
+11516	Social	1094	C4Game.TeamChallengeDataMgr	public bool IsOtherPlayerInTeamAndReady()	body	63	asm/M011500.asm.gz	521	1
+11517	Social	1094	C4Game.TeamChallengeDataMgr	public bool IsOtherPlayerInTeam()	body	54	asm/M011500.asm.gz	586	0
+11520	Social	1094	C4Game.TeamChallengeDataMgr	public bool IsLevelUnlock(uint levelId)	body	57	asm/M011500.asm.gz	694	0
+11523	Social	1094	C4Game.TeamChallengeDataMgr	public void UpdateChallengeCanStartRed()	body	49	asm/M011500.asm.gz	1017	0
+11529	Social	1094	C4Game.TeamChallengeDataMgr	public void UpdateTeamRoomData(net.CSNotifyTeamPlayerData res)	body	273	asm/M011500.asm.gz	1731	1
+11532	Social	1094	C4Game.TeamChallengeDataMgr	public bool IsPassLv(int levelID)	body	69	asm/M011500.asm.gz	2274	0
+11557	Social	1094	C4Game.TeamChallengeDataMgr	private static void .cctor()	body	19	asm/M011500.asm.gz	4156	1
+11565	Presentation	1096	C4Game.TeamChallengeNetMgr	private void TeamNightmareGetWaveAwardRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M011500.asm.gz	4575	1
+11591	Presentation	1096	C4Game.TeamChallengeNetMgr	private void DrawnTeamActiveAwardRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M011500.asm.gz	6062	0
+11864	Tour	1115	C4Game.TourDataMgr	public int get_QuickTourCnt()	body	2	asm/M011500.asm.gz	20562	0
+11865	Tour	1115	C4Game.TourDataMgr	public int get_ExternQuickTourCnt()	body	2	asm/M011500.asm.gz	20566	0
+11866	Tour	1115	C4Game.TourDataMgr	public virtual void OnRoleLogout()	body	32	asm/M011500.asm.gz	20570	0
+11867	Tour	1115	C4Game.TourDataMgr	public void RefreshTourData(net.CSNotifyTourData res)	body	103	asm/M011500.asm.gz	20604	1
+11868	Tour	1115	C4Game.TourDataMgr	public net.CSBootyAwardList GetHangTourAwardInfo()	body	2	asm/M011500.asm.gz	20709	0
+11869	Tour	1115	C4Game.TourDataMgr	private void RefreshRedNode()	body	82	asm/M011500.asm.gz	20713	1
+11870	Tour	1115	C4Game.TourDataMgr	public int GetBaseTourBootyValueByAwardItemType(int type)	body	45	asm/M011500.asm.gz	20797	0
+11871	Tour	1115	C4Game.TourDataMgr	public uint GetTourStartTimestamp()	body	2	asm/M011500.asm.gz	20844	0
+11872	Tour	1115	C4Game.TourDataMgr	public bool IsShowFastTourRedDot()	body	106	asm/M011500.asm.gz	20848	1
+11873	Tour	1115	C4Game.TourDataMgr	private bool IsEnoughFastTourTili()	body	28	asm/M011500.asm.gz	20956	1
+11874	Tour	1115	C4Game.TourDataMgr	private bool IsToday(ulong time)	body	29	asm/M011500.asm.gz	20986	0
+11875	Tour	1115	C4Game.TourDataMgr	private int GetFastTourTiliCount()	body	2	asm/M011500.asm.gz	21017	1
+11878	Tour	1116	C4Game.TourNetMgr	public void CSNotifyTourData(DodGame.CSMsgResult result, net.CSPkg msg)	body	68	asm/M011500.asm.gz	21088	1
+11879	Tour	1116	C4Game.TourNetMgr	public void DrawQuickTourBootyReq()	interface-only	0			1
+11880	Presentation|Tour	1116	C4Game.TourNetMgr	private void DrawQuickTourBootyRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	239	asm/M011500.asm.gz	21158	1
+11881	Tour	1116	C4Game.TourNetMgr	public void DrawHangTourBootyReq()	interface-only	0			1
+11882	Presentation|Tour	1116	C4Game.TourNetMgr	private void DrawHangTourBootyRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	133	asm/M011500.asm.gz	21399	0
+11918	Presentation	1119	C4Game.TreasureHuntShopNetMgr	private void TeQuanActAwardRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M011500.asm.gz	24185	0
+11958	Presentation	1122	C4Game.TreasureManualNetMgr	private void TreasureHandBookSignAwardRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	122	asm/M011500.asm.gz	25407	0
+14888	Events	1259	C4Game.WuHuaTianBaoDataMgr	public void RefreshBattlePassRedNote()	body	33	asm/M014500.asm.gz	28109	0
+14903	Events	1259	C4Game.WuHuaTianBaoDataMgr	public void RefreshLimitGiftRedNote()	body	194	asm/M014500.asm.gz	28494	0
+14909	Events	1259	C4Game.WuHuaTianBaoDataMgr	public void UpdateBaseConfig(net.CSWuHuaTianBaoBaseConfigNotify resData)	body	95	asm/M014500.asm.gz	29089	0
+14910	Events	1259	C4Game.WuHuaTianBaoDataMgr	public void UpdateAwardPoolConfig(net.CSWuHuaTianBaoAwardPoolConfigNotify resData)	body	95	asm/M014500.asm.gz	29186	0
+14911	Events	1259	C4Game.WuHuaTianBaoDataMgr	public void UpdateCumulativeRewardConfig(net.CSWuHuaTianBaoCumulativeRewardsConfigNotify resData)	body	95	asm/M014500.asm.gz	29283	0
+14912	Events	1259	C4Game.WuHuaTianBaoDataMgr	public void UpdateGiftConfig(net.CSWuHuaTianBaoGiftConfigNotify resData)	body	95	asm/M014500.asm.gz	29380	0
+14913	Events	1259	C4Game.WuHuaTianBaoDataMgr	public net.CSWuHuaTianBaoGiftConfig GetGiftConfig()	body	31	asm/M014500.asm.gz	29477	0
+14914	Events	1259	C4Game.WuHuaTianBaoDataMgr	public void UpdataConsumeConfig(net.CSWuHuaTianBaoConsumeConfigNotify resData)	body	95	asm/M014500.asm.gz	29510	0
+14915	Events	1259	C4Game.WuHuaTianBaoDataMgr	public net.CSWuHuaTianBaoConsumeConfig GetDrawConfig(int times)	body	53	asm/M014500.asm.gz	29607	0
+14916	Events	1259	C4Game.WuHuaTianBaoDataMgr	public void UpdateParamConfig(net.CSWuHuaTianBaoParamConfigNotify resData)	body	95	asm/M014500.asm.gz	29662	0
+14917	Events	1259	C4Game.WuHuaTianBaoDataMgr	public uint get_DrawCnt()	body	2	asm/M014500.asm.gz	29759	0
+14919	Events	1259	C4Game.WuHuaTianBaoDataMgr	public uint get_DrawAllCnt()	body	2	asm/M014500.asm.gz	29767	0
+14921	Events	1259	C4Game.WuHuaTianBaoDataMgr	public uint get_DrawRemainTimes()	body	2	asm/M014500.asm.gz	29775	0
+14924	Events	1259	C4Game.WuHuaTianBaoDataMgr	public uint get_CumulativeAwardAlreadyGetIndex()	body	2	asm/M014500.asm.gz	29787	0
+14928	Events	1259	C4Game.WuHuaTianBaoDataMgr	public int get_GetCurrDrawIndex()	body	3	asm/M014500.asm.gz	30143	0
+14929	Events	1259	C4Game.WuHuaTianBaoDataMgr	public void UpdateLotteryData(net.CSWuHuaTianBaoLotteryDataNotify resData)	body	70	asm/M014500.asm.gz	30148	0
+14935	Events	1259	C4Game.WuHuaTianBaoDataMgr	public void SetDrawRes(net.CSBootyAwardList list, uint drawIndex)	body	63	asm/M014500.asm.gz	30294	0
+14947	Events	1259	C4Game.WuHuaTianBaoDataMgr	public void RefreshRed()	body	174	asm/M014500.asm.gz	31446	0
+14966	Events	1255	C4Game.WuHuaTianBaoDataMgr.<>c__DisplayClass43_0	internal bool <GetDrawConfig>b__0(net.CSWuHuaTianBaoConsumeConfig c)	body	9	asm/M014500.asm.gz	32439	0
+15209	Tour	1279	C4Game.XingYiAssistantDataMgr.TaskBase	protected void UpdateReward(net.CSBootyAwardList awardList)	body	130	asm/M015000.asm.gz	13138	0
+15210	Tour	1279	C4Game.XingYiAssistantDataMgr.TaskBase	protected void AddSuccessCnt(int addCount)	body	26	asm/M015000.asm.gz	13270	0
+15303	Tour	1311	C4Game.XingYiAssistantDataMgr.Task_QuickTour	public virtual void UpdateData()	body	67	asm/M015000.asm.gz	17121	0
+15304	Tour	1311	C4Game.XingYiAssistantDataMgr.Task_QuickTour	public virtual void OnRefreshCanOpen()	body	32	asm/M015000.asm.gz	17190	0
+15305	Native|Tour	1311	C4Game.XingYiAssistantDataMgr.Task_QuickTour	public virtual void OnValueChangeCallback(bool enable, uint cnt)	body	9	asm/M015000.asm.gz	17224	0
+15306	Tour	1311	C4Game.XingYiAssistantDataMgr.Task_QuickTour	protected virtual int CalcCostNum()	body	43	asm/M015000.asm.gz	17235	0
+15307	Tour	1311	C4Game.XingYiAssistantDataMgr.Task_QuickTour	public virtual void PreExecute()	body	118	asm/M015000.asm.gz	17280	0
+15308	Tour	1311	C4Game.XingYiAssistantDataMgr.Task_QuickTour	public void OnQuickTourRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	195	asm/M015000.asm.gz	17400	0
+15310	Tour	1310	C4Game.XingYiAssistantDataMgr.Task_QuickTour.<>c__DisplayClass6_0	internal bool <PreExecute>b__0()	body	23	asm/M015000.asm.gz	17601	0
+15311	Tour	1310	C4Game.XingYiAssistantDataMgr.Task_QuickTour.<>c__DisplayClass6_0	internal bool <PreExecute>b__1()	body	15	asm/M015000.asm.gz	17626	0
+15335	Sign	1315	C4Game.XingYiAssistantDataMgr.Task_SevenDaySignInReceive	public virtual void OnRefreshCanOpen()	body	47	asm/M015000.asm.gz	18628	1
+15336	Sign	1315	C4Game.XingYiAssistantDataMgr.Task_SevenDaySignInReceive	protected virtual bool TaskIsCompleted()	body	20	asm/M015000.asm.gz	18677	1
+15337	Sign	1315	C4Game.XingYiAssistantDataMgr.Task_SevenDaySignInReceive	public virtual void PreExecute()	body	75	asm/M015000.asm.gz	18699	0
+15338	Sign	1315	C4Game.XingYiAssistantDataMgr.Task_SevenDaySignInReceive	public void OnSevenDaySignInGetBootyRes(DodGame.CSMsgResult result, net.CSPkg msg)	body	119	asm/M015000.asm.gz	18776	1
+15700	Tour	1387	C4Game.XingYiAssistantNetMgr.Net_QuickTour	public virtual void Response(DodGame.CSMsgResult result, net.CSPkg msg)	body	47	asm/M015500.asm.gz	9253	0
+16686	Presentation	1544	C4Game.ICommUI	public abstract void ShowGetRewardUI(net.CSBootyAwardList awardList, bool bShowExp, bool bShowHeroGetRewardUI, bool bShowGetRewardUI)	no-extent	0			0
+16737	Presentation	1546	C4Game.ICommUI_Gen	public virtual void ShowGetRewardUI(net.CSBootyAwardList awardList, bool bShowExp, bool bShowHeroGetRewardUI, bool bShowGetRewardUI)	body	45	asm/M016500.asm.gz	5775	0
+18490	Events|Tour	1812	C4Game.FuncOpenMgr	public bool CheckFuncOpen(ResDef.FuncType funcType, bool showTips)	body	2	asm/M018000.asm.gz	13529	1
+19374	Tour	1923	C4Game.ProtoUtil	public static void SetAwardItem(net.CSBootyAwardList awardList, int idx, net.CSBootyAwardItem newAwardItem)	body	28	asm/M019000.asm.gz	15995	0
+19375	Chests|Sign|Tour	1923	C4Game.ProtoUtil	public static net.CSBootyAwardItem GetAwardItemByIdx(net.CSBootyAwardList awardList, int idx, bool createWhenNull)	body	63	asm/M019000.asm.gz	16025	1
+19475	Tour	1939	C4Game.RedNoteBaseItem	public void set_SelfNote(bool value)	body	22	asm/M019000.asm.gz	21077	0
+19514	Tour	1942	C4Game.RedNoteMgr	public C4Game.RedNoteItem GetRedNoteItem(C4Game.RedNoteNotify notify)	body	62	asm/M019500.asm.gz	732	0
+19515	Chests	1942	C4Game.RedNoteMgr	public void SetNotifyValue(C4Game.RedNoteNotify notify, bool note)	body	8	asm/M019500.asm.gz	796	1
+19654	Chests	1963	C4Game.TextConfigMgr	public string GetText(C4Game.TextDefine id, object[] args)	body	1	asm/M019500.asm.gz	19594	0
+21325	Events	2174	C4Game.AssociationActItem	private void OnClickActBtn()	body	257	asm/M021000.asm.gz	22898	1
+21330	Events	2174	C4Game.AssociationActItem	private void RefreshConvoyShow()	body	76	asm/M021000.asm.gz	23699	0
+21943	Social	2250	C4Game.AssociationWeekPrizeItem	private void OnClickGainBtn()	body	88	asm/M021500.asm.gz	33112	1
+22048	Chests|Tour	2280	C4Game.BootyHelper	public static C4Game.BootyBaseShowData GetBaseShowData(net.CSBootyAwardItem srvData)	body	27	asm/M022000.asm.gz	2610	0
+22361	Chests	2337	C4Game.UICommonCfg	public static float GetSliderProgressValue(int curOwnVal, System.Collections.Generic.List<int> actValList)	body	64	asm/M022000.asm.gz	17472	1
+35823	State	4018	C4Game.GameMainUI	private void RefreshTaskRedPoint()	body	40	asm/M035500.asm.gz	25355	1
+35959	Tour	4029	C4Game.MainLevelPage	private void OnClickYouLiBtn()	body	39	asm/M035500.asm.gz	33560	1
+39258	Home	4423	C4Game.HomeFarmMainUI	private void OnClickQuickCollectBtn()	body	202	asm/M039000.asm.gz	18329	1
+39343	Home	4434	C4Game.HomeFarmPlantAreaItem	private void StartTimer()	body	165	asm/M039000.asm.gz	27253	0
+39345	Home	4434	C4Game.HomeFarmPlantAreaItem	private void UpdateTime()	body	103	asm/M039000.asm.gz	27450	0
+39651	Home	4470	C4Game.HomeFarmDetailUI	private void StartTotalTimer()	body	202	asm/M039500.asm.gz	12796	0
+39718	Home	4479	C4Game.HomeFarmPlantContentItem	public void SetData(ResDef.FarmSeedConfig seedConfig)	body	216	asm/M039500.asm.gz	19851	0
+39948	Home	4529	C4Game.HomeFisheryUI	private void OnClickCashRodBtn()	body	81	asm/M039500.asm.gz	38593	1
+39978	Home	4529	C4Game.HomeFisheryUI	private bool CheckBait()	body	31	asm/M039500.asm.gz	41834	1
+39979	Home	4529	C4Game.HomeFisheryUI	private bool CheckFishTool()	body	24	asm/M039500.asm.gz	41867	1
+40253	Home	4551	C4Game.HomeFishSelectUI	private void RefreshAll()	body	438	asm/M040000.asm.gz	20430	0
+40267	Home	4552	C4Game.HomeFishSelectPlaceItem	public void SetData(bool isSelected, ResDef.HomeFishGroundConfig cfg, C4Game.HomeFishSelectUI parent)	body	136	asm/M040000.asm.gz	21355	0
+41852	Sign	4796	C4Game.MainLvPageSuperWelfareNewBtn	public virtual void CheckFuncOpen()	body	180	asm/M041500.asm.gz	14399	1
+41892	Events	4802	C4Game.MainLvPageWuHuaTianBaoOperBtn	public virtual void CheckFuncOpen()	body	71	asm/M041500.asm.gz	15826	0
+41893	Events	4802	C4Game.MainLvPageWuHuaTianBaoOperBtn	protected virtual void OnClick(C4Game.MainLevelPageBtnBase self)	body	51	asm/M041500.asm.gz	15899	0
+41987	Sign	4818	C4Game.NoviceSevenDaySignInBtn	private void ShowBubble()	body	198	asm/M041500.asm.gz	19545	1
+41989	Sign	4818	C4Game.NoviceSevenDaySignInBtn	public virtual void CheckFuncOpen()	body	43	asm/M041500.asm.gz	19784	1
+42558	Chests	4884	C4Game.MissionPage	private void CreateBoxTip()	body	28	asm/M042500.asm.gz	2992	0
+42560	Chests	4884	C4Game.MissionPage	private void Refresh()	body	242	asm/M042500.asm.gz	3090	1
+42561	Chests	4884	C4Game.MissionPage	private void UpdateSliderProgress(System.Collections.Generic.List<int> actValList)	body	50	asm/M042500.asm.gz	3334	1
+42565	State	4886	C4Game.MissionPageUIItem	private void OnClickGetBtn()	body	78	asm/M042500.asm.gz	3919	1
+42591	Chests|Native	4889	C4Game.MissionPageBoxItem	private void OnClickBoxkBtn()	body	55	asm/M042500.asm.gz	5144	1
+42592	Chests	4889	C4Game.MissionPageBoxItem	public void SetValue(net.CSDailyMissionActiveEntry entry, int index, C4Game.DailyMissionUIBoxTip boxTips)	body	160	asm/M042500.asm.gz	5201	1
+42596	Chests	4890	C4Game.DailyMissionUIBoxTip	public void SetValue(net.CSDailyMissionActiveEntry entry, int index)	body	169	asm/M042500.asm.gz	5466	1
+42600	Chests	4891	C4Game.DailyMissionBoxTipItem	public void SetValue(net.CSBootyAwardItem data)	body	62	asm/M042500.asm.gz	5791	0
+42620	State	4894	C4Game.WeeklyMissionItem	private void OnClickGetBtn()	body	34	asm/M042500.asm.gz	7245	1
+44431	Social	5132	C4Game.PlayerRankUI	private void HandRankData(net.CSRankIDCommonList type, byte IsCross)	body	96	asm/M044000.asm.gz	33975	1
+47995	Sign	5599	C4Game.NoviceSevenDaySignInUI	protected virtual void OnCreate()	body	196	asm/M047500.asm.gz	37342	1
+48030	Sign	5605	C4Game.SevenDaySignInPage	private void RefreshSevenDaySignIn()	body	348	asm/M048000.asm.gz	3519	1
+48032	Sign	5605	C4Game.SevenDaySignInPage	private void StartTimer()	body	170	asm/M048000.asm.gz	3872	0
+48034	Sign	5605	C4Game.SevenDaySignInPage	private void StopTimer()	body	28	asm/M048000.asm.gz	4055	0
+48035	Sign	5605	C4Game.SevenDaySignInPage	private void UpdateTime()	body	116	asm/M048000.asm.gz	4085	0
+48039	Sign	5606	C4Game.DaySignInItem	private void OnClickReceiveBtn()	body	48	asm/M048000.asm.gz	4374	1
+48042	Sign	5606	C4Game.DaySignInItem	private void RefreshNoviceSevenDaySignInDta()	body	95	asm/M048000.asm.gz	4571	1
+48043	Sign	5606	C4Game.DaySignInItem	public void InitNoviceSevenDaySignInDta(int day, net.CSBootyAwardList bootyList)	body	17	asm/M048000.asm.gz	4668	1
+48044	Sign	5606	C4Game.DaySignInItem	private void RefreshSevenDaySignInDta()	body	85	asm/M048000.asm.gz	4687	1
+48045	Sign	5606	C4Game.DaySignInItem	public void InitSevenDaySignInDta(int day, net.CSBootyAwardList bootyList)	body	16	asm/M048000.asm.gz	4774	1
+48046	Native|Sign	5606	C4Game.DaySignInItem	private void RefreshInfo()	body	151	asm/M048000.asm.gz	4792	1
+48065	Sign	5608	C4Game.SuperWelfareNewUI	private void RefreshSevenDaySignInRedPoint()	body	10	asm/M048000.asm.gz	6938	1
+48652	Social	5680	C4Game.TeamChallengeMainUI	private void OnClickChallengeBtn()	body	279	asm/M048500.asm.gz	12562	1
+48677	Social	5680	C4Game.TeamChallengeMainUI	public bool CheckCanStart()	body	101	asm/M048500.asm.gz	14805	1
+49149	Tour	5738	C4Game.MainTourUI	private void OnClickAdBtn()	body	80	asm/M049000.asm.gz	11872	1
+49151	Tour	5738	C4Game.MainTourUI	private void OnClickTourBtn()	body	141	asm/M049000.asm.gz	11958	1
+49152	Tour	5738	C4Game.MainTourUI	private void OnClickReceiveBtn()	body	42	asm/M049000.asm.gz	12101	1
+49158	Tour	5738	C4Game.MainTourUI	protected virtual void OnCreate()	body	521	asm/M049000.asm.gz	12263	1
+49161	Tour	5738	C4Game.MainTourUI	private void RefreshAD()	body	134	asm/M049000.asm.gz	12900	0
+49163	Tour	5738	C4Game.MainTourUI	private void RefreshQuickTourCnt()	body	218	asm/M049000.asm.gz	13127	1
+49164	Tour	5738	C4Game.MainTourUI	private void RefreshTourInfo()	body	266	asm/M049000.asm.gz	13347	1
+49165	Tour	5738	C4Game.MainTourUI	private void SortAward(ref net.CSBootyAwardList list)	body	96	asm/M049000.asm.gz	13615	0
+49166	Tour	5738	C4Game.MainTourUI	private void TimeLoop()	body	66	asm/M049000.asm.gz	13713	0
+49173	Tour	5740	C4Game.MainTourItemBooty	public void InitItem(net.CSBootyAwardItem showData)	body	77	asm/M049000.asm.gz	14063	0
+52555	Presentation	6176	C4Game.MonopolyActivityTreasureUI	private void AnimOverShowAward()	body	75	asm/M052500.asm.gz	3884	0
+52983	Presentation	6225	C4Game.MortalJourneyTreasureUI	private void AnimOverShowAward()	body	73	asm/M052500.asm.gz	35918	0
+55419	Presentation	6518	C4Game.WindCloudActTreasureUI	private void <AnimOverShowAward>b__97_0()	body	80	asm/M055000.asm.gz	33665	0

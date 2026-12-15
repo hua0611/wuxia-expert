@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.47 · 六項流程研究室</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f6ef;margin:0;color:#163a3a;font:16px/1.65 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:17px}small,b{color:#9c4729;font-weight:700}h1{line-height:1.3;font-size:clamp(23px,5vw,36px);margin:8px 0}p{margin:.5em 0;font-size:14px}
+nav{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;position:sticky;top:0;background:#f7f6ef;padding:10px 0}
+select,input,button{font:inherit;background:white;border:1px solid #aec5bd;padding:9px 8px;min-width:0;border-radius:7px;color:inherit}
+input{grid-column:1/-1}button{background:#135351;color:white;cursor:pointer;width:100%;margin:10px 0}
+article{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #d3e0da;border-radius:10px;padding:14px}
+article.code{background:#102d33;color:#e4faf1;font:14px/1.65 ui-monospace,monospace;tab-size:2}article div{border-bottom:1px solid #eaf0ed;padding:9px 0}article div:last-child{border:0}
+article span{opacity:.6;user-select:none;font-size:12px}article em{display:block;color:#186356;font-style:normal;font-weight:bold;font-size:19px}
+#file,#note{overflow-wrap:anywhere;color:#476666;font-size:13px}#tags{display:flex;gap:6px;flex-wrap:wrap}#tags small{background:#e6eee7;padding:4px 9px;border-radius:4px;color:#245550}
+</style></head>
+<body><main><small>1.47　/　離線原始碼導讀</small><h1>六項流程研究室</h1>
+<div id="tags"><small>347 個方法</small><small>11 步回放</small><small>2,815 筆指令比對</small></div>
+<p>選擇主題和檔案，再搜尋這份檔案。可從快速遊歷的 Slots.tsv 查 100201，或在方法與分支查 42591。所有個人狀態與回覆均為測試輸入。</p>
+<nav><select id="topics" aria-label="主題"></select><select id="files" aria-label="檔案"></select><input type="search" id="find" aria-label="搜尋" placeholder="搜尋檔案內的編號、文字或方法名"></nav>
+<div id="file"></div><p id="note" aria-live="polite"></p><article id="view"></article><button id="more">再顯示 80 列</button>
+<noscript>本頁需要 JavaScript。解壓研究包後也可以直接閱讀 README.md。</noscript></main>
+<script>
+const db=/*files*/{}, el=id=>document.getElementById(id);
+const topics=el('topics'), files=el('files'), q=el('find'), view=el('view'), more=el('more');
+for(const key of Object.keys(db))topics.add(new Option(key,key));
+let limit=80;
+function render(){
+ const file=files.value, code=file.endsWith('.cs'), sheet=file.endsWith('.tsv'), md=file.endsWith('.md');
+ let data=db[topics.value][file].trimEnd().split('\n').map((s,i)=>({s,n:i+1}));
+ const cols=sheet?data.shift().s.split('\t'):[];
+ const text=q.value.trim().toLowerCase();if(text)data=data.filter(({s})=>s.toLowerCase().includes(text));
+ el('file').textContent=file;
+ el('note').textContent=data.length?'共 '+data.length+' 列　顯示 '+Math.min(data.length,limit)+' 列':'查無相符內容';
+ view.replaceChildren();view.className=code?'code':'';
+ for(let {s,n} of data.slice(0,limit)){
+  if(sheet){
+   let row=document.createElement('div');
+   s.split('\t').forEach((v,i)=>{if(v!==''){let k=document.createElement('b');k.textContent=cols[i]+' ';row.append(k,v+'　')}});
+   view.append(row);
+  }else{
+   if(md)s=s.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/\*\*/g,'').replace(/`/g,'');
+   if(md&&s.startsWith('#')){let h=document.createElement('em');h.textContent=s.replace(/^#+\s*/,'');view.append(h);continue}
+   if(code){let k=document.createElement('span');k.textContent=String(n).padStart(3)+'  ';view.append(k)}
+   view.append(s+'\n');
+  }
+ }
+ more.hidden=limit>=data.length;
+}
+function reset(){limit=80;window.scrollTo(0,0);render()}
+function change(){q.value='';reset()}
+function list(){files.replaceChildren();for(let path of Object.keys(db[topics.value]))files.add(new Option(path.split('/').pop(),path));change()}
+topics.onchange=list;files.onchange=change;q.oninput=reset;more.onclick=()=>{limit+=80;render()};list();
+</script></body></html>
